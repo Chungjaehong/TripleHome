@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chungjaehong.github.io/TripleHome/sitemap.xml
