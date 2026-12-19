@@ -12,12 +12,16 @@
 <meta name="theme-color" content="#4F46E5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A0E1C" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://chungjaehong.github.io/TripleHome/">
+<link rel="alternate" hreflang="ko" href="https://chungjaehong.github.io/TripleHome/">
+<link rel="alternate" hreflang="en" href="https://chungjaehong.github.io/TripleHome/en/">
+<link rel="alternate" hreflang="x-default" href="https://chungjaehong.github.io/TripleHome/en/">
 <link rel="icon" type="image/png" sizes="64x64" href="https://chungjaehong.github.io/TripleHome/assets/apps/favicon-64.png">
 <link rel="icon" type="image/png" sizes="180x180" href="https://chungjaehong.github.io/TripleHome/assets/apps/logo-180.png">
 <link rel="apple-touch-icon" href="https://chungjaehong.github.io/TripleHome/assets/apps/logo-180.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Triple J Apps">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Triple J Apps — 무료 안드로이드 앱 5종 소개 및 다운로드">
 <meta property="og:description" content="Triple J Apps가 만든 안드로이드 앱 5종을 한곳에서 소개합니다. 픽셀아트 숫자 색칠하기, 무기 종이접기, 하루성경, 하루영어, 하루불경 — 특징과 Google Play 다운로드 링크, 개인정보처리방침을 확인하세요.">
 <meta property="og:url" content="https://chungjaehong.github.io/TripleHome/">
@@ -30,6 +34,17 @@
 <meta name="twitter:description" content="Triple J Apps가 만든 안드로이드 앱 5종을 한곳에서 소개합니다. 픽셀아트 숫자 색칠하기, 무기 종이접기, 하루성경, 하루영어, 하루불경 — 특징과 Google Play 다운로드 링크, 개인정보처리방침을 확인하세요.">
 <meta name="twitter:image" content="https://chungjaehong.github.io/TripleHome/assets/apps/og-cover.png">
 <meta name="twitter:image:alt" content="Triple J Apps — 무료 안드로이드 앱 5종 소개 및 다운로드">
+<script>
+(function(){
+  try{
+    if(localStorage.getItem('tj-lang')) return;
+    var ua=navigator.userAgent||'';
+    if(/bot|crawl|spider|slurp|bingpreview|mediapartners|google-inspectiontool|feedfetcher|facebookexternalhit|twitterbot|slackbot|discordbot|linkedinbot|whatsapp|preview/i.test(ua)) return;
+    var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';
+    if(l && !/^ko/i.test(l)) location.replace('en/');
+  }catch(e){}
+})();
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -391,6 +406,15 @@ ul{margin:0;padding:0;list-style:none}
   display:inline-grid;place-items:center;margin-left:4px;line-height:1;
 }
 .theme-btn:hover{border-color:var(--line-2)}
+.lang-switch{
+  display:inline-flex;align-items:center;gap:1px;margin-left:4px;padding:3px;
+  border:1px solid var(--line);border-radius:999px;background:var(--surface);
+  font-size:.76rem;font-weight:800;line-height:1;letter-spacing:.02em;
+}
+.lang-switch a,.lang-switch .on{padding:6px 8px;border-radius:999px;color:var(--muted);text-decoration:none}
+.lang-switch a:hover{color:var(--ink);background:var(--surface-2)}
+.lang-switch .on,.lang-switch .on:hover{background:var(--grad);color:#fff}
+.lang-switch .sep{color:var(--line-2);padding:0 1px}
 
 /* buttons */
 .btn{
@@ -629,7 +653,9 @@ ul{margin:0;padding:0;list-style:none}
 @media (max-width: 600px){
   .wrap{padding:0 16px}
   .site-nav a.hide-sm{display:none}
-  .site-head .wrap{height:58px;gap:10px}
+  .site-head .wrap{height:58px;gap:8px}
+  .lang-switch{margin-left:2px}
+  .lang-switch a{padding:6px 7px}
   .detail-hero{grid-template-columns:1fr;gap:16px;padding-top:16px}
   .detail-icon{width:96px;height:96px;border-radius:24px}
   .panel{padding:20px 18px}
@@ -650,6 +676,7 @@ ul{margin:0;padding:0;list-style:none}
       <a href="index.html#apps">앱</a>
       <a href="index.html#about" class="hide-sm">소개</a>
       <a href="mailto:esizjh@gmail.com" class="hide-sm">문의</a>
+      <div class="lang-switch" role="group" aria-label="언어"><a href="index.html" hreflang="ko" lang="ko" class="on" aria-current="true" onclick="try{localStorage.setItem('tj-lang','ko')}catch(e){}">KO</a><span class="sep" aria-hidden="true">/</span><a href="en/" hreflang="en" lang="en" onclick="try{localStorage.setItem('tj-lang','en')}catch(e){}">EN</a></div>
       <button class="theme-btn" id="themeToggle" type="button" aria-label="다크 모드로 전환" title="라이트/다크 모드 전환">🌙</button>
     </nav>
   </div>
