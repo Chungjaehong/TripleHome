@@ -513,6 +513,7 @@ ul{margin:0;padding:0;list-style:none}
 }
 .card-meta{font-size:.78rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px}
 .card-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:6px}
+.card-actions .btn{padding:8px 13px;font-size:.82rem}
 .card-links{display:flex;flex-wrap:wrap;gap:12px;font-size:.79rem;color:var(--muted);padding-top:4px;border-top:1px dashed var(--line)}
 .card-links a{color:var(--muted);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
 .card-links a:hover{color:var(--brand)}
@@ -543,7 +544,7 @@ ul{margin:0;padding:0;list-style:none}
 .crumb a{color:var(--muted)}
 .crumb a:hover{color:var(--brand)}
 .crumb span[aria-current]{color:var(--ink-2);font-weight:600}
-.detail-hero{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:26px 0 40px;position:relative}
+.detail-hero{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;padding:26px 0 40px;position:relative}
 .detail-hero::before{
   content:"";position:absolute;inset:-60px -20vw auto;height:340px;z-index:-1;
   background:radial-gradient(46% 70% at 22% 30%, color-mix(in srgb, var(--a) 20%, transparent), transparent 70%),
@@ -551,7 +552,7 @@ ul{margin:0;padding:0;list-style:none}
   pointer-events:none;
 }
 .detail-icon{
-  width:128px;height:128px;border-radius:30px;
+  width:128px;height:128px;border-radius:30px;margin-top:8px;
   box-shadow:0 16px 34px rgba(15,23,42,.24);
   border:1px solid rgba(255,255,255,.14);
 }
@@ -763,7 +764,7 @@ ul{margin:0;padding:0;list-style:none}
         </div>
         <p class="card-desc">6개 카테고리 1,020문장의 실전 영어 회화를 원어민 TTS로 듣고 빈칸·뜻 퀴즈로 복습하며 매일 한 문장씩 익힙니다.</p>
         <div class="chips"><span class="chip">1,020문장</span><span class="chip">원어민 TTS</span><span class="chip">빈칸·뜻 퀴즈</span></div>
-        <div class="card-meta"><span>대상 만 13세 이상</span><span>한국어 (회화 문장은 영어)</span></div>
+        <div class="card-meta"><span>대상 만 13세 이상</span><span>한국어 전용</span></div>
         <div class="card-actions">
           <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.triplej.dailyenglish" target="_blank" rel="noopener" aria-label="하루영어 Google Play 스토어 Google Play에서 보기"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .78.85 1.26 1.52.86l11.2-6.86a1 1 0 0 0 0-1.72L9.52 4.28A1 1 0 0 0 8 5.14z"/></svg><span>Google Play에서 보기</span></a>
           <a class="btn btn-ghost btn-sm" href="daily-english.html">자세히 보기</a>
@@ -784,7 +785,7 @@ ul{margin:0;padding:0;list-style:none}
         </div>
         <p class="card-desc">365일 오늘의 법문과 전통 경전 30종(216절)을 독경·목탁과 함께. 108 염주·108배, 명상 타이머, 불교 퀴즈 122문제.</p>
         <div class="chips"><span class="chip">365일 법문</span><span class="chip">경전 30종</span><span class="chip">6개 언어</span></div>
-        <div class="card-meta"><span>대상 만 13세 이상</span><span>한국어 · English · 日本語 · 繁體中文 · ไทย · မြန်မာ</span></div>
+        <div class="card-meta"><span>대상 만 13세 이상</span><span>6개 언어 지원</span></div>
         <div class="card-actions">
           <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.triplej.dailysutra" target="_blank" rel="noopener" aria-label="하루불경 Google Play 스토어 Google Play에서 보기"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .78.85 1.26 1.52.86l11.2-6.86a1 1 0 0 0 0-1.72L9.52 4.28A1 1 0 0 0 8 5.14z"/></svg><span>Google Play에서 보기</span></a>
           <a class="btn btn-ghost btn-sm" href="daily-sutra.html">자세히 보기</a>

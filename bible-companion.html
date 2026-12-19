@@ -428,6 +428,7 @@ ul{margin:0;padding:0;list-style:none}
 }
 .card-meta{font-size:.78rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px}
 .card-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:6px}
+.card-actions .btn{padding:8px 13px;font-size:.82rem}
 .card-links{display:flex;flex-wrap:wrap;gap:12px;font-size:.79rem;color:var(--muted);padding-top:4px;border-top:1px dashed var(--line)}
 .card-links a{color:var(--muted);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
 .card-links a:hover{color:var(--brand)}
@@ -458,7 +459,7 @@ ul{margin:0;padding:0;list-style:none}
 .crumb a{color:var(--muted)}
 .crumb a:hover{color:var(--brand)}
 .crumb span[aria-current]{color:var(--ink-2);font-weight:600}
-.detail-hero{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;padding:26px 0 40px;position:relative}
+.detail-hero{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;padding:26px 0 40px;position:relative}
 .detail-hero::before{
   content:"";position:absolute;inset:-60px -20vw auto;height:340px;z-index:-1;
   background:radial-gradient(46% 70% at 22% 30%, color-mix(in srgb, var(--a) 20%, transparent), transparent 70%),
@@ -466,7 +467,7 @@ ul{margin:0;padding:0;list-style:none}
   pointer-events:none;
 }
 .detail-icon{
-  width:128px;height:128px;border-radius:30px;
+  width:128px;height:128px;border-radius:30px;margin-top:8px;
   box-shadow:0 16px 34px rgba(15,23,42,.24);
   border:1px solid rgba(255,255,255,.14);
 }
