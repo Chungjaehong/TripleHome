@@ -135,7 +135,7 @@
         <li>앱은 <b>회원가입도 로그인도 없고</b>, 이름·전화번호·주소·이메일 같은 개인정보를 <b>수집하지 않습니다.</b></li>
         <li><b>즐겨찾기, 최근 편집한 카드, 받는 사람·보내는 사람 이름, 카드 문구, 글자 꾸미기 설정, 리마인더 설정은 오직 이용자의 기기 안에만</b> 저장되며, 개발자나 외부 서버로 <b>전송되지 않습니다.</b></li>
         <li>앱은 <b>Google AdMob 광고 SDK</b>를 사용하며, 이 SDK만 광고 게재를 위해 기기 정보와 <b>광고 식별자</b>를 처리할 수 있습니다. 광고 콘텐츠 등급은 <b>MA(성인용)</b>이고, <b>맞춤형이 아닌 광고</b>만 요청합니다. (3장)</li>
-        <li><b>갤러리 저장</b>은 이용자가 버튼을 눌렀을 때만 카드 이미지를 기기 갤러리에 저장하며, 이를 위해 사진·미디어 접근 권한을 요청합니다. (6장)</li>
+        <li><b>갤러리 저장</b>은 이용자가 버튼을 눌렀을 때만 카드 이미지를 기기 갤러리에 저장합니다. Android 13 이상은 별도의 사진·미디어 읽기 권한 없이 시스템 MediaStore로 저장하며, Android 12 이하에서만 저장소 권한을 요청합니다. (6장)</li>
         <li>아침 인사 리마인더는 기기 안에서 예약되는 <b>로컬 알림</b>이며, 앱이 알림 서버로 내용을 보내지 않습니다. (6장)</li>
         <li>카드 그림과 문구는 모두 이 앱을 위해 직접 만들었으며, 이용자가 만든 카드는 보기 좋게 저장·공유할 목적 외에 사용되지 않습니다.</li>
         <li>앱을 지우면 기기에 저장된 기록도 함께 지워집니다.</li>
@@ -221,8 +221,7 @@
     <table>
       <tr><th>인터넷 (INTERNET)</th><td>광고 불러오기 (카드 고르기·꾸미기·갤러리 저장은 인터넷 없이 동작)</td></tr>
       <tr><th>네트워크 상태 (ACCESS_NETWORK_STATE)</th><td>광고를 불러올 수 있는 연결인지 확인</td></tr>
-      <tr><th>사진 · 미디어 (READ_MEDIA_IMAGES, Android 13 이상)</th><td><b>갤러리 저장</b> — [갤러리 저장]을 누를 때 카드 이미지를 사진 앨범에 저장하기 위해 요청하며, 이용자의 기존 사진을 읽어 다른 곳으로 보내지 않습니다</td></tr>
-      <tr><th>저장소 (READ/WRITE_EXTERNAL_STORAGE, Android 12 이하)</th><td>Android 12 이하에서 같은 갤러리 저장을 위해 사용 (앱 프레임워크가 남기는 레거시 권한)</td></tr>
+      <tr><th>저장소 (READ/WRITE_EXTERNAL_STORAGE, Android 12 이하)</th><td>Android 12 이하에서만 <b>갤러리 저장</b>을 위해 사용 (앱 프레임워크가 남기는 레거시 권한). Android 13 이상은 시스템 MediaStore로 저장하며 사진·미디어 읽기 권한(READ_MEDIA_IMAGES)을 요청하지 않고 이용자의 기존 사진도 읽지 않습니다</td></tr>
       <tr><th>알림 (POST_NOTIFICATIONS)</th><td>아침 인사 리마인더 — 설정에서 알림을 켤 때만 요청</td></tr>
       <tr><th>정확한 알람 (SCHEDULE_EXACT_ALARM)</th><td>선택한 시각 정각에 아침 인사 리마인더 표시 (Android 14 이상에서는 '알람 및 리마인더' 허용 필요)</td></tr>
       <tr><th>재부팅 시 알림 복원 (RECEIVE_BOOT_COMPLETED)</th><td>기기를 다시 켠 뒤에도 예약한 아침 인사 리마인더를 유지</td></tr>
@@ -268,7 +267,7 @@
         <li>There is <b>no sign-up and no login</b>, and the app <b>does not collect</b> personal information such as your name, phone number, address or email address.</li>
         <li><b>Your favorites, recently edited cards, recipient and sender names, card messages, text style settings and reminder settings are stored only on your device</b> and are <b>never sent</b> to the developer or any server.</li>
         <li>The app uses the <b>Google AdMob advertising SDK</b>. Only this SDK may process device information and the <b>advertising ID</b> to serve ads. The maximum ad content rating is <b>MA</b> (mature audiences), and ads are requested as <b>non-personalised</b> only. (Section 3)</li>
-        <li><b>Save to gallery</b> writes the card image to your device's photo album only when you tap the button, and asks for photo/media access for that purpose. (Section 6)</li>
+        <li><b>Save to gallery</b> writes the card image to your device's photo album only when you tap the button. On Android 13 and above it saves through the system MediaStore without any photo/media read permission; only Android 12 and below asks for storage permission. (Section 6)</li>
         <li>Morning greeting reminders are <b>local notifications</b> scheduled on the device; the app sends no notification content to a server. (Section 6)</li>
         <li>Every card illustration and phrase was made for this app, and the cards you make are used only to be saved and shared as you choose.</li>
         <li>Deleting the app deletes the data stored on your device.</li>
@@ -354,8 +353,7 @@
     <table>
       <tr><th>Internet (INTERNET)</th><td>Loading ads (choosing cards, decorating and saving to gallery work offline)</td></tr>
       <tr><th>Network state (ACCESS_NETWORK_STATE)</th><td>Checking whether ads can be loaded</td></tr>
-      <tr><th>Photos &amp; media (READ_MEDIA_IMAGES, Android 13+)</th><td><b>Save to gallery</b> — asked when you tap [Save to gallery] to write the card image into your photo album; your existing photos are not read or sent anywhere</td></tr>
-      <tr><th>Storage (READ/WRITE_EXTERNAL_STORAGE, Android 12 and below)</th><td>The same gallery save on Android 12 and below (legacy permission declared by the app framework)</td></tr>
+      <tr><th>Storage (READ/WRITE_EXTERNAL_STORAGE, Android 12 and below)</th><td>Used only for <b>Save to gallery</b> on Android 12 and below (legacy permission declared by the app framework). On Android 13 and above the app saves through the system MediaStore without any photos &amp; media read permission (READ_MEDIA_IMAGES) and never reads your existing photos</td></tr>
       <tr><th>Notifications (POST_NOTIFICATIONS)</th><td>Morning greeting reminder — asked only when you turn the reminder on in settings</td></tr>
       <tr><th>Exact alarms (SCHEDULE_EXACT_ALARM)</th><td>Showing the morning greeting reminder at the exact hour you choose (on Android 14+ you need to allow "Alarms &amp; reminders")</td></tr>
       <tr><th>Restore alarms after reboot (RECEIVE_BOOT_COMPLETED)</th><td>Keeping your scheduled morning reminder after the device restarts</td></tr>
