@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하루일기 개인정보처리방침 · Daily Diary Privacy Policy</title>
+<meta name="description" content="하루일기(Daily Diary, com.triplej.dailydiary) Android 앱의 개인정보처리방침 (한국어 / English). 기기 안에만 저장되는 일기·감정 스티커·데코·테마·설정·PIN(소금값+salted hash), Google AdMob 배너·전면 광고(비맞춤형·MA·만 13세 이상), 매일 일기 알림(POST_NOTIFICATIONS·SCHEDULE_EXACT_ALARM), 사진·미디어·저장소 권한 미사용 안내.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://chungjaehong.github.io/TripleHome/daily-diary-privacy.html">
+<meta name="theme-color" content="#FFF6EE">
+<style>
+  :root {
+    --bg: #FFF6EE;
+    --bg-2: #FFEADB;
+    --card: #FFFDFA;
+    --tint: #FFF2E6;
+    --ink: #5A4438;
+    --ink-strong: #43302A;
+    --soft: #8C7263;
+    --faint: #BCA596;
+    --line: #F3DFD1;
+    --brand: #E5794C;
+    --brand-deep: #C25F36;
+    --brand-dark: #A64C27;
+    --brand-pale: #FFEEE3;
+    --peach-pale: #FFE8DB;
+    --peach-line: #FFD3BE;
+    --mint: #2E9E85;
+    --mint-deep: #1E7C67;
+    --mint-dark: #176452;
+    --mint-pale: #E1F8F1;
+    --mint-line: #BFEADF;
+    --gold: #C98A1E;
+    --gold-pale: #FFF3D6;
+    --gold-line: #F3DC9C;
+    --info: #3C6E91;
+    --info-pale: #E3F1FB;
+    --info-line: #BFDCEF;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(1100px 520px at 50% -140px, #E1F8F1 0%, var(--bg) 62%) no-repeat, var(--bg);
+    color: var(--ink);
+    font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 80px; }
+  header.hero {
+    background: linear-gradient(135deg, #C95F37 0%, #E5794C 46%, #41AE97 135%);
+    color: #FFFFFF;
+    border-radius: 24px;
+    padding: 26px 24px;
+    margin-bottom: 22px;
+    border: 1px solid rgba(255, 255, 255, .35);
+    box-shadow: 0 14px 34px rgba(194, 95, 54, .24);
+  }
+  header.hero h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -.4px; }
+  header.hero p { margin: 0; font-size: 14px; color: rgba(255, 255, 255, .93); }
+  .langnav { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+  .langnav a {
+    color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, .65); padding: 6px 14px; border-radius: 999px;
+    background: rgba(255, 255, 255, .12);
+  }
+  .langnav a:hover { background: rgba(255, 255, 255, .26); }
+  section.lang { margin-top: 34px; }
+  h2.langtitle {
+    font-size: 15px; font-weight: 800; color: var(--brand-dark);
+    letter-spacing: .06em; text-transform: uppercase;
+    margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--line);
+  }
+  h1.doc { font-size: 26px; margin: 0 0 4px; letter-spacing: -.6px; color: var(--ink-strong); }
+  h3 { font-size: 18px; margin: 26px 0 8px; letter-spacing: -.3px; color: var(--ink-strong); }
+  p, li { font-size: 15px; color: var(--ink); }
+  .meta { font-size: 13.5px; color: var(--soft); margin: 0 0 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 18px 20px; margin: 14px 0;
+  }
+  .card.tint { background: var(--tint); }
+  .card.peach { background: var(--peach-pale); border-color: var(--peach-line); }
+  .card.mint { background: var(--mint-pale); border-color: var(--mint-line); }
+  .card.gold { background: var(--gold-pale); border-color: var(--gold-line); }
+  .card.info { background: var(--info-pale); border-color: var(--info-line); }
+  .card.summary { border-left: 5px solid var(--brand); }
+  .card.warn { border-left: 5px solid var(--mint); }
+  .card.summary ul { margin: 6px 0 0; padding-left: 18px; }
+  .card.summary li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14.5px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--soft); font-weight: 700; width: 32%; background: var(--tint); }
+  tr:last-child td, tr:last-child th { border-bottom: none; }
+  a { color: var(--brand-dark); font-weight: 600; }
+  code { background: var(--brand-pale); color: var(--brand-deep); padding: 1px 6px; border-radius: 6px; font-size: 13.5px; }
+  .contact { font-weight: 800; color: var(--brand-dark); }
+  footer { margin-top: 40px; font-size: 13px; color: var(--faint); text-align: center; line-height: 1.9; }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #241C18; --bg-2: #1C1512; --card: #30251F; --tint: #382B24;
+      --ink: #F0E5DB; --ink-strong: #FFF7F0; --soft: #C0AC9E; --faint: #9C897B;
+      --line: #49382E; --brand: #FFB68D; --brand-deep: #FFD0B5; --brand-dark: #FFD8C3;
+      --brand-pale: #3D2B21; --peach-pale: #3A2820; --peach-line: #5A3D2F;
+      --mint: #7FDCC8; --mint-deep: #9FE8D8; --mint-dark: #B8F0E3;
+      --mint-pale: #1F3A34; --mint-line: #2E544C;
+      --gold: #F1C666; --gold-pale: #3A3222; --gold-line: #5E4F2E;
+      --info: #9DC7E8; --info-pale: #22343F; --info-line: #3A5364;
+    }
+    body { background: var(--bg); }
+    .card.mint { border-color: var(--mint-line); }
+    .card.peach { border-color: var(--peach-line); }
+    .card.gold { border-color: var(--gold-line); }
+    .card.info { border-color: var(--info-line); }
+    th { background: var(--tint); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>하루일기 · Daily Diary</h1>
+    <p>개인정보처리방침 · Privacy Policy</p>
+    <nav class="langnav">
+      <a href="#ko">한국어</a>
+      <a href="#en">English</a>
+      <a href="mailto:esizjh@gmail.com">문의 esizjh@gmail.com</a>
+    </nav>
+  </header>
+
+  <!-- ===================== 한국어 ===================== -->
+  <section class="lang" id="ko" lang="ko">
+    <h2 class="langtitle">한국어</h2>
+    <h1 class="doc">하루일기 개인정보처리방침</h1>
+    <p class="meta">시행일: 2026년 12월 23일 · 최종 수정: 2026년 12월 23일</p>
+
+    <p>하루일기(Daily Diary, 패키지 <code>com.triplej.dailydiary</code>, 이하 "앱")는 Triple J Apps(이하 "개발자")가 만든 안드로이드 앱입니다. 이 방침은 앱이 일기·감정 스티커·꾸미기 데코·설정과 PIN 정보를 어떻게 다루고, 무엇을 다루지 않는지 알려 드립니다.<br>
+    문의: <span class="contact">esizjh@gmail.com</span></p>
+
+    <div class="card summary">
+      <strong>한눈에 보기</strong>
+      <ul>
+        <li>앱은 <b>회원가입도 로그인도 없고</b>, 이름·전화번호·주소·이메일 같은 개인정보를 <b>수집하지 않습니다.</b></li>
+        <li><b>일기, 감정 스티커, 날씨, 태그, 꾸미기 데코 스티커 배치, 테마·종이 속지·글꼴, 알림·언어 설정은 오직 이용자의 기기 안(AsyncStorage <code>daily-diary:v1</code>)에만</b> 저장되며, 개발자나 외부 서버로 <b>전송되지 않습니다.</b></li>
+        <li><b>4자리 PIN</b>은 평문으로 저장하지 않고 <b>소금값(salt)과 salted hash</b>만 기기에 저장합니다. PIN 확인도 기기 안에서만 이루어집니다. (2장)</li>
+        <li>앱은 <b>Google AdMob 광고 SDK</b>를 사용하며, 이 SDK만 광고 게재를 위해 기기 정보와 <b>광고 식별자</b>를 처리할 수 있습니다. 광고는 <b>배너·전면</b> 두 가지이고 콘텐츠 등급은 <b>MA(성인용)</b>, <b>만 13세 이상</b> 대상이며, <b>맞춤형이 아닌 광고</b>만 요청합니다. (3장)</li>
+        <li>매일 일기 알림은 기기 안에서 예약되는 <b>로컬 알림</b>이며, 정확한 시각에 울리도록 <b>알림·알람 권한</b>(<code>POST_NOTIFICATIONS</code>·<code>SCHEDULE_EXACT_ALARM</code>)을 사용합니다. 앱이 알림 서버로 내용을 보내지 않습니다. (5장)</li>
+        <li>앱은 사진·동영상·파일을 읽거나 저장하지 않으며 <b><code>READ_MEDIA_IMAGES</code>·<code>READ_MEDIA_VIDEO</code>·<code>STORAGE</code> 권한을 사용하지 않습니다.</b> APK의 권한 목록에서도 0건입니다. (4장)</li>
+        <li>앱을 지우면 기기에 저장된 일기와 기록도 함께 지워집니다.</li>
+      </ul>
+    </div>
+
+    <h3>1. 앱이 수집하지 않는 정보</h3>
+    <p>앱은 아래 정보를 <b>수집하거나 외부로 전송하지 않습니다.</b></p>
+    <ul>
+      <li>이름, 생년월일, 전화번호, 주소, 이메일 주소</li>
+      <li>연락처, 위치 정보, 마이크·카메라로 얻는 소리나 영상, 사진·동영상·파일</li>
+      <li>결제 정보 — 앱에는 결제 정보를 입력하는 칸이 없고, 현재 실제 결제 기능이 없습니다. 화면의 후원하기는 테스트 모드이며 금액·날짜 기록만 기기에 저장됩니다.</li>
+      <li>이용자가 적은 일기 제목·본문·태그 — 일기를 보여 주고 달력·통계·검색을 계산하는 데만 쓰이며 기기 밖으로 전송되지 않습니다.</li>
+    </ul>
+    <p>앱은 자체 서버를 운영하지 않으며, 계정을 만들지도 않습니다. 일기 저장, 감정 달력, 연속 기록·감정 통계 계산, 테마·속지·글꼴 적용, PIN 확인은 모두 기기 안에서 이루어지며, 광고를 제외한 기능은 인터넷 없이 동작합니다.</p>
+
+    <h3>2. 기기에 저장되는 정보</h3>
+    <p>앱은 아래 항목을 기기 내부 저장소(AsyncStorage, 키 <code>daily-diary:v1</code>)에만 저장하며, 개발자는 이 내용을 받아 보지 못합니다.</p>
+    <table>
+      <tr><th>일기</th><td>날짜(하루 1편), 감정 스티커 8종 중 1종(행복해·설레·평온해·피곤해·속상해·화나·감사해·특별한 날), 날씨 5종 중 선택(맑음·흐림·비·눈·바람), 제목(선택, 최대 60자), 본문(최대 8,000자), 태그(최대 6개), 만든 시각·고친 시각</td></tr>
+      <tr><th>꾸미기 데코 스티커</th><td>일기마다 종이 위에 붙인 데코 스티커 최대 8개 — 종류(16종), 종이 위 위치(가로·세로 비율), 크기(0.6~1.8배), 회전 각도(−180°~180°)</td></tr>
+      <tr><th>테마 · 속지 · 글꼴</th><td>색상 테마 5종(크림 피치·민트 소다·라벤더 밀크·버터 레몬·벚꽃 핑크), 종이 속지 3종(무지·줄노트·모눈), 글꼴 4종(기본 고딕·고운 돋움·고운 바탕·손글씨)</td></tr>
+      <tr><th>4자리 PIN 잠금</th><td>잠금 켜짐/꺼짐, <b>소금값(16자리 hex)</b>과 <b>salted hash(32자리 hex)</b> — PIN 숫자 4자리 자체(평문)는 저장하지 않습니다. 해시는 기기 안에서 PIN과 소금값으로 여러 라운드(200회) 계산해 만들며, PIN 확인도 기기 안에서만 합니다. 잠금을 끄면 저장된 소금값과 해시를 비웁니다.</td></tr>
+      <tr><th>알림 설정</th><td>매일 일기 알림 켜짐/꺼짐, 알림 시각(8·10·12·15·18·20·21·22시 중 선택, 기본 20시)</td></tr>
+      <tr><th>표시 언어</th><td>기기 언어 자동 / 한국어 / English</td></tr>
+      <tr><th>후원 기록(테스트 모드)</th><td>날짜·금액·상품 ID 기록과 광고 제거 종료 시각 (현재 실제 결제는 없음)</td></tr>
+      <tr><th>앱 이용 상태</th><td>온보딩 완료 여부, 화면별 안내(코치마크) 확인 여부, 별점 유도 표시 여부와 평가 점수·다시 알림 시각, 실행 횟수</td></tr>
+    </table>
+    <ul>
+      <li>이 값들은 <b>기기 밖으로 전송되지 않습니다.</b> 일기 제목·본문·태그는 사적인 내용일 수 있지만, 앱 밖으로 나가는 경로는 이용자가 직접 [일기 공유]·[텍스트로 백업·공유]·[앱 공유]를 누르거나 문의 메일을 보내는 경우뿐입니다. (6장)</li>
+      <li>앱 안의 <b>[더 보기 → 일기 모두 지우기]</b>를 누르면 저장된 일기가 모두 지워집니다. 테마·알림·PIN·언어 같은 설정과 후원 기록은 남습니다.</li>
+      <li>앱을 삭제하면 기기에 저장된 값도 함께 삭제됩니다.</li>
+    </ul>
+
+    <h3>3. 광고 (Google AdMob)</h3>
+    <p>앱은 무료로 제공되며, <b>Google AdMob</b> 광고가 아래 두 가지 형태로 표시됩니다.</p>
+    <table>
+      <tr><th>배너 광고</th><td>일기장(홈)에서 <b>앱을 종료하려 할 때 뜨는 종료 확인 팝업</b>의 하단 배너. 상시 배너나 화면 곳곳의 배너는 표시하지 않습니다.</td></tr>
+      <tr><th>전면 광고</th><td><b>일기를 저장한 뒤</b> 표시됩니다. 직전 노출 후 <b>45초</b> 동안 다시 표시하지 않습니다.</td></tr>
+    </table>
+
+    <div class="card mint">
+      <strong>광고 설정</strong>
+      <ul>
+        <li>이 앱은 <b>만 13세 이상</b> 이용자를 대상으로 만들었고, 광고 콘텐츠 등급은 <b>MA(성인용)</b>입니다.</li>
+        <li>아동 대상으로 지정하지 않았으며, 만 14세 미만 이용자 동의 설정도 적용하지 않습니다.</li>
+        <li>모든 광고는 <b>맞춤형이 아닌 광고(비맞춤형)</b>로만 요청합니다. 이용자가 적은 일기 제목·본문이나 앱 사용 기록을 바탕으로 광고를 고르지 않습니다.</li>
+        <li>앱은 이용자가 적은 일기 내용을 광고 SDK에 전달하지 않으며, 광고 식별자를 맞춤형 광고에 사용하지 않습니다.</li>
+      </ul>
+    </div>
+
+    <p>광고를 제공하고 부정 사용을 막기 위해 <b>Google LLC</b>와 Google 광고 SDK가 아래 정보를 수집·처리할 수 있습니다. 이 정보는 위와 같이 맞춤형이 아닌 광고의 게재와 관리에만 쓰입니다.</p>
+    <ul>
+      <li>광고 식별자(Android 광고 ID)와 기기 식별 정보</li>
+      <li>기기 종류, 운영체제 버전, 언어, 화면 크기 같은 기기 정보</li>
+      <li>IP 주소(이를 바탕으로 한 대략적인 지역)</li>
+      <li>광고 노출·클릭 등 광고와 관련된 앱 사용 기록</li>
+    </ul>
+    <p>앱은 이 정보를 따로 읽거나 보관하지 않으며, 개발자는 개별 이용자를 알아볼 수 있는 형태로 제공받지 않습니다.</p>
+    <ul>
+      <li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+      <li>Google의 광고 관련 정보: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a></li>
+      <li>광고 개인 최적화 끄기: 기기의 <b>[설정 → Google → 광고]</b>에서 "광고 개인 최적화"를 끄거나 광고 ID를 재설정·삭제할 수 있습니다.</li>
+    </ul>
+    <p>앱의 <b>후원하기</b>로 동참하시면 <b>30일 동안</b> 전면광고와 종료 팝업 배너가 표시되지 않으며, 이 기간에는 광고를 요청하지 않습니다. (현재 후원하기는 테스트 모드입니다.)</p>
+
+    <h3>4. 앱이 요청하는 권한과 사용하지 않는 권한</h3>
+    <table>
+      <tr><th>알림<br><code>POST_NOTIFICATIONS</code></th><td>매일 일기 알림을 보여 주는 데만 씁니다. Android 13 이상에서 요청합니다. (5장)</td></tr>
+      <tr><th>정확한 알람<br><code>SCHEDULE_EXACT_ALARM</code></th><td>일기 알림을 정해진 시각에 1분 오차 없이 울리도록 예약하는 데만 씁니다. Android 14 이상에서 [앱 정보 → 알람 및 리마인더] 설정 화면으로 바로 이동할 수 있습니다.</td></tr>
+      <tr><th>진동<br><code>VIBRATE</code></th><td>일기 저장·버튼을 누를 때 가벼운 진동(햅틱)을 주는 데만 씁니다.</td></tr>
+      <tr><th>인터넷<br><code>INTERNET</code></th><td>광고 표시에만 씁니다. 일기·설정 데이터는 어디로도 보내지 않습니다.</td></tr>
+      <tr><th>사진·미디어·저장소<br><code>READ_MEDIA_IMAGES</code> 등</th><td><b>사용하지 않습니다.</b> 앱은 사진·동영상·파일을 읽거나 저장하지 않으며, APK의 권한 목록에서 <code>READ_MEDIA_IMAGES</code>·<code>READ_MEDIA_VIDEO</code>·<code>READ_EXTERNAL_STORAGE</code>·<code>WRITE_EXTERNAL_STORAGE</code>가 <b>0건</b>입니다. 카메라·마이크·위치·연락처 권한도 사용하지 않습니다. 사진을 첨부하는 대신 앱에 들어 있는 데코 스티커로 일기를 꾸밉니다.</td></tr>
+    </table>
+    <div class="card tint">
+      <p style="margin:0">참고: 광고·알림·배지 관련 라이브러리를 합치면서 <code>WAKE_LOCK</code>, <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>AD_ID</code>(광고 ID), <code>ACCESS_ADSERVICES_AD_ID</code>·<code>ACCESS_ADSERVICES_ATTRIBUTION</code>·<code>ACCESS_ADSERVICES_TOPICS</code>, <code>FOREGROUND_SERVICE</code>, <code>com.google.android.c2dm.permission.RECEIVE</code>, 일부 제조사 런처의 배지 권한이 매니페스트에 함께 들어 있습니다. 이는 알림 예약과 광고 표시를 위한 SDK 권한이며, 앱은 이 권한으로 사진·파일·연락처·위치를 읽거나 저장하지 않습니다.</p>
+    </div>
+
+    <h3>5. 매일 일기 알림 (로컬 알림)</h3>
+    <p>이용자가 알림을 켜고 시각을 고르면, 앱은 기기 안에서 매일 같은 시각에 울리는 <b>로컬 알림</b>을 예약합니다(알림 채널 <code>diary-daily-reminder</code>). 알림 제목과 내용은 "📔 오늘의 일기를 써 볼까요?" / "하루일기를 열어 오늘의 마음을 기록해 보세요."처럼 <b>기기 안에 들어 있는 고정 문구</b>이며, 일기 내용이나 푸시 알림 서버·외부 서비스로 전송되지 않습니다.</p>
+    <ul>
+      <li>알림 시각은 8·10·12·15·18·20·21·22시 중 고를 수 있고, 정확한 시각에 울리도록 기기의 '알람 및 리마인더' 기능(정확 알람)으로 예약합니다.</li>
+      <li>알림은 [더 보기]에서 끄거나 시각을 바꿀 수 있으며, 끄면 예약된 알림이 취소됩니다.</li>
+      <li>앱의 알림 권한을 끄면 알림이 울리지 않습니다. 알림 권한이 없어도 앱의 다른 기능은 모두 쓸 수 있습니다.</li>
+      <li>일부 기기에서 정확한 시각 알람이 제한될 수 있으며, 이 경우 안내에 따라 [알람 및 리마인더] 설정을 허용하면 됩니다.</li>
+    </ul>
+
+    <h3>6. 백업·공유·외부 연결</h3>
+    <ul>
+      <li>[더 보기 → 텍스트로 백업·공유]는 전체 일기를 정리한 <b>글 요약</b>을 만들어 기기의 기본 공유 화면으로 전달합니다. 이용자가 고른 앱(메신저·메모 등)으로만 전달되며, 개발자는 사본을 받지 않습니다.</li>
+      <li>[일기 공유]는 보고 있는 일기 한 편의 글을 기기의 공유 화면으로 전달합니다.</li>
+      <li>[앱 공유]는 앱 소개 글과 스토어 주소를 기기의 공유 화면으로 전달합니다. [스토어 별점 · 리뷰]는 Play 스토어의 앱 페이지를 엽니다.</li>
+      <li>별점에서 1~3점을 고르면 의견을 보내는 메일 앱이 열립니다. 메일은 이용자가 보내기를 누를 때만 발송됩니다.</li>
+      <li>문의 메일 주소는 <span class="contact">esizjh@gmail.com</span> 입니다.</li>
+    </ul>
+
+    <h3>7. 데이터 보관·삭제</h3>
+    <ul>
+      <li><b>보관</b> — 앱 데이터는 이용자의 기기에만 보관되며, 개발자는 보관하거나 열람하지 않습니다. 별도의 보관 기간 제한은 없으며, 이용자가 삭제할 때까지 기기에 남습니다.</li>
+      <li><b>삭제</b> — 일기 한 편은 [일기 수정 → 이 일기 지우기]로, 모든 일기는 [더 보기 → 일기 모두 지우기]로 지울 수 있고, 앱을 삭제하면 기기에 저장된 모든 값이 함께 삭제됩니다.</li>
+      <li>앱은 서버에 계정이나 데이터를 두지 않으므로, 개발자에게 별도로 삭제를 요청할 계정 데이터가 없습니다.</li>
+      <li>참고: 이용자가 기기의 Android 자동 백업 기능을 켜 둔 경우, 운영체제가 앱 데이터를 이용자 본인의 Google 계정 백업에 포함할 수 있습니다. 이 백업은 이용자의 기기 설정에 따르며, 개발자는 접근할 수 없습니다.</li>
+    </ul>
+
+    <h3>8. 제3자 서비스</h3>
+    <p>앱이 사용하는 외부 서비스는 Google AdMob(광고)과 Google Play 스토어(앱 배포·별점)뿐입니다. 이들 서비스에는 각 회사의 개인정보처리방침이 적용됩니다. 앱은 이용자의 데이터를 판매하거나 다른 회사에 제공하지 않습니다.</p>
+
+    <h3>9. 아동의 개인정보</h3>
+    <p>앱은 <b>만 13세 이상</b> 이용자를 대상으로 하며, 만 13세 미만 아동을 대상으로 하지 않습니다. 개발자는 아동의 개인정보를 고의로 수집하지 않습니다. 만 13세 미만 아동이 앱을 사용한 사실을 알게 되면 문의처로 알려 주세요.</p>
+
+    <h3>10. 방침 변경</h3>
+    <p>앱의 기능이나 광고 방식이 바뀌면 이 방침을 고쳐 이 페이지에 올리고, 시행일을 갱신합니다. 중요한 변경이 있으면 앱 안의 안내 화면이나 이 페이지에서 알려 드립니다.</p>
+
+    <h3>11. 문의</h3>
+    <p>이 방침이나 앱의 개인정보 처리에 대해 궁금한 점이 있으면 <span class="contact">esizjh@gmail.com</span> 로 연락해 주세요.</p>
+  </section>
+
+  <!-- ===================== English ===================== -->
+  <section class="lang" id="en" lang="en">
+    <h2 class="langtitle">English</h2>
+    <h1 class="doc">Daily Diary Privacy Policy</h1>
+    <p class="meta">Effective: December 23, 2026 · Last updated: December 23, 2026</p>
+
+    <p>Daily Diary (하루일기, package <code>com.triplej.dailydiary</code>, the "App") is an Android app made by Triple J Apps (the "Developer"). This policy explains how the App handles diary entries, mood stickers, deco stickers, settings, and PIN information, and what it does not handle.<br>
+    Contact: <span class="contact">esizjh@gmail.com</span></p>
+
+    <div class="card summary">
+      <strong>At a glance</strong>
+      <ul>
+        <li>The App has <b>no sign-up and no login</b>, and <b>does not collect</b> personal information such as your name, phone number, address, or email.</li>
+        <li><b>Your diary entries, mood stickers, weather, tags, deco sticker layout, theme, paper style, font, reminder and language settings are stored only on your device</b> (AsyncStorage <code>daily-diary:v1</code>) and are <b>never sent</b> to the Developer or any external server.</li>
+        <li>Your <b>4-digit PIN</b> is never stored in plain text: only a <b>salt and a salted hash</b> are kept on your device, and PIN verification happens only on your device. (Section 2)</li>
+        <li>The App uses the <b>Google AdMob advertising SDK</b>, and only that SDK may process device information and the <b>advertising ID</b> to serve ads. Ads are <b>banner and interstitial</b>; the content rating is <b>MA (Mature)</b>, the App is for <b>ages 13 and up</b>, and only <b>non-personalized ads</b> are requested. (Section 3)</li>
+        <li>The daily diary reminder is a <b>local notification</b> scheduled on your device, using <b>notification and exact alarm permissions</b> (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>) so it can fire on time. The App does not send notification content to any server. (Section 5)</li>
+        <li>The App does not read or save photos, videos, or files and <b>does not use <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, or <code>STORAGE</code> permissions.</b> The APK requests none of them. (Section 4)</li>
+        <li>Uninstalling the App deletes the diaries and records stored on your device.</li>
+      </ul>
+    </div>
+
+    <h3>1. Information the App does not collect</h3>
+    <p>The App <b>does not collect or transmit</b> the following:</p>
+    <ul>
+      <li>Name, date of birth, phone number, address, email address</li>
+      <li>Contacts, location, audio or video from the microphone or camera, photos, videos, or files</li>
+      <li>Payment information — the App has no field for payment details and currently has no real payment feature. The in-app Support screen is in test mode and only stores the amount and date on your device.</li>
+      <li>Diary titles, bodies, and tags that you type — used only to show your diaries and calculate the calendar, stats, and search, never sent off your device.</li>
+    </ul>
+    <p>The App runs no server of its own and creates no account. Saving diaries, the mood calendar, streak and mood statistics, theme, paper and font settings, and PIN verification are all processed on your device. Every feature other than ads works without an internet connection.</p>
+
+    <h3>2. Information stored on your device</h3>
+    <p>The App stores the following only in your device's internal storage (AsyncStorage, key <code>daily-diary:v1</code>). The Developer cannot see any of it.</p>
+    <table>
+      <tr><th>Diary entries</th><td>Date (one entry per day), one of 8 mood stickers (Happy · Excited · Calm · Tired · Sad · Angry · Thankful · Special day), optional weather out of 5 (Sunny · Cloudy · Rain · Snow · Wind), title (optional, up to 60 characters), body (up to 8,000 characters), tags (up to 6), created and updated timestamps</td></tr>
+      <tr><th>Deco stickers</th><td>Up to 8 deco stickers placed on the page for each entry — type (16 kinds), position on the page (horizontal and vertical ratio), size (0.6×–1.8×), and rotation (−180° to 180°)</td></tr>
+      <tr><th>Theme · paper · font</th><td>5 color themes (Cream Peach · Mint Soda · Lavender Milk · Butter Lemon · Cherry Blossom), 3 paper styles (Plain · Lined · Grid), 4 fonts (Default Sans · Gowun Dodum · Gowun Batang · Handwriting)</td></tr>
+      <tr><th>4-digit PIN lock</th><td>On/off and a <b>salt (16 hex characters)</b> and a <b>salted hash (32 hex characters)</b> — the 4 PIN digits themselves are never stored in plain text. The hash is computed on your device from the PIN and salt over many rounds (200), and PIN verification happens only on your device. Turning the lock off clears the stored salt and hash.</td></tr>
+      <tr><th>Reminder settings</th><td>Daily diary reminder on/off, reminder time (8, 10, 12, 15, 18, 20, 21 or 22 o'clock; default 20:00)</td></tr>
+      <tr><th>Display language</th><td>Device language (auto) / 한국어 / English</td></tr>
+      <tr><th>Support records (test mode)</th><td>Date, amount, and product ID records and the ad-free expiry time (no real payment at present)</td></tr>
+      <tr><th>App usage state</th><td>Onboarding completion, which coach marks were seen, rating prompt state and score and snooze time, launch count</td></tr>
+    </table>
+    <ul>
+      <li>None of this is sent off your device. Diary titles, bodies, and tags may be private, but the only ways they leave the App are when you yourself tap [Share diary], [Backup &amp; share as text], or [Share app], or send a feedback email. (Section 6)</li>
+      <li><b>[More → Delete all diaries]</b> deletes all saved diaries. Settings such as theme, reminder, PIN, and language and support records remain.</li>
+      <li>Uninstalling the App deletes the values stored on your device as well.</li>
+    </ul>
+
+    <h3>3. Advertising (Google AdMob)</h3>
+    <p>The App is free and shows <b>Google AdMob</b> ads in the following two forms.</p>
+    <table>
+      <tr><th>Banner ad</th><td>A banner at the bottom of the <b>exit confirmation popup</b> shown when you try to leave the diary home. There is no persistent banner elsewhere.</td></tr>
+      <tr><th>Interstitial ad</th><td>Shown <b>after you save a diary</b>. It is not shown again for <b>45 seconds</b> after the previous impression.</td></tr>
+    </table>
+
+    <div class="card mint">
+      <strong>Ad settings</strong>
+      <ul>
+        <li>The App is intended for users <b>aged 13 and older</b>, and its ad content rating is <b>MA (Mature)</b>.</li>
+        <li>It is not tagged as child-directed, and no under-age-of-consent setting is applied.</li>
+        <li>All ads are requested as <b>non-personalized ads only</b>. Ads are not chosen based on diary titles or bodies you type or on your app usage history.</li>
+        <li>The App does not pass your diary content to the ad SDK and does not use the advertising ID for personalized ads.</li>
+      </ul>
+    </div>
+
+    <p>To serve ads and prevent abuse, <b>Google LLC</b> and the Google Mobile Ads SDK may collect and process the following, solely for serving and managing non-personalized ads as described above:</p>
+    <ul>
+      <li>Advertising identifier (Android advertising ID) and device identifiers</li>
+      <li>Device information such as device model, OS version, language, and screen size</li>
+      <li>IP address (and the approximate region derived from it)</li>
+      <li>Ad impressions and clicks and other ad-related app usage records</li>
+    </ul>
+    <p>The App does not read or keep this information itself, and the Developer does not receive it in a form that identifies an individual user.</p>
+    <ul>
+      <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+      <li>How Google uses information for ads: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a></li>
+      <li>To opt out of ad personalization: on your device go to <b>[Settings → Google → Ads]</b> to turn off ad personalization or reset/delete your advertising ID.</li>
+    </ul>
+    <p>If you use the App's <b>Support</b> feature, interstitial ads and the exit popup banner are hidden for <b>30 days</b> and no ads are requested in that period. (Support is currently in test mode.)</p>
+
+    <h3>4. Permissions the App requests and permissions it does not use</h3>
+    <table>
+      <tr><th>Notifications<br><code>POST_NOTIFICATIONS</code></th><td>Used only to show the daily diary reminder. Requested on Android 13 and above. (Section 5)</td></tr>
+      <tr><th>Exact alarms<br><code>SCHEDULE_EXACT_ALARM</code></th><td>Used only to schedule the diary reminder to fire on time. On Android 14 and above, the App can open [App info → Alarms &amp; reminders] for you.</td></tr>
+      <tr><th>Vibration<br><code>VIBRATE</code></th><td>Used only for light haptic feedback when saving a diary or tapping buttons.</td></tr>
+      <tr><th>Internet<br><code>INTERNET</code></th><td>Used only to show ads. Diary and settings data is never sent anywhere.</td></tr>
+      <tr><th>Photos, media &amp; storage<br><code>READ_MEDIA_IMAGES</code> etc.</th><td><b>Not used.</b> The App does not read or save photos, videos, or files, and the APK requests <b>none</b> of <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_EXTERNAL_STORAGE</code>, or <code>WRITE_EXTERNAL_STORAGE</code>. Camera, microphone, location, and contacts permissions are not used either. Instead of attaching photos, you decorate diaries with the deco stickers built into the App.</td></tr>
+    </table>
+    <div class="card tint">
+      <p style="margin:0">Note: merging ad, notification, and badge libraries brings in <code>WAKE_LOCK</code>, <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, <code>FOREGROUND_SERVICE</code>, <code>com.google.android.c2dm.permission.RECEIVE</code>, and some manufacturer launcher badge permissions. These are SDK permissions for scheduling notifications and serving ads; the App does not use them to read or save photos, files, contacts, or location.</p>
+    </div>
+
+    <h3>5. Daily diary reminder (local notification)</h3>
+    <p>When you turn on the reminder and pick a time, the App schedules a <b>local notification</b> on your device that repeats daily at that time (notification channel <code>diary-daily-reminder</code>). The title and text are <b>fixed strings built into the App</b>, such as "📔 Shall we write today's diary?" and "Open Daily Diary and record today's feelings," and are never sent to any push server or external service.</p>
+    <ul>
+      <li>You can pick the reminder time from 8, 10, 12, 15, 18, 20, 21, or 22 o'clock, and the App uses the device's Alarms &amp; reminders (exact alarm) feature so it fires on time.</li>
+      <li>You can turn the reminder off or change its time in [More]; turning it off cancels the scheduled notification.</li>
+      <li>If you turn off the App's notification permission, the reminder will not fire. Every other feature works without notification permission.</li>
+      <li>Some devices may limit exact alarms; in that case, following the on-screen guide to allow [Alarms &amp; reminders] lets it fire on time.</li>
+    </ul>
+
+    <h3>6. Backup, sharing, and external links</h3>
+    <ul>
+      <li>[More → Backup &amp; share as text] creates a <b>text summary</b> of all your diaries and hands it to the system share sheet. It goes only to the app you pick (a messenger, notes, etc.); the Developer receives no copy.</li>
+      <li>[Share diary] hands the text of the diary you are viewing to the system share sheet.</li>
+      <li>[Share app] hands an app introduction and the store link to the system share sheet. [Store rating &amp; review] opens the App's Google Play page.</li>
+      <li>Choosing 1–3 stars opens your email app to send feedback. An email is sent only when you tap send.</li>
+      <li>Contact email: <span class="contact">esizjh@gmail.com</span>.</li>
+    </ul>
+
+    <h3>7. Retention and deletion</h3>
+    <ul>
+      <li><b>Retention</b> — App data is kept only on your device; the Developer does not store or view it. There is no separate retention period; it stays on your device until you delete it.</li>
+      <li><b>Deletion</b> — Delete a single diary in [Edit diary → Delete this diary], delete all diaries in [More → Delete all diaries], or uninstall the App to delete everything stored on your device.</li>
+      <li>The App keeps no account or data on a server, so the Developer holds no account data to delete separately.</li>
+      <li>Note: if you have Android's automatic backup turned on, the operating system may include app data in the backup of your own Google account. That backup follows your device settings and is not accessible to the Developer.</li>
+    </ul>
+
+    <h3>8. Third-party services</h3>
+    <p>The only external services the App uses are Google AdMob (ads) and Google Play (distribution and ratings), each governed by its own privacy policy. The App does not sell your data or provide it to other companies.</p>
+
+    <h3>9. Children's privacy</h3>
+    <p>The App is intended for users <b>aged 13 and older</b> and is not directed to children under 13. The Developer does not knowingly collect personal information from children. If you learn that a child under 13 has used the App, please contact us.</p>
+
+    <h3>10. Changes to this policy</h3>
+    <p>If the App's features or ad practices change, this policy will be updated on this page with a new effective date. Material changes will be announced in the App's guide screen or on this page.</p>
+
+    <h3>11. Contact</h3>
+    <p>If you have any questions about this policy or how the App handles information, please contact <span class="contact">esizjh@gmail.com</span>.</p>
+  </section>
+
+  <footer>
+    하루일기 (Daily Diary) · com.triplej.dailydiary · Triple J Apps<br>
+    <a href="index.html">TripleHome</a> · <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a>
+  </footer>
+
+</div>
+</body>
+</html>
