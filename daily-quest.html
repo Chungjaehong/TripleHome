@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하루퀘스트 — 캐릭터 성장 게임형 투두리스트 | Triple J Apps</title>
+<meta name="description" content="퀘스트를 체크할 때마다 XP·코인 획득, 그룹별 스킬 레벨과 본체 레벨, 8종 캐릭터 5단계 진화! 홈 화면 위젯과 매일 리마인더, 기록은 기기 안에만 저장되는 무료 게임형 투두리스트.">
+<meta name="keywords" content="하루퀘스트, 퀘스트, 투두, 투두리스트, 할 일 관리, 할일 앱, 게임형 투두, 습관, 루틴, 캐릭터, 육성, 성장, 레벨업, 진화, 코인, RPG, 홈 화면 위젯, 리마인더, 플래너, Daily Quest, gamified todo, cute todo RPG, com.triplej.dailyquest, 하루퀘스트, Triple J Apps, 안드로이드 앱, 무료 앱">
+<meta name="author" content="Triple J Apps">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="googlebot" content="index, follow">
+<meta name="theme-color" content="#4F46E5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0E1C" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://chungjaehong.github.io/TripleHome/daily-quest.html">
+<link rel="alternate" hreflang="ko" href="https://chungjaehong.github.io/TripleHome/daily-quest.html">
+<link rel="alternate" hreflang="en" href="https://chungjaehong.github.io/TripleHome/en/daily-quest.html">
+<link rel="alternate" hreflang="x-default" href="https://chungjaehong.github.io/TripleHome/en/daily-quest.html">
+<link rel="icon" type="image/png" sizes="64x64" href="https://chungjaehong.github.io/TripleHome/assets/apps/favicon-64.png">
+<link rel="icon" type="image/png" sizes="180x180" href="https://chungjaehong.github.io/TripleHome/assets/apps/logo-180.png">
+<link rel="apple-touch-icon" href="https://chungjaehong.github.io/TripleHome/assets/apps/logo-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Triple J Apps">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="하루퀘스트 — 캐릭터 성장 게임형 투두리스트 | Triple J Apps">
+<meta property="og:description" content="퀘스트를 체크할 때마다 XP·코인 획득, 그룹별 스킬 레벨과 본체 레벨, 8종 캐릭터 5단계 진화! 홈 화면 위젯과 매일 리마인더, 기록은 기기 안에만 저장되는 무료 게임형 투두리스트.">
+<meta property="og:url" content="https://chungjaehong.github.io/TripleHome/daily-quest.html">
+<meta property="og:image" content="https://chungjaehong.github.io/TripleHome/assets/apps/og-daily-quest.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="하루퀘스트 — 캐릭터 성장 게임형 투두리스트 | Triple J Apps">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="하루퀘스트 — 캐릭터 성장 게임형 투두리스트 | Triple J Apps">
+<meta name="twitter:description" content="퀘스트를 체크할 때마다 XP·코인 획득, 그룹별 스킬 레벨과 본체 레벨, 8종 캐릭터 5단계 진화! 홈 화면 위젯과 매일 리마인더, 기록은 기기 안에만 저장되는 무료 게임형 투두리스트.">
+<meta name="twitter:image" content="https://chungjaehong.github.io/TripleHome/assets/apps/og-daily-quest.png">
+<meta name="twitter:image:alt" content="하루퀘스트 — 캐릭터 성장 게임형 투두리스트 | Triple J Apps">
+<script>
+(function(){
+  try{
+    if(localStorage.getItem('tj-lang')) return;
+    var ua=navigator.userAgent||'';
+    if(/bot|crawl|spider|slurp|bingpreview|mediapartners|google-inspectiontool|feedfetcher|facebookexternalhit|twitterbot|slackbot|discordbot|linkedinbot|whatsapp|preview/i.test(ua)) return;
+    var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';
+    if(l && !/^ko/i.test(l)) location.replace('en/daily-quest.html');
+  }catch(e){}
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://chungjaehong.github.io/TripleHome/#organization",
+      "name": "Triple J Apps",
+      "url": "https://chungjaehong.github.io/TripleHome/",
+      "email": "esizjh@gmail.com",
+      "description": "Android 개인 개발자 Triple J Apps. 픽셀아트 색칠, 무기 종이접기, 하루성경, 하루영어, 하루불경, 하루혈압혈당, 하루타로, 하루인사, 하루퀘스트 앱을 만듭니다.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://chungjaehong.github.io/TripleHome/assets/apps/logo-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/dev?id=5362761562822940420"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://chungjaehong.github.io/TripleHome/#website",
+      "name": "Triple J Apps",
+      "alternateName": "TripleHome",
+      "url": "https://chungjaehong.github.io/TripleHome/",
+      "description": "Triple J Apps가 만든 안드로이드 앱 9종을 한곳에서 소개합니다. 픽셀아트 숫자 색칠하기, 무기 종이접기, 하루성경, 하루영어, 하루불경, 하루혈압혈당, 하루타로, 하루인사, 하루퀘스트 — 특징과 Google Play 다운로드 링크, 개인정보처리방침을 확인하세요.",
+      "inLanguage": "ko-KR",
+      "publisher": {
+        "@id": "https://chungjaehong.github.io/TripleHome/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://chungjaehong.github.io/TripleHome/daily-quest.html#app",
+      "name": "하루퀘스트",
+      "alternateName": "Daily Quest",
+      "url": "https://chungjaehong.github.io/TripleHome/daily-quest.html",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyquest",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.triplej.dailyquest",
+      "operatingSystem": "Android",
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "캐릭터 성장 투두리스트 · 퀘스트 · 습관",
+      "description": "퀘스트를 체크할 때마다 XP·코인 획득, 그룹별 스킬 레벨과 본체 레벨, 8종 캐릭터 5단계 진화! 홈 화면 위젯과 매일 리마인더, 기록은 기기 안에만 저장되는 무료 게임형 투두리스트.",
+      "image": "https://chungjaehong.github.io/TripleHome/assets/apps/daily-quest-icon.png",
+      "inLanguage": [
+        "ko",
+        "en"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://chungjaehong.github.io/TripleHome/#organization"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "suggestedMinAge": 13
+      },
+      "featureList": [
+        "퀘스트 — 난이도별 XP와 코인",
+        "정렬 · 상태 필터 · 그룹 칩",
+        "이중 레벨 — 그룹별 스킬 레벨 + 본체 레벨",
+        "8종 캐릭터 · 5단계 진화",
+        "코인 — 퀘스트·레벨업·보상형 광고로 모으기",
+        "매일 리마인더 · 홈 화면 위젯",
+        "기록과 성장 확인 · 업적 배지 10종",
+        "기기 안에만 저장 · 회원가입 없음",
+        "한국어 · English",
+        "후원하기 — 30일 광고 제거"
+      ],
+      "isAccessibleForFree": true,
+      "softwareRequirements": "Android"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://chungjaehong.github.io/TripleHome/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "하루퀘스트",
+          "item": "https://chungjaehong.github.io/TripleHome/daily-quest.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://chungjaehong.github.io/TripleHome/daily-quest.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "하루퀘스트는 어떤 앱인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "할 일을 RPG 퀘스트처럼 체크하며 XP와 코인을 모으고, 그룹별 스킬 레벨과 본체 레벨을 올려 8종 캐릭터를 5단계까지 성장시키는 게임형 투두리스트입니다. 무료이며 회원가입이나 로그인 없이 바로 사용할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "퀘스트를 완료하면 무엇을 얻나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "난이도에 따라 쉬움 +15 XP, 보통 +30 XP, 어려움 +50 XP와 코인 +2/+4/+6을 얻습니다. 그룹 퀘스트라면 그룹 XP와 본체 XP가 100% 함께 쌓이고, 체크를 풀면 XP와 코인도 함께 돌아옵니다. 매일 반복 퀘스트는 자정이 지나면 자동으로 다시 열립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "캐릭터는 어떻게 모으고 키우나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "모찌 정령(기본), 복숭아 젤리(Lv.3), 별빛 아기곰(Lv.8), 달님 토끼(Lv.15)는 본체 레벨로 무료 해금되고, 몽글 아기구름(250), 민트 아기고양이(500), 꿀벌 병아리(850), 무지개 아기용(1500)은 코인 상점에서 영구 소장합니다. 8종 모두 아기 → 새싹(Lv.3) → 리본(Lv.6) → 별망토(Lv.10) → 왕관(Lv.15) 5단계로 진화합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "코인은 어떻게 모으고 광고는 꼭 봐야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "코인은 퀘스트 완료(+2/+4/+6), 본체 레벨업(60 + 달성 레벨×10), 그룹 레벨업(+30)으로 모으고, [광고 보고 +50 코인] 보상형 광고는 직접 누를 때만 표시되며 하루 5회(자정 초기화)까지입니다. 광고는 Google AdMob으로 제공되며 맞춤형이 아닌 광고로만 요청합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "레벨·코인·보상을 현금으로 바꿀 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 레벨·코인·보상은 앱 안에서만 쓰이는 재미 요소이며 현금이나 실제 상품으로 교환되지 않고 수익을 보장하지 않습니다. 또한 하루퀘스트는 할 일 관리와 습관 형성을 돕는 게임형 투두리스트로, 의료·재무·법률 같은 전문적인 조언을 대신하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "리마인더와 홈 화면 위젯은 어떻게 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "매일 7·8·9·12·18·20·21시 중 고른 시각에 오늘 남은 퀘스트를 로컬 알림으로 알려 주고, 정확한 시각에 울리도록 '알람 및 리마인더' 설정으로 바로 이동할 수 있습니다. 홈 화면 위젯(2×2)은 [더 보기 → 홈 화면에 위젯 추가]로 한 번에 추가하며 연속 달성 일수와 오늘 상태, 대표 캐릭터를 보여 줍니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "기록은 어디에 저장되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "퀘스트·그룹·완료 기록·코인·캐릭터·설정은 모두 기기 안에만 저장되며 외부 서버로 전송되지 않습니다. [더 보기 → 데이터 초기화] 또는 앱을 지우면 언제든 지울 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "회원가입이나 로그인이 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 계정도 회원가입도 로그인도 없으며, 이름·전화번호·위치 같은 개인정보를 수집하지 않고 사진·미디어 권한도 사용하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "개인정보를 수집하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "앱은 퀘스트와 성장 기록을 기기 안에만 저장하며, 광고는 Google AdMob을 통해 제공됩니다. 자세한 내용은 개인정보처리방침에서 확인할 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#F4F6FC;
+  --bg-2:#EAEEF9;
+  --surface:#FFFFFF;
+  --surface-2:#F1F4FB;
+  --ink:#0F1428;
+  --ink-2:#3B4563;
+  --muted:#667191;
+  --line:#E1E6F2;
+  --line-2:#D2D9EB;
+  --brand:#4F46E5;
+  --brand-2:#0EA5E9;
+  --grad: linear-gradient(135deg,#4F46E5 0%,#0EA5E9 100%);
+  --shadow: 0 12px 30px rgba(15,23,42,.09);
+  --shadow-sm: 0 2px 10px rgba(15,23,42,.05);
+  --live-bg:#E2F7EB;
+  --live-fg:#0B7A45;
+  --live-dot:#16A34A;
+  --review-bg:#FFF2D2;
+  --review-fg:#8A5A00;
+  --review-dot:#E08A00;
+  --code-bg:#EFF2FA;
+  --hero-tint: rgba(79,70,229,.10);
+  color-scheme: light;
+  --wrap: 1120px;
+  --radius: 22px;
+}
+:root[data-theme="dark"]{  --bg:#0A0E1C;
+  --bg-2:#0E1428;
+  --surface:#121A33;
+  --surface-2:#182142;
+  --ink:#F2F5FF;
+  --ink-2:#C4CDE8;
+  --muted:#909CC0;
+  --line:#253058;
+  --line-2:#32406E;
+  --brand:#8B93FF;
+  --brand-2:#4CC9F7;
+  --grad: linear-gradient(135deg,#6D6AF8 0%,#4CC9F7 100%);
+  --shadow: 0 14px 34px rgba(0,0,0,.40);
+  --shadow-sm: 0 2px 12px rgba(0,0,0,.28);
+  --live-bg:#0F3A2A;
+  --live-fg:#6EE7B0;
+  --live-dot:#34D399;
+  --review-bg:#3A2E0E;
+  --review-fg:#FCD34D;
+  --review-dot:#F59E0B;
+  --code-bg:#0E1630;
+  --hero-tint: rgba(109,106,248,.22);
+  color-scheme: dark;}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+  --bg:#0A0E1C;
+  --bg-2:#0E1428;
+  --surface:#121A33;
+  --surface-2:#182142;
+  --ink:#F2F5FF;
+  --ink-2:#C4CDE8;
+  --muted:#909CC0;
+  --line:#253058;
+  --line-2:#32406E;
+  --brand:#8B93FF;
+  --brand-2:#4CC9F7;
+  --grad: linear-gradient(135deg,#6D6AF8 0%,#4CC9F7 100%);
+  --shadow: 0 14px 34px rgba(0,0,0,.40);
+  --shadow-sm: 0 2px 12px rgba(0,0,0,.28);
+  --live-bg:#0F3A2A;
+  --live-fg:#6EE7B0;
+  --live-dot:#34D399;
+  --review-bg:#3A2E0E;
+  --review-fg:#FCD34D;
+  --review-dot:#F59E0B;
+  --code-bg:#0E1630;
+  --hero-tint: rgba(109,106,248,.22);
+  color-scheme: dark;
+  }
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{
+  margin:0;
+  overflow-x:clip;
+  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.68;
+  font-size:16px;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.22;letter-spacing:-.03em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 12px 0;z-index:100}
+.skip:focus{left:0}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:color-mix(in srgb, var(--bg) 82%, transparent);
+  -webkit-backdrop-filter:saturate(1.4) blur(14px);
+  backdrop-filter:saturate(1.4) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.site-head .wrap{display:flex;align-items:center;gap:18px;height:64px;min-width:0}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.04rem;color:var(--ink);letter-spacing:-.03em;white-space:nowrap;min-width:0}
+.brand:hover{text-decoration:none}
+.brand-mark{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,#6366F1,#0EA5E9);
+  color:#fff;font-weight:900;font-size:.82rem;letter-spacing:-.02em;
+  box-shadow:0 4px 12px rgba(79,70,229,.35);
+}
+.site-nav{margin-left:auto;display:flex;align-items:center;gap:6px;min-width:0}
+.site-nav a{color:var(--ink-2);font-size:.9rem;font-weight:600;padding:8px 12px;border-radius:999px}
+.site-nav a:hover{color:var(--ink);background:var(--surface-2);text-decoration:none}
+.theme-btn{
+  width:38px;height:38px;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);cursor:pointer;font-size:1rem;
+  display:inline-grid;place-items:center;margin-left:4px;line-height:1;
+}
+.theme-btn:hover{border-color:var(--line-2)}
+.lang-switch{
+  display:inline-flex;align-items:center;gap:1px;margin-left:4px;padding:3px;
+  border:1px solid var(--line);border-radius:999px;background:var(--surface);
+  font-size:.76rem;font-weight:800;line-height:1;letter-spacing:.02em;
+}
+.lang-switch a,.lang-switch .on{padding:6px 8px;border-radius:999px;color:var(--muted);text-decoration:none}
+.lang-switch a:hover{color:var(--ink);background:var(--surface-2)}
+.lang-switch .on,.lang-switch .on:hover{background:var(--grad);color:#fff}
+.lang-switch .sep{color:var(--line-2);padding:0 1px}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 20px;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  white-space:nowrap;line-height:1.2;
+}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 8px 20px rgba(79,70,229,.28)}
+.btn-primary:hover{box-shadow:0 10px 24px rgba(79,70,229,.36)}
+.btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--line-2);background:var(--surface-2)}
+.btn-sm{padding:9px 15px;font-size:.86rem}
+.btn svg{flex:none}
+
+/* hero */
+.hero{position:relative;padding:70px 0 46px;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-40% -20% auto;height:120%;
+  background:
+    radial-gradient(40% 50% at 15% 20%, var(--hero-tint), transparent 70%),
+    radial-gradient(36% 46% at 85% 10%, rgba(14,165,233,.14), transparent 70%),
+    radial-gradient(30% 40% at 60% 80%, rgba(236,72,153,.09), transparent 70%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:44px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.8rem;font-weight:700;letter-spacing:.02em;color:var(--brand);
+  background:color-mix(in srgb, var(--brand) 12%, transparent);
+  padding:6px 13px;border-radius:999px;border:1px solid color-mix(in srgb, var(--brand) 22%, transparent);
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--brand-2)}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.45rem);margin:18px 0 0;font-weight:800}
+.grad-text{background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,#EC4899);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.5vw,1.14rem);margin-top:18px;max-width:35em}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.trust li{
+  font-size:.8rem;font-weight:600;color:var(--ink-2);
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px;
+  box-shadow:var(--shadow-sm);
+}
+.trust li b{color:var(--brand)}
+
+/* hero art */
+.hero-art{
+  position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;min-width:0;
+  background:var(--surface);border:1px solid var(--line);border-radius:30px;
+  padding:22px;box-shadow:var(--shadow);
+}
+.hero-art::before{
+  content:"";position:absolute;inset:0;border-radius:30px;padding:1px;pointer-events:none;
+  background:linear-gradient(140deg, rgba(99,102,241,.35), rgba(14,165,233,.15) 45%, transparent 70%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+}
+.tile{
+  grid-column:span 2;min-width:0;
+  display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center;
+  padding:14px 8px;border-radius:20px;background:var(--surface-2);border:1px solid var(--line);
+  color:var(--ink);font-size:.76rem;font-weight:700;letter-spacing:-.01em;
+  animation:float 6s ease-in-out infinite;
+}
+.tile:nth-child(2){animation-delay:-1.2s}
+.tile:nth-child(3){animation-delay:-2.4s}
+.tile:nth-child(4){animation-delay:-3.6s}
+.tile:nth-child(5){animation-delay:-4.8s}
+.tile:nth-child(6){animation-delay:-6s}
+.tile:nth-child(7){animation-delay:-7.2s}
+.tile:nth-child(8){animation-delay:-8.4s}
+.tile:nth-child(9){animation-delay:-9.6s}
+.tile:last-child:nth-child(3n+1){grid-column:3/span 2}
+.tile:nth-last-child(2):nth-child(3n+1){grid-column:2/span 2}
+.tile img{width:62px;height:62px;border-radius:16px;box-shadow:0 6px 14px rgba(15,23,42,.18)}
+.tile:hover{text-decoration:none;border-color:var(--line-2)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion: reduce){.tile{animation:none}html{scroll-behavior:auto}}
+
+/* sections */
+.section{padding:54px 0}
+.section-head{max-width:44em;margin-bottom:26px}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
+.section-head h2{font-size:clamp(1.55rem,3vw,2.15rem);margin-top:8px;font-weight:800}
+.section-head p{color:var(--ink-2);margin-top:10px}
+
+/* app grid */
+.app-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:20px}
+.app-card{
+  position:relative;display:flex;flex-direction:column;gap:13px;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 22px 20px;box-shadow:var(--shadow-sm);overflow:hidden;
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  color:var(--ink);
+}
+.app-card::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:4px;
+  background:linear-gradient(90deg,var(--a),var(--b));
+}
+.app-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line-2);text-decoration:none}
+.card-top{display:flex;gap:14px;align-items:flex-start}
+.card-icon{
+  width:68px;height:68px;border-radius:18px;flex:none;
+  box-shadow:0 8px 18px rgba(15,23,42,.20);
+  border:1px solid rgba(255,255,255,.12);
+}
+.card-titles{min-width:0;flex:1}
+.card-titles h3{font-size:1.14rem;font-weight:800}
+.card-en{display:block;font-size:.76rem;font-weight:700;letter-spacing:.03em;color:var(--muted);margin-top:2px;text-transform:uppercase}
+.badge{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.72rem;font-weight:800;padding:4px 10px;border-radius:999px;white-space:nowrap;
+}
+.badge::before{content:"";width:6px;height:6px;border-radius:50%}
+.badge-live{background:var(--live-bg);color:var(--live-fg)}
+.badge-live::before{background:var(--live-dot)}
+.badge-review{background:var(--review-bg);color:var(--review-fg)}
+.badge-review::before{background:var(--review-dot)}
+.badge-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.card-desc{color:var(--ink-2);font-size:.92rem;line-height:1.65}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{
+  font-size:.76rem;font-weight:600;color:var(--ink-2);
+  background:var(--surface-2);border:1px solid var(--line);border-radius:9px;padding:3px 9px;
+}
+.card-meta{font-size:.78rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px}
+.card-actions{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:auto;padding-top:6px}
+.card-actions .btn{padding:8px 10px;font-size:.82rem;gap:7px}
+.card-links{display:flex;flex-wrap:wrap;gap:12px;font-size:.79rem;color:var(--muted);padding-top:4px;border-top:1px dashed var(--line)}
+.card-links a{color:var(--muted);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
+.card-links a:hover{color:var(--brand)}
+.card-links .detail-link{color:var(--brand);font-weight:700;text-decoration:none}
+.card-links .detail-link:hover{text-decoration:underline}
+
+/* about band */
+.band{
+  position:relative;overflow:hidden;border-radius:28px;padding:38px 36px;
+  background:linear-gradient(135deg,#1E1B4B 0%,#312E81 45%,#0C4A6E 100%);
+  color:#fff;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:28px;align-items:center;
+  box-shadow:0 18px 40px rgba(30,27,75,.30);
+}
+.band::after{
+  content:"";position:absolute;right:-80px;top:-120px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle, rgba(56,189,248,.35), transparent 65%);pointer-events:none;
+}
+.band h2{font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800}
+.band p{color:#C7D2FE;margin-top:12px;font-size:.96rem}
+.band .band-actions{display:flex;flex-direction:column;gap:10px;position:relative;z-index:1}
+.band .btn-white{background:#fff;color:#1E1B4B}
+.band .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.band .btn-outline:hover{background:rgba(255,255,255,.08)}
+.band small{color:#A5B4FC;font-size:.78rem;text-align:center}
+.band>*,.cta-band>*,.foot-grid>*{min-width:0}
+
+/* detail page */
+.crumb{display:flex;flex-wrap:wrap;gap:8px;font-size:.82rem;color:var(--muted);padding:22px 0 0}
+.crumb a{color:var(--muted)}
+.crumb a:hover{color:var(--brand)}
+.crumb span[aria-current]{color:var(--ink-2);font-weight:600}
+.detail-hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:start;padding:26px 0 40px;position:relative;overflow-x:clip}
+.detail-hero::before{
+  content:"";position:absolute;inset:-60px 0 auto;height:340px;z-index:-1;
+  background:radial-gradient(46% 70% at 22% 30%, color-mix(in srgb, var(--a) 20%, transparent), transparent 70%),
+             radial-gradient(36% 60% at 78% 10%, color-mix(in srgb, var(--b) 16%, transparent), transparent 70%);
+  pointer-events:none;
+}
+.detail-icon{
+  width:128px;height:128px;border-radius:30px;margin-top:8px;
+  box-shadow:0 16px 34px rgba(15,23,42,.24);
+  border:1px solid rgba(255,255,255,.14);
+}
+.detail-hero h1{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:800;margin-top:10px}
+.detail-hero .en-line{font-size:.95rem;font-weight:700;color:var(--muted);letter-spacing:.02em;margin-top:4px}
+.detail-hero .tagline{font-size:clamp(1rem,1.7vw,1.16rem);color:var(--ink-2);margin-top:14px;font-weight:600}
+.detail-hero .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.meta-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill{
+  display:inline-flex;align-items:center;gap:6px;max-width:100%;min-width:0;
+  font-size:.8rem;font-weight:600;color:var(--ink-2);
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px;
+}
+.pill code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.76rem;overflow-wrap:anywhere;min-width:0}
+.note{font-size:.82rem;color:var(--muted);margin-top:10px}
+
+.detail-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px;align-items:start}
+.detail-grid>*{min-width:0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-sm)}
+.panel h2{font-size:1.3rem;font-weight:800;margin-bottom:16px}
+.panel + .panel{margin-top:20px}
+.feature-list{display:grid;gap:14px}
+.feature{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;padding:14px;border-radius:16px;background:var(--surface-2);border:1px solid var(--line)}
+.feature>*{min-width:0}
+.feature .ic{font-size:1.35rem;line-height:1.2}
+.feature h3{font-size:.98rem;font-weight:800}
+.feature p{font-size:.88rem;color:var(--ink-2);margin-top:3px;line-height:1.6}
+.whom li{position:relative;padding-left:22px;font-size:.91rem;color:var(--ink-2);margin:8px 0}
+.whom li::before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b))}
+.info-dl{display:grid;grid-template-columns:112px minmax(0,1fr);gap:0;margin:0}
+.info-dl dt,.info-dl dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line);font-size:.88rem;min-width:0;overflow-wrap:anywhere}
+.info-dl dt{color:var(--muted);font-weight:600}
+.info-dl dd{color:var(--ink);font-weight:600}
+.info-dl dd:last-of-type,.info-dl dt:last-of-type{border-bottom:0}
+.info-dl code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.8rem;background:var(--code-bg);padding:2px 6px;border-radius:6px;font-weight:500;overflow-wrap:anywhere}
+.faq{display:grid;gap:10px}
+.faq details{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:0;overflow:hidden}
+.faq summary{
+  list-style:none;cursor:pointer;padding:15px 18px;font-weight:700;font-size:.95rem;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.15rem;color:var(--brand);font-weight:700;line-height:1;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 18px 16px;font-size:.9rem;color:var(--ink-2);line-height:1.7}
+.other-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:10px}
+.other{display:flex;align-items:center;gap:10px;min-width:0;padding:10px 12px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line);color:var(--ink);font-size:.86rem;font-weight:700}
+.other:hover{text-decoration:none;border-color:var(--line-2)}
+.other img{width:38px;height:38px;border-radius:11px;flex:none}
+.other>span{min-width:0;overflow-wrap:anywhere}
+.other small{display:block;font-size:.7rem;color:var(--muted);font-weight:600}
+.cta-band{
+  margin-top:8px;border-radius:24px;padding:30px 28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--a) 16%, var(--surface)), color-mix(in srgb,var(--b) 14%, var(--surface)));
+  border:1px solid var(--line);
+}
+.cta-band h2{font-size:1.25rem;font-weight:800}
+.cta-band p{color:var(--ink-2);font-size:.9rem;margin-top:4px}
+
+/* footer */
+.site-foot{margin-top:56px;border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);font-size:.84rem}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:26px}
+.foot-grid h4{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:10px}
+.foot-grid li{margin:6px 0}
+.foot-grid a{color:var(--muted)}
+.foot-grid a:hover{color:var(--brand)}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:.78rem}
+
+@media (max-width: 920px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:30px}
+  .hero{padding-top:46px}
+  .hero-art{max-width:480px}
+  .detail-grid{grid-template-columns:minmax(0,1fr)}
+  .band{grid-template-columns:minmax(0,1fr);padding:30px 24px}
+  .foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+@media (max-width: 600px){
+  .wrap{padding:0 16px}
+  .site-nav a.hide-sm{display:none}
+  .site-head .wrap{height:58px;gap:8px}
+  .lang-switch{margin-left:2px}
+  .lang-switch a{padding:6px 7px}
+  .detail-hero{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:16px}
+  .detail-icon{width:96px;height:96px;border-radius:24px}
+  .panel{padding:20px 18px}
+  .info-dl{grid-template-columns:92px minmax(0,1fr)}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .tile img{width:52px;height:52px;border-radius:14px}
+  .tile{padding:12px 6px}
+  .band{padding:26px 20px}
+}
+@media (max-width: 380px){
+  .site-head .wrap{gap:6px}
+  .site-nav{gap:2px}
+  .site-nav a{padding:8px 9px}
+  .brand{font-size:.95rem;gap:7px}
+  .brand-mark{width:30px;height:30px;font-size:.74rem}
+  .theme-btn{width:34px;height:34px;margin-left:0}
+  .lang-switch{margin-left:0}
+  .lang-switch a{padding:6px 6px}
+  .hero-art{gap:10px;padding:16px}
+}
+@media (max-width: 340px){
+  .site-head .brand{font-size:0;gap:0}
+}
+</style>
+</head>
+<body style="--a:#38B29A;--b:#FF8A7A">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Triple J Apps 홈"><span class="brand-mark" aria-hidden="true">3J</span>Triple J Apps</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="index.html#apps">앱</a>
+      <a href="index.html#about" class="hide-sm">소개</a>
+      <a href="mailto:esizjh@gmail.com" class="hide-sm">문의</a>
+      <div class="lang-switch" role="group" aria-label="언어"><a href="daily-quest.html" hreflang="ko" lang="ko" class="on" aria-current="true" onclick="try{localStorage.setItem('tj-lang','ko')}catch(e){}">KO</a><span class="sep" aria-hidden="true">/</span><a href="en/daily-quest.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('tj-lang','en')}catch(e){}">EN</a></div>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="다크 모드로 전환" title="라이트/다크 모드 전환">🌙</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <nav class="crumb" aria-label="현재 위치">
+      <a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">하루퀘스트</span>
+    </nav>
+
+    <section class="detail-hero">
+      <img class="detail-icon" src="assets/apps/daily-quest-icon.png" alt="하루퀘스트 앱 아이콘" width="128" height="128">
+      <div>
+        <div class="badge-row"><span class="badge badge-review">Google Play 심사 중</span></div>
+        <h1>하루퀘스트</h1>
+        <p class="en-line">Daily Quest · 캐릭터 성장 투두리스트 · 퀘스트 · 습관</p>
+        <p class="tagline">퀘스트를 깨며 키우는 8종 캐릭터 — XP·코인·5단계 진화 게임형 투두리스트</p>
+        <p class="lead">하루퀘스트는 할 일을 체크할 때마다 경험치(XP)와 코인을 주고, 그룹별 스킬 레벨과 본체(캐릭터) 레벨을 함께 키우는 게임형 투두리스트입니다. 크림 아이보리·소프트 민트·코랄 피치 파스텔 톤의 8종 캐릭터가 5단계까지 진화하고, 매일 리마인더와 홈 화면 위젯이 오늘 남은 퀘스트를 알려 줍니다. 회원가입도 로그인도 없이 무료로 쓸 수 있습니다.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.triplej.dailyquest" target="_blank" rel="noopener" aria-label="하루퀘스트 Google Play Google Play에서 보기"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .78.85 1.26 1.52.86l11.2-6.86a1 1 0 0 0 0-1.72L9.52 4.28A1 1 0 0 0 8 5.14z"/></svg><span>Google Play에서 보기</span></a>
+          <a class="btn btn-ghost" href="daily-quest-privacy.html">개인정보처리방침</a>
+        </div>
+        <p class="note">※ Play 스토어 심사가 끝나면 Google Play 링크에서 바로 설치할 수 있습니다.</p>
+        <div class="meta-pills">
+          <span class="pill">대상 · 만 13세 이상</span>
+          <span class="pill">언어 · 한국어 · English</span>
+          <span class="pill">가격 · 무료 (광고 포함)</span>
+          <span class="pill"><code>com.triplej.dailyquest</code></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="detail-grid">
+      <div>
+        <section class="panel" aria-labelledby="features-title">
+          <h2 id="features-title">핵심 기능</h2>
+          <div class="feature-list">
+          <div class="feature"><span class="ic" aria-hidden="true">✅</span><div><h3>퀘스트 — 난이도별 XP와 코인</h3><p>제목·메모·난이도(쉬움 +15 XP · 보통 +30 XP · 어려움 +50 XP), 그룹, 반복(한 번만 / 매일 반복), 우선순위를 정해 퀘스트를 만듭니다. 완료하면 통통 튀는 +XP 연출과 효과음·진동, 코인 보너스(+2 · +4 · +6)가 함께합니다.</p></div></div>
+          <div class="feature"><span class="ic" aria-hidden="true">🗂️</span><div><h3>정렬 · 상태 필터 · 그룹 칩</h3><p>우선순위순·최신순으로 정렬하고 전체·미완료·완료로 걸러 보며, 그룹 칩으로 오늘 할 일만 콕 집어 봅니다. 완료한 퀘스트는 목록 아래로 정리되고, 체크를 풀면 XP·코인이 함께 돌아갑니다. 매일 반복 퀘스트는 자정이 지나면 자동으로 다시 열립니다.</p></div></div>
+          <div class="feature"><span class="ic" aria-hidden="true">📈</span><div><h3>이중 레벨 — 그룹별 스킬 레벨 + 본체 레벨</h3><p>영어공부·운동·독서처럼 나만의 그룹을 이름·이모지·색상으로 무제한 만듭니다. 그룹 퀘스트를 완료하면 그룹 XP와 본체 XP가 100% 함께 쌓이고, 그룹 카드에 Lv·진행 바·완료 횟수·최근 활동을 RPG 스탯처럼 표시합니다. 본체 레벨은 모든 완료 기록의 합으로 계산되어 체크 해제 시에도 안전하게 되돌아갑니다.</p></div></div>
+          <div class="feature"><span class="ic" aria-hidden="true">🐣</span><div><h3>8종 캐릭터 · 5단계 진화</h3><p>모찌 정령(기본) · 복숭아 젤리(Lv.3) · 별빛 아기곰(Lv.8) · 달님 토끼(Lv.15)는 본체 레벨로 무료 해금되고, 몽글 아기구름(250) · 민트 아기고양이(500) · 꿀벌 병아리(850) · 무지개 아기용(1500)은 코인 상점에서 영구 소장합니다. 8종 모두 아기 → 새싹(Lv.3) → 리본(Lv.6) → 별망토(Lv.10) → 왕관(Lv.15) 5단계로 진화하며, 대표 캐릭터를 바꾸면 홈 미니 카드·캐릭터 화면·레벨업 축하 모달·홈 위젯까지 함께 바뀝니다.</p></div></div>
+          <div class="feature"><span class="ic" aria-hidden="true">🪙</span><div><h3>코인 — 퀘스트·레벨업·보상형 광고로 모으기</h3><p>퀘스트 완료(+2/+4/+6), 본체 레벨업(60 + 달성 레벨×10), 그룹 레벨업(+30)으로 코인을 획득합니다. [광고 보고 +50 코인] 보상형 광고는 직접 누를 때만 표시되며 하루 5회(자정 초기화)이고, 코인 상점에서 친구를 데려오면 바로 대표 캐릭터로 설정됩니다.</p></div></div>
+          <div class="feature"><span class="ic" aria-hidden="true">⏰</span><div><h3>매일 리마인더 · 홈 화면 위젯</h3><p>7·8·9·12·18·20·21시 중 고른 시각에 오늘 남은 퀘스트를 로컬 알림으로 알려 주고, 정확한 시각에 울리도록 &#x27;알람 및 리마인더&#x27; 설정으로 바로 이동할 수 있습니다. 2×2 홈 화면 위젯에는 연속 달성 일수, 오늘 상태 문구, 대표 캐릭터와 Lv 배지가 표시되며 [더 보기 → 홈 화면에 위젯 추가]로 한 번에 추가합니다.</p></div></div>
+          <div class="feature"><span class="ic" aria-hidden="true">🏆</span><div><h3>기록과 성장 확인 · 업적 배지 10종</h3><p>연속 달성일, 누적 XP, 완료한 퀘스트, 최고 그룹 레벨을 한눈에 보고, 업적 배지 10종(첫 퀘스트, 3/7일 연속, 그룹 Lv.3·5, 본체 Lv.5·10, 왕관 모찌 등)을 모읍니다. [백업 요약 공유]로 기록을 글로 정리해 보관할 수 있습니다.</p></div></div>
+          <div class="feature"><span class="ic" aria-hidden="true">🔒</span><div><h3>기기 안에만 저장 · 회원가입 없음</h3><p>계정·회원가입·로그인이 없고, 퀘스트·그룹·완료 기록·코인·캐릭터·설정은 기기 안에만 저장되어 외부 서버로 전송하지 않습니다. [더 보기 → 데이터 초기화]로 언제든 기록을 지울 수 있고, 사진·미디어 권한은 사용하지 않습니다.</p></div></div>
+          <div class="feature"><span class="ic" aria-hidden="true">🌐</span><div><h3>한국어 · English</h3><p>기기 언어에 맞춰 한국어와 English로 자동 전환되고, 더 보기 → 설정 → 표시 언어에서 직접 고를 수도 있습니다.</p></div></div>
+          <div class="feature"><span class="ic" aria-hidden="true">💝</span><div><h3>후원하기 — 30일 광고 제거</h3><p>1,000원부터 10,000원까지 자발적으로 후원하면 30일 동안 광고가 꺼집니다. (현재 테스트 모드)</p></div></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="whom-title">
+          <h2 id="whom-title">이런 분께 좋아요</h2>
+          <ul class="whom">
+        <li>할 일을 체크할 때마다 보상이 쌓이는 재미를 원하는 분</li>
+        <li>영어공부·운동·독서처럼 습관을 그룹별로 나눠 꾸준히 키우고 싶은 분</li>
+        <li>귀여운 캐릭터를 키우며 할 일을 관리하고 싶은 학생·직장인</li>
+          </ul>
+        </section>
+
+        <section class="panel" aria-labelledby="faq-title">
+          <h2 id="faq-title">자주 묻는 질문</h2>
+          <div class="faq">
+        <details open><summary>하루퀘스트는 어떤 앱인가요?</summary><p>할 일을 RPG 퀘스트처럼 체크하며 XP와 코인을 모으고, 그룹별 스킬 레벨과 본체 레벨을 올려 8종 캐릭터를 5단계까지 성장시키는 게임형 투두리스트입니다. 무료이며 회원가입이나 로그인 없이 바로 사용할 수 있습니다.</p></details>
+        <details><summary>퀘스트를 완료하면 무엇을 얻나요?</summary><p>난이도에 따라 쉬움 +15 XP, 보통 +30 XP, 어려움 +50 XP와 코인 +2/+4/+6을 얻습니다. 그룹 퀘스트라면 그룹 XP와 본체 XP가 100% 함께 쌓이고, 체크를 풀면 XP와 코인도 함께 돌아옵니다. 매일 반복 퀘스트는 자정이 지나면 자동으로 다시 열립니다.</p></details>
+        <details><summary>캐릭터는 어떻게 모으고 키우나요?</summary><p>모찌 정령(기본), 복숭아 젤리(Lv.3), 별빛 아기곰(Lv.8), 달님 토끼(Lv.15)는 본체 레벨로 무료 해금되고, 몽글 아기구름(250), 민트 아기고양이(500), 꿀벌 병아리(850), 무지개 아기용(1500)은 코인 상점에서 영구 소장합니다. 8종 모두 아기 → 새싹(Lv.3) → 리본(Lv.6) → 별망토(Lv.10) → 왕관(Lv.15) 5단계로 진화합니다.</p></details>
+        <details><summary>코인은 어떻게 모으고 광고는 꼭 봐야 하나요?</summary><p>코인은 퀘스트 완료(+2/+4/+6), 본체 레벨업(60 + 달성 레벨×10), 그룹 레벨업(+30)으로 모으고, [광고 보고 +50 코인] 보상형 광고는 직접 누를 때만 표시되며 하루 5회(자정 초기화)까지입니다. 광고는 Google AdMob으로 제공되며 맞춤형이 아닌 광고로만 요청합니다.</p></details>
+        <details><summary>레벨·코인·보상을 현금으로 바꿀 수 있나요?</summary><p>아니요. 레벨·코인·보상은 앱 안에서만 쓰이는 재미 요소이며 현금이나 실제 상품으로 교환되지 않고 수익을 보장하지 않습니다. 또한 하루퀘스트는 할 일 관리와 습관 형성을 돕는 게임형 투두리스트로, 의료·재무·법률 같은 전문적인 조언을 대신하지 않습니다.</p></details>
+        <details><summary>리마인더와 홈 화면 위젯은 어떻게 쓰나요?</summary><p>매일 7·8·9·12·18·20·21시 중 고른 시각에 오늘 남은 퀘스트를 로컬 알림으로 알려 주고, 정확한 시각에 울리도록 &#x27;알람 및 리마인더&#x27; 설정으로 바로 이동할 수 있습니다. 홈 화면 위젯(2×2)은 [더 보기 → 홈 화면에 위젯 추가]로 한 번에 추가하며 연속 달성 일수와 오늘 상태, 대표 캐릭터를 보여 줍니다.</p></details>
+        <details><summary>기록은 어디에 저장되나요?</summary><p>퀘스트·그룹·완료 기록·코인·캐릭터·설정은 모두 기기 안에만 저장되며 외부 서버로 전송되지 않습니다. [더 보기 → 데이터 초기화] 또는 앱을 지우면 언제든 지울 수 있습니다.</p></details>
+        <details><summary>회원가입이나 로그인이 필요한가요?</summary><p>아니요. 계정도 회원가입도 로그인도 없으며, 이름·전화번호·위치 같은 개인정보를 수집하지 않고 사진·미디어 권한도 사용하지 않습니다.</p></details>
+        <details><summary>개인정보를 수집하나요?</summary><p>앱은 퀘스트와 성장 기록을 기기 안에만 저장하며, 광고는 Google AdMob을 통해 제공됩니다. 자세한 내용은 개인정보처리방침에서 확인할 수 있습니다.</p></details>
+          </div>
+        </section>
+      </div>
+
+      <aside>
+        <section class="panel" aria-labelledby="info-title">
+          <h2 id="info-title">앱 정보</h2>
+          <dl class="info-dl">
+            <dt>앱 이름</dt><dd>하루퀘스트 <span style="color:var(--muted);font-weight:500">(Daily Quest)</span></dd>
+            <dt>패키지</dt><dd><code>com.triplej.dailyquest</code></dd>
+            <dt>카테고리</dt><dd>생산성 · 할 일 관리 · 습관</dd>
+            <dt>대상 연령</dt><dd>만 13세 이상</dd>
+            <dt>지원 언어</dt><dd>한국어 · English</dd>
+            <dt>가격</dt><dd>무료 (광고 포함)</dd>
+            <dt>스토어 상태</dt><dd>Google Play 심사 중</dd>
+            <dt>개발자</dt><dd>Triple J Apps</dd>
+            <dt>문의</dt><dd><a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a></dd>
+            <dt>방침</dt><dd><a href="daily-quest-privacy.html">개인정보처리방침 보기</a></dd>
+          </dl>
+        </section>
+
+        <section class="panel" aria-labelledby="other-title">
+          <h2 id="other-title">다른 앱</h2>
+          <div class="other-grid">
+          <a class="other" href="pixel-art.html"><img src="assets/apps/pixel-art-icon.png" alt="" width="38" height="38" loading="lazy"><span>픽셀아트 숫자 색칠하기<small>Pixel Art Coloring</small></span></a>
+          <a class="other" href="weapon-origami.html"><img src="assets/apps/weapon-origami-icon.png" alt="" width="38" height="38" loading="lazy"><span>무기 종이접기<small>Weapon Origami</small></span></a>
+          <a class="other" href="bible-companion.html"><img src="assets/apps/bible-companion-icon.png" alt="" width="38" height="38" loading="lazy"><span>하루성경<small>Daily Bible</small></span></a>
+          <a class="other" href="daily-english.html"><img src="assets/apps/daily-english-icon.png" alt="" width="38" height="38" loading="lazy"><span>하루영어<small>Daily English</small></span></a>
+          <a class="other" href="daily-sutra.html"><img src="assets/apps/daily-sutra-icon.png" alt="" width="38" height="38" loading="lazy"><span>하루불경<small>Daily Sutra</small></span></a>
+          <a class="other" href="daily-health.html"><img src="assets/apps/daily-health-icon.png" alt="" width="38" height="38" loading="lazy"><span>하루혈압혈당<small>Daily Health Log</small></span></a>
+          <a class="other" href="daily-tarot.html"><img src="assets/apps/daily-tarot-icon.png" alt="" width="38" height="38" loading="lazy"><span>하루타로<small>Daily Tarot &amp; Fortune</small></span></a>
+          <a class="other" href="daily-greetings.html"><img src="assets/apps/daily-greetings-icon.png" alt="" width="38" height="38" loading="lazy"><span>하루인사<small>Daily Greetings</small></span></a>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <div class="cta-band" style="margin-top:28px">
+      <div>
+        <h2>하루퀘스트, 지금 확인해 보세요</h2>
+        <p>Google Play에서 앱 정보와 최신 업데이트를 볼 수 있습니다.</p>
+      </div>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.triplej.dailyquest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72c0 .78.85 1.26 1.52.86l11.2-6.86a1 1 0 0 0 0-1.72L9.52 4.28A1 1 0 0 0 8 5.14z"/></svg><span>Google Play에서 보기</span></a>
+    </div>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">3J</span>Triple J Apps</a>
+        <p style="margin-top:12px;max-width:30em">매일 손에 잡히는 작은 습관을 만드는 Android 개인 개발자. 색칠, 종이접기, 성경, 영어, 불경, 건강 기록, 타로·운세, 인사 카드, 게임형 투두리스트 앱을 만듭니다.</p>
+        <p style="margin-top:10px">문의: <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a></p>
+        <p style="margin-top:6px"><a href="https://play.google.com/store/apps/dev?id=5362761562822940420" target="_blank" rel="noopener">Google Play 개발자 페이지</a></p>
+      </div>
+      <div>
+        <h4>앱</h4>
+        <ul>
+        <li><a href="pixel-art.html">픽셀아트 숫자 색칠하기</a></li>
+        <li><a href="weapon-origami.html">무기 종이접기</a></li>
+        <li><a href="bible-companion.html">하루성경</a></li>
+        <li><a href="daily-english.html">하루영어</a></li>
+        <li><a href="daily-sutra.html">하루불경</a></li>
+        <li><a href="daily-health.html">하루혈압혈당</a></li>
+        <li><a href="daily-tarot.html">하루타로</a></li>
+        <li><a href="daily-greetings.html">하루인사</a></li>
+        <li><a href="daily-quest.html">하루퀘스트</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>개인정보처리방침</h4>
+        <ul>
+        <li><a href="pixel-art-privacy.html">픽셀아트 숫자 색칠하기 개인정보처리방침</a></li>
+        <li><a href="weapon-origami-privacy.html">무기 종이접기 개인정보처리방침</a></li>
+        <li><a href="bible-companion-privacy.html">하루성경 개인정보처리방침</a></li>
+        <li><a href="daily-english-privacy.html">하루영어 개인정보처리방침</a></li>
+        <li><a href="daily-sutra-privacy.html">하루불경 개인정보처리방침</a></li>
+        <li><a href="daily-health-privacy.html">하루혈압혈당 개인정보처리방침</a></li>
+        <li><a href="daily-tarot-privacy.html">하루타로 개인정보처리방침</a></li>
+        <li><a href="daily-greetings-privacy.html">하루인사 개인정보처리방침</a></li>
+        <li><a href="daily-quest-privacy.html">하루퀘스트 개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Triple J Apps. All rights reserved.</span>
+      <span>Google Play 및 Google Play 로고는 Google LLC의 상표입니다.</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var k='tj-theme', root=document.documentElement, btn=document.getElementById('themeToggle');
+  function isDark(){ return root.dataset.theme ? root.dataset.theme==='dark' : window.matchMedia('(prefers-color-scheme: dark)').matches; }
+  function paint(){ if(btn){ btn.textContent=isDark()?'☀️':'🌙'; btn.setAttribute('aria-label', isDark()?'라이트 모드로 전환':'다크 모드로 전환'); } }
+  try{ var s=localStorage.getItem(k); if(s==='light'||s==='dark') root.dataset.theme=s; }catch(e){}
+  paint();
+  if(btn) btn.addEventListener('click', function(){
+    var next=isDark()?'light':'dark';
+    root.dataset.theme=next;
+    try{ localStorage.setItem(k,next); }catch(e){}
+    paint();
+  });
+})();
+</script>
+</body>
+</html>
