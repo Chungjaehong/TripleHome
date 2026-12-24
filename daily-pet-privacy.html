@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하루 펫로그 개인정보처리방침 · Daily Pet Log Privacy Policy</title>
+<meta name="description" content="하루 펫로그(Daily Pet Log, com.triplej.dailypet) Android 앱의 개인정보처리방침 (한국어 / English). 반려동물 프로필·예방접종·약·몸무게·진료비 기록과 직접 고른 반려동물 사진은 기기 안에만 저장, Android 시스템 사진 선택기 사용(READ_MEDIA_IMAGES 등 갤러리 권한 미사용), Google AdMob 광고(광고 ID·비맞춤형·MA·만 13세 이상), 정확 알람(POST_NOTIFICATIONS·SCHEDULE_EXACT_ALARM), 의료 면책 안내.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://chungjaehong.github.io/TripleHome/daily-pet-privacy.html">
+<meta name="theme-color" content="#F3FAF7">
+<style>
+  :root {
+    --bg: #F3FAF7;
+    --bg-2: #E2F4EC;
+    --card: #FFFFFF;
+    --tint: #EEF9F4;
+    --ink: #2E4740;
+    --ink-strong: #203831;
+    --soft: #546F67;
+    --faint: #6E8A81;
+    --line: #D3EBE2;
+    --brand: #1F7A64;
+    --brand-deep: #176353;
+    --brand-dark: #155C4B;
+    --brand-pale: #E3F8F0;
+    --brand-line: #C4EFE2;
+    --coral: #C96A4B;
+    --coral-deep: #A8533A;
+    --coral-dark: #8B422C;
+    --coral-pale: #FDEBE3;
+    --coral-line: #FBD6C8;
+    --gold: #8F6215;
+    --gold-pale: #FFF4D6;
+    --gold-line: #F1DFA8;
+    --info: #3F7394;
+    --info-pale: #E3F1F8;
+    --info-line: #BFD9EB;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(1100px 520px at 50% -140px, #D3F1E7 0%, var(--bg) 62%) no-repeat, var(--bg);
+    color: var(--ink);
+    font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 80px; }
+  header.hero {
+    background: linear-gradient(135deg, #155C4B 0%, #1F7A64 46%, #E28A68 138%);
+    color: #FFFFFF;
+    border-radius: 24px;
+    padding: 26px 24px;
+    margin-bottom: 22px;
+    border: 1px solid rgba(255, 255, 255, .35);
+    box-shadow: 0 14px 34px rgba(31, 122, 100, .24);
+  }
+  header.hero h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -.4px; }
+  header.hero p { margin: 0; font-size: 14px; color: rgba(255, 255, 255, .93); }
+  .langnav { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+  .langnav a {
+    color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, .65); padding: 6px 14px; border-radius: 999px;
+    background: rgba(255, 255, 255, .12);
+  }
+  .langnav a:hover { background: rgba(255, 255, 255, .26); }
+  section.lang { margin-top: 34px; }
+  h2.langtitle {
+    font-size: 15px; font-weight: 800; color: var(--brand-dark);
+    letter-spacing: .06em; text-transform: uppercase;
+    margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--line);
+  }
+  h1.doc { font-size: 26px; margin: 0 0 4px; letter-spacing: -.6px; color: var(--ink-strong); }
+  h3 { font-size: 18px; margin: 26px 0 8px; letter-spacing: -.3px; color: var(--ink-strong); }
+  p, li { font-size: 15px; color: var(--ink); }
+  .meta { font-size: 13.5px; color: var(--soft); margin: 0 0 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 18px 20px; margin: 14px 0;
+  }
+  .card.tint { background: var(--tint); }
+  .card.coral { background: var(--coral-pale); border-color: var(--coral-line); }
+  .card.mint { background: var(--brand-pale); border-color: var(--brand-line); }
+  .card.gold { background: var(--gold-pale); border-color: var(--gold-line); }
+  .card.info { background: var(--info-pale); border-color: var(--info-line); }
+  .card.summary { border-left: 5px solid var(--brand); }
+  .card.warn { border-left: 5px solid var(--coral); }
+  .card.summary ul, .card ul { margin: 6px 0 0; padding-left: 18px; }
+  .card.summary li, .card li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14.5px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--soft); font-weight: 700; width: 32%; background: var(--tint); }
+  tr:last-child td, tr:last-child th { border-bottom: none; }
+  a { color: var(--brand-dark); font-weight: 600; }
+  code { background: var(--brand-pale); color: var(--brand-dark); padding: 1px 6px; border-radius: 6px; font-size: 13.5px; }
+  .contact { font-weight: 800; color: var(--coral-deep); }
+  footer { margin-top: 40px; font-size: 13px; color: var(--faint); text-align: center; line-height: 1.9; }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15211E; --bg-2: #0F1917; --card: #1E2D29; --tint: #243632;
+      --ink: #DCEBE5; --ink-strong: #F2FBF7; --soft: #A9C2B9; --faint: #86A198;
+      --line: #30473F; --brand: #7FDCC4; --brand-deep: #A6EAD8; --brand-dark: #C4F2E5;
+      --brand-pale: #1F3A33; --brand-line: #2F554B;
+      --coral: #F5A98E; --coral-deep: #F8BEA8; --coral-dark: #FBD2C1;
+      --coral-pale: #3A2821; --coral-line: #5A3D2F;
+      --gold: #F1C666; --gold-pale: #3A3222; --gold-line: #5E4F2E;
+      --info: #9DC7E8; --info-pale: #22343F; --info-line: #3A5364;
+    }
+    body { background: var(--bg); }
+    .card.coral { border-color: var(--coral-line); }
+    .card.mint { border-color: var(--brand-line); }
+    .card.gold { border-color: var(--gold-line); }
+    .card.info { border-color: var(--info-line); }
+    th { background: var(--tint); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>하루 펫로그 · Daily Pet Log</h1>
+    <p>개인정보처리방침 · Privacy Policy</p>
+    <nav class="langnav">
+      <a href="#ko">한국어</a>
+      <a href="#en">English</a>
+      <a href="mailto:esizjh@gmail.com">문의 esizjh@gmail.com</a>
+    </nav>
+  </header>
+
+  <!-- ===================== 한국어 ===================== -->
+  <section class="lang" id="ko" lang="ko">
+    <h2 class="langtitle">한국어</h2>
+    <h1 class="doc">하루 펫로그 개인정보처리방침</h1>
+    <p class="meta">시행일: 2026년 12월 24일 · 최종 수정: 2026년 12월 24일</p>
+
+    <p>하루 펫로그(Daily Pet Log, 패키지 <code>com.triplej.dailypet</code>, 이하 "앱")는 Triple J Apps(이하 "개발자")가 만든 안드로이드 앱입니다. 이 방침은 앱이 반려동물 프로필·예방접종·약·몸무게·진료 기록과 반려동물 사진을 어떻게 다루고, 무엇을 다루지 않는지 알려 드립니다.<br>
+    문의: <span class="contact">esizjh@gmail.com</span></p>
+
+    <div class="card summary">
+      <strong>한눈에 보기</strong>
+      <ul>
+        <li>앱은 <b>회원가입도 로그인도 없고</b>, 이름·전화번호·주소·이메일 같은 개인정보를 <b>수집하지 않습니다.</b></li>
+        <li><b>반려동물 프로필(이름·종·품종·생일 등), 예방접종·약·케어 스케줄, 몸무게, 증상·진료 기록과 진료비, 설정은 오직 이용자의 기기 안(AsyncStorage <code>daily-pet:v1</code>)에만</b> 저장되며, 개발자나 외부 서버로 <b>전송되지 않습니다.</b></li>
+        <li><b>이용자가 직접 고른 반려동물 사진</b>은 <b>기기 안의 앱 전용 저장소</b>에만 복사·보관되며 개발자 서버로 전송되지 않습니다. 앱은 사진을 고를 때 <b>Android 시스템 사진 선택기</b>를 이용하며 <b>갤러리 전체에 접근하는 권한(<code>READ_MEDIA_IMAGES</code>·<code>READ_MEDIA_VIDEO</code>·<code>STORAGE</code>)을 요청하지 않습니다.</b> (3장)</li>
+        <li>앱은 <b>Google AdMob 광고 SDK</b>를 사용하며, 이 SDK만 광고 게재를 위해 기기 정보와 <b>광고 식별자</b>를 처리할 수 있습니다. 광고는 <b>전면·배너</b> 형태이고 콘텐츠 등급은 <b>MA(성인용)</b>, <b>만 13세 이상</b> 대상이며, <b>맞춤형이 아닌 광고</b>만 요청합니다. (4장)</li>
+        <li>예방접종·약·케어 알림은 기기 안에서 예약되는 <b>로컬 알림</b>이며, 정확한 시각에 울리도록 <b>알림·알람 권한</b>(<code>POST_NOTIFICATIONS</code>·<code>SCHEDULE_EXACT_ALARM</code>)을 사용합니다. 앱이 알림 서버로 내용을 보내지 않습니다. (6장)</li>
+        <li>앱이 적어 두는 기록과 일정은 <b>참고용</b>이며, 건강 이상이나 진단은 <b>수의사와 상담</b>해야 합니다. 앱은 의료 진단이나 처방을 하지 않습니다. (9장)</li>
+        <li>앱을 지우면 기기에 저장된 기록과 사진도 함께 지워집니다.</li>
+      </ul>
+    </div>
+
+    <h3>1. 앱이 수집하지 않는 정보</h3>
+    <p>앱은 아래 정보를 <b>수집하거나 외부로 전송하지 않습니다.</b></p>
+    <ul>
+      <li>이용자의 이름, 생년월일, 전화번호, 주소, 이메일 주소</li>
+      <li>연락처, 위치 정보, 마이크·카메라로 얻는 소리나 영상</li>
+      <li>결제 정보 — 앱에는 결제 정보를 입력하는 칸이 없고, 현재 실제 결제 기능이 없습니다. 화면의 후원하기는 테스트 모드이며 금액·날짜 기록만 기기에 저장됩니다.</li>
+      <li>이용자가 적은 반려동물 이름·메모·진료 기록·진료비 — 기록을 보여 주고 D-Day·차트·병원비 합계를 계산하는 데만 쓰이며 기기 밖으로 전송되지 않습니다.</li>
+      <li>반려동물 사진의 원본 전체 — 이용자가 사진 선택기에서 <b>직접 고른 사진 한 장</b>만 잘라 압축해 앱 안에 복사하며, 사진 보관함의 다른 사진을 읽거나 목록을 가져오지 않습니다.</li>
+    </ul>
+    <p>앱은 자체 서버를 운영하지 않으며, 계정을 만들지도 않습니다. 기록 저장, 예방접종 일정 계산, 몸무게 차트, 병원비 합계, 여권 요약, 알림 예약은 모두 기기 안에서 이루어지며, 광고를 제외한 기능은 인터넷 없이 동작합니다.</p>
+
+    <h3>2. 기기에 저장되는 정보</h3>
+    <p>앱은 아래 항목을 기기 내부 저장소(AsyncStorage, 키 <code>daily-pet:v1</code>)에만 저장하며, 개발자는 이 내용을 받아 보지 못합니다.</p>
+    <table>
+      <tr><th>반려동물 프로필</th><td>이름, 종(강아지·고양이·토끼·새·햄스터·기타), 품종, 성별, 중성화 여부, 생일 또는 입양일, 동물등록번호(마이크로칩), 혈액형, 알레르기·주의사항, 단골 동물병원 이름·전화번호, 기본 일러스트 아바타 8종 중 선택, 등록·수정 시각</td></tr>
+      <tr><th>반려동물 사진</th><td>이용자가 <b>직접 고른 사진</b>을 정사각형으로 자르고 압축해 앱 내부 전용 저장소(<code>pet-avatars/pet_&lt;id&gt;_&lt;시각&gt;.jpg</code>)에 복사한 파일 1장. 다른 일러스트로 바꾸거나 기본 아바타로 되돌리면 앱이 파일을 지웁니다.</td></tr>
+      <tr><th>예방접종 수첩</th><td>종별 기본 체크리스트 항목(예: 종합백신(DHPPL) 1~5차·추가, 코로나장염, 켄넬코프, 광견병, 인플루엔자, 심장사상충 검사·예방 / 고양이 종합백신(FVRCP), 고양이 백혈병(FeLV), 정기 건강검진, 구충·기생충 검사 등)과 직접 추가한 항목의 완료 여부, 예정일, 접종일, 다음 접종일, 병원명, 백신 로트번호, 메모</td></tr>
+      <tr><th>약 · 케어 스케줄</th><td>약·케어 이름, 종류(약/케어), 용량, 주기(매일·매주·매월·직접 설정한 며칠마다), 시작일, 알림 시각(시·분), 켜짐/꺼짐, 날짜별 완료 체크 기록</td></tr>
+      <tr><th>몸무게</th><td>날짜, 몸무게(kg), 메모, 반려동물별 목표 체중</td></tr>
+      <tr><th>증상 · 진료 기록</th><td>날짜, 증상 태그 9종(구토·설사·식욕부진·기침·피부·귀·눈·정기검진·기타), 메모, 병원명, 진료비(원)</td></tr>
+      <tr><th>알림 설정</th><td>약·케어 알림 켜짐/꺼짐, 예방접종 기간 알림 켜짐/꺼짐</td></tr>
+      <tr><th>표시 언어</th><td>기기 언어 자동 / 한국어 / English</td></tr>
+      <tr><th>후원 기록(테스트 모드)</th><td>날짜·금액·상품 ID 기록과 광고 제거 종료 시각 (현재 실제 결제는 없음)</td></tr>
+      <tr><th>앱 이용 상태</th><td>온보딩 완료 여부, 화면별 안내(코치마크) 확인 여부, 별점 유도 표시 여부와 평가 점수·다시 알림 시각, 실행 횟수, 선택한 반려동물</td></tr>
+    </table>
+    <ul>
+      <li>이 값들은 <b>기기 밖으로 전송되지 않습니다.</b> 반려동물 이름·메모·진료 기록은 사적인 내용일 수 있지만, 앱 밖으로 나가는 경로는 이용자가 직접 [여권 요약 복사]·[JSON 백업 내보내기]·[앱 공유]를 누르거나 문의 메일을 보내는 경우, 또는 단골 병원 [전화] 버튼으로 전화 앱을 여는 경우뿐입니다. (7장)</li>
+      <li>앱 안의 <b>[더 보기 → 전체 초기화]</b>를 누르면 저장된 반려동물 프로필과 모든 접종·약·몸무게·진료 기록, 반려동물 사진 파일이 함께 지워집니다.</li>
+      <li>앱을 삭제하면 기기에 저장된 값과 사진 파일도 함께 삭제됩니다.</li>
+    </ul>
+
+    <h3>3. 반려동물 사진과 사진 선택기</h3>
+    <p>반려동물 프로필 사진은 <b>이용자가 [사진 선택]을 눌렀을 때만</b> 고를 수 있습니다.</p>
+    <ul>
+      <li>앱은 <b>Android 시스템 사진 선택기(Photo Picker)</b>를 열어 이용자가 고른 사진 한 장만 받습니다. 사진 보관함 전체를 읽는 권한이 없어도 동작하는 방식입니다.</li>
+      <li>앱은 <b><code>READ_MEDIA_IMAGES</code>·<code>READ_MEDIA_VIDEO</code>·<code>READ_EXTERNAL_STORAGE</code>·<code>WRITE_EXTERNAL_STORAGE</code> 권한을 요청하지 않으며</b>, 매니페스트에서도 제거해 두어 APK의 권한 목록에 <b>0건</b>입니다. 카메라·마이크 권한도 사용하지 않습니다.</li>
+      <li>고른 사진은 <b>정사각형으로 자르고 품질을 낮춰 압축</b>한 뒤 <b>앱 내부 전용 저장소</b>에만 복사합니다. 기기의 사진 앨범에 쓰거나 새 사진을 저장하지 않습니다.</li>
+      <li>저장하지 않고 사진 선택을 닫으면 임시 파일을 정리하고, 다른 일러스트 아바타로 바꾸거나 [기본 아바타로 되돌리기]를 누르면 기존 사진 파일을 지웁니다. 반려동물을 삭제하면 그 반려동물의 사진 파일도 함께 지웁니다.</li>
+      <li>사진 파일은 개발자 서버로 전송되지 않으며, 앱은 사진 내용을 읽어 분석하지 않습니다.</li>
+    </ul>
+    <div class="card tint">
+      <p style="margin:0">참고: 앱의 <b>JSON 백업 내보내기</b>는 기록을 텍스트로 만들어 시스템 공유 화면으로 전달할 뿐 사진 파일을 내보내지 않습니다. 백업 파일은 저장소 권한 없이 공유 시트로만 전달됩니다.</p>
+    </div>
+
+    <h3>4. 광고 (Google AdMob)</h3>
+    <p>앱은 무료로 제공되며, <b>Google AdMob</b> 광고가 아래 두 가지 형태로 표시됩니다.</p>
+    <table>
+      <tr><th>전면 광고</th><td><b>접종·약·몸무게·진료 기록을 저장한 뒤</b> 표시됩니다. 직전 노출 후 <b>45초</b> 동안 다시 표시하지 않습니다.</td></tr>
+      <tr><th>배너 광고</th><td>앱을 종료하려 할 때 뜨는 <b>종료 확인 팝업</b>의 하단 배너(LARGE_BANNER). 상시 배너나 화면 곳곳의 배너는 표시하지 않습니다.</td></tr>
+    </table>
+
+    <div class="card mint">
+      <strong>광고 설정</strong>
+      <ul>
+        <li>이 앱은 <b>만 13세 이상</b> 이용자를 대상으로 만들었고, 광고 콘텐츠 등급은 <b>MA(성인용)</b>입니다.</li>
+        <li>아동 대상으로 지정하지 않았으며, 만 14세 미만 이용자 동의 설정도 적용하지 않습니다.</li>
+        <li>모든 광고는 <b>맞춤형이 아닌 광고(비맞춤형)</b>로만 요청합니다. 이용자가 적은 반려동물 기록이나 앱 사용 기록을 바탕으로 광고를 고르지 않습니다.</li>
+        <li>앱은 이용자가 적은 반려동물 정보·진료 기록·사진을 광고 SDK에 전달하지 않으며, 광고 식별자를 맞춤형 광고에 사용하지 않습니다.</li>
+      </ul>
+    </div>
+
+    <p>광고를 제공하고 부정 사용을 막기 위해 <b>Google LLC</b>와 Google 광고 SDK가 아래 정보를 수집·처리할 수 있습니다. 이 정보는 위와 같이 맞춤형이 아닌 광고의 게재와 관리에만 쓰입니다.</p>
+    <ul>
+      <li>광고 식별자(Android 광고 ID)와 기기 식별 정보</li>
+      <li>기기 종류, 운영체제 버전, 언어, 화면 크기 같은 기기 정보</li>
+      <li>IP 주소(이를 바탕으로 한 대략적인 지역)</li>
+      <li>광고 노출·클릭 등 광고와 관련된 앱 사용 기록</li>
+    </ul>
+    <p>앱은 이 정보를 따로 읽거나 보관하지 않으며, 개발자는 개별 이용자를 알아볼 수 있는 형태로 제공받지 않습니다.</p>
+    <ul>
+      <li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+      <li>Google의 광고 관련 정보: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a></li>
+      <li>광고 개인 최적화 끄기: 기기의 <b>[설정 → Google → 광고]</b>에서 "광고 개인 최적화"를 끄거나 광고 ID를 재설정·삭제할 수 있습니다.</li>
+    </ul>
+    <p>앱의 <b>후원하기</b>로 동참하시면 <b>30일 동안</b> 전면광고와 종료 팝업 배너가 표시되지 않으며, 이 기간에는 광고를 요청하지 않습니다. (현재 후원하기는 테스트 모드입니다.)</p>
+
+    <h3>5. 앱이 요청하는 권한과 사용하지 않는 권한</h3>
+    <table>
+      <tr><th>알림<br><code>POST_NOTIFICATIONS</code></th><td>예방접종·약·케어 알림을 보여 주는 데만 씁니다. Android 13 이상에서 요청합니다. (6장)</td></tr>
+      <tr><th>정확한 알람<br><code>SCHEDULE_EXACT_ALARM</code></th><td>약·케어 알림과 예방접종 알림을 정해진 시각에 1분 오차 없이 울리도록 예약하는 데만 씁니다. Android 14 이상에서 [앱 정보 → 알람 및 리마인더] 설정 화면으로 바로 이동할 수 있습니다.</td></tr>
+      <tr><th>진동<br><code>VIBRATE</code></th><td>기록 저장·버튼을 누를 때 가벼운 진동(햅틱)을 주는 데만 씁니다.</td></tr>
+      <tr><th>인터넷<br><code>INTERNET</code></th><td>광고 표시에만 씁니다. 반려동물 기록·사진·설정 데이터는 어디로도 보내지 않습니다.</td></tr>
+      <tr><th>사진 · 미디어 · 저장소<br><code>READ_MEDIA_IMAGES</code> 등</th><td><b>사용하지 않습니다.</b> 앱은 갤러리 전체에 접근하는 권한을 요청하지 않고 Android 시스템 사진 선택기로 이용자가 고른 사진 한 장만 받습니다. APK의 권한 목록에서 <code>READ_MEDIA_IMAGES</code>·<code>READ_MEDIA_VIDEO</code>·<code>READ_EXTERNAL_STORAGE</code>·<code>WRITE_EXTERNAL_STORAGE</code>가 <b>0건</b>입니다. 카메라·마이크·위치·연락처 권한도 사용하지 않습니다.</td></tr>
+    </table>
+    <div class="card tint">
+      <p style="margin:0">참고: 광고·알림·배지 관련 라이브러리를 합치면서 <code>WAKE_LOCK</code>, <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>AD_ID</code>(광고 ID), <code>ACCESS_ADSERVICES_AD_ID</code>·<code>ACCESS_ADSERVICES_ATTRIBUTION</code>·<code>ACCESS_ADSERVICES_TOPICS</code>, <code>FOREGROUND_SERVICE</code>, <code>com.google.android.c2dm.permission.RECEIVE</code>, 일부 제조사 런처의 배지 권한이 매니페스트에 함께 들어 있습니다. 이는 알림 예약과 광고 표시를 위한 SDK 권한이며, 앱은 이 권한으로 사진·파일·연락처·위치를 읽거나 저장하지 않습니다.</p>
+    </div>
+
+    <h3>6. 예방접종 · 약 · 케어 알림 (로컬 알림)</h3>
+    <p>이용자가 알림을 켜면 앱은 기기 안에서 울리는 <b>로컬 알림</b>을 예약합니다(알림 채널 <code>pet-care-reminders</code>). 알림 문구는 앱 안에 들어 있는 고정 문구와 반려동물 이름·항목 이름·용량·시각으로 만들어지며, 푸시 알림 서버나 외부 서비스로 전송되지 않습니다.</p>
+    <ul>
+      <li><b>약 · 케어 알림</b> — 매일·매주·매월 반복 또는 직접 설정한 주기(예: 14일마다)에 맞춰 설정한 시각에 알립니다. 직접 설정한 주기와 29~31일의 매월 스케줄은 다음 4회 예정일을 미리 예약합니다.</li>
+      <li><b>예방접종 기간 알림</b> — 다음 접종 예정일의 <b>7일 전 · 1일 전 · 당일 오전 9시</b>에 알립니다. 완료로 체크하면 남은 예정 알림을 취소하고 다시 예약합니다.</li>
+      <li>알림은 [더 보기 → 알림 설정]에서 각각 끄거나 다시 예약할 수 있으며, 끄면 예약된 알림이 취소됩니다.</li>
+      <li>앱의 알림 권한을 끄면 알림이 울리지 않습니다. 알림 권한이 없어도 앱의 다른 기능은 모두 쓸 수 있습니다.</li>
+      <li>일부 기기에서 정확한 시각 알람이 제한될 수 있으며, 이 경우 앱의 안내에 따라 [알람 및 리마인더] 설정을 허용하면 됩니다.</li>
+    </ul>
+
+    <h3>7. 백업 · 공유 · 외부 연결</h3>
+    <ul>
+      <li>[여권 요약 복사]는 선택한 반려동물의 프로필·최근 접종·복용 중인 약·최근 몸무게·안내 문구를 한 장 텍스트로 만들어 <b>기기의 클립보드</b>에 복사합니다.</li>
+      <li>[JSON 백업 내보내기]는 모든 기록을 JSON 텍스트로 만들어 기기의 기본 공유 화면으로 전달하고, [JSON 백업 복사]는 같은 내용을 클립보드에 복사합니다. 이용자가 고른 앱(메신저·메모·드라이브 등)으로만 전달되며, 개발자는 사본을 받지 않습니다.</li>
+      <li>단골 동물병원의 [전화] 버튼은 기기의 전화 앱을 <code>tel:</code> 주소로 열기만 하며, 통화를 대신 걸거나 통화 내용을 읽지 않습니다.</li>
+      <li>[앱 공유]는 앱 소개 글과 스토어 주소를 기기의 공유 화면으로 전달합니다. [스토어 별점 · 리뷰]는 Play 스토어의 앱 페이지를 엽니다.</li>
+      <li>별점에서 1~3점을 고르면 의견을 보내는 메일 앱이 열립니다. 메일은 이용자가 보내기를 누를 때만 발송됩니다.</li>
+      <li>문의 메일 주소는 <span class="contact">esizjh@gmail.com</span> 입니다.</li>
+    </ul>
+
+    <h3>8. 데이터 보관 · 삭제</h3>
+    <ul>
+      <li><b>보관</b> — 앱 데이터는 이용자의 기기에만 보관되며, 개발자는 보관하거나 열람하지 않습니다. 별도의 보관 기간 제한은 없으며, 이용자가 삭제할 때까지 기기에 남습니다.</li>
+      <li><b>삭제</b> — 반려동물 한 마리는 [더 보기 → 반려동물 관리]에서 수정 화면의 삭제로 지울 수 있고, 그 반려동물의 접종·약·체크·몸무게·진료 기록과 사진 파일이 함께 지워집니다. 모든 기록은 [더 보기 → 전체 초기화]로 지울 수 있으며, 앱을 삭제하면 기기에 저장된 모든 값과 사진 파일이 함께 삭제됩니다.</li>
+      <li>앱은 서버에 계정이나 데이터를 두지 않으므로, 개발자에게 별도로 삭제를 요청할 계정 데이터가 없습니다.</li>
+      <li>참고: 이용자가 기기의 Android 자동 백업 기능을 켜 둔 경우, 운영체제가 앱 데이터를 이용자 본인의 Google 계정 백업에 포함할 수 있습니다. 이 백업은 이용자의 기기 설정에 따르며, 개발자는 접근할 수 없습니다.</li>
+    </ul>
+
+    <h3>9. 의료 정보에 대한 안내</h3>
+    <div class="card warn">
+      <p style="margin:0"><b>앱이 제공하는 예방접종 권장 시기, 약·케어 주기, 몸무게 변화, 증상 기록은 모두 참고용입니다.</b> 앱은 의료 기기가 아니며 질병을 진단·치료·예방하지 않습니다. 반려동물의 건강 이상이나 진단, 접종·투약 계획은 반드시 <b>수의사와 상담</b>해 주세요.</p>
+    </div>
+    <ul>
+      <li>예방접종 체크리스트의 권장 시기(생후 몇 주 등)는 일반적인 기준을 안내하는 참고값이며, 반려동물의 나이·품종·건강 상태에 따라 수의사의 판단이 우선합니다.</li>
+      <li>몸무게와 진료비 합계, D-Day 배지는 이용자가 입력한 기록을 계산해 보여 줄 뿐, 의학적 판단을 대신하지 않습니다.</li>
+    </ul>
+
+    <h3>10. 제3자 서비스</h3>
+    <p>앱이 사용하는 외부 서비스는 Google AdMob(광고)과 Google Play 스토어(앱 배포·별점·업데이트 안내)뿐입니다. 이들 서비스에는 각 회사의 개인정보처리방침이 적용됩니다. 앱은 이용자의 데이터를 판매하거나 다른 회사에 제공하지 않습니다.</p>
+
+    <h3>11. 아동의 개인정보</h3>
+    <p>앱은 <b>만 13세 이상</b> 이용자를 대상으로 하며, 만 13세 미만 아동을 대상으로 하지 않습니다. 개발자는 아동의 개인정보를 고의로 수집하지 않습니다. 만 13세 미만 아동이 앱을 사용한 사실을 알게 되면 문의처로 알려 주세요.</p>
+
+    <h3>12. 방침 변경</h3>
+    <p>앱의 기능이나 광고 방식이 바뀌면 이 방침을 고쳐 이 페이지에 올리고, 시행일을 갱신합니다. 중요한 변경이 있으면 앱 안의 안내 화면이나 이 페이지에서 알려 드립니다.</p>
+
+    <h3>13. 문의</h3>
+    <p>이 방침이나 앱의 개인정보 처리에 대해 궁금한 점이 있으면 <span class="contact">esizjh@gmail.com</span> 로 연락해 주세요.</p>
+  </section>
+
+  <!-- ===================== English ===================== -->
+  <section class="lang" id="en" lang="en">
+    <h2 class="langtitle">English</h2>
+    <h1 class="doc">Daily Pet Log Privacy Policy</h1>
+    <p class="meta">Effective: December 24, 2026 · Last updated: December 24, 2026</p>
+
+    <p>Daily Pet Log (하루 펫로그, package <code>com.triplej.dailypet</code>, the "App") is an Android app made by Triple J Apps (the "Developer"). This policy explains how the App handles pet profiles, vaccination, medication, weight, and vet records, and your pet photos — and what it does not handle.<br>
+    Contact: <span class="contact">esizjh@gmail.com</span></p>
+
+    <div class="card summary">
+      <strong>At a glance</strong>
+      <ul>
+        <li>The App has <b>no sign-up and no login</b>, and <b>does not collect</b> personal information such as your name, phone number, address, or email.</li>
+        <li><b>Pet profiles (name, species, breed, birthday, etc.), vaccination lists, medication and care schedules, weight entries, symptom and vet records with costs, and settings are stored only on your device</b> (AsyncStorage <code>daily-pet:v1</code>) and are <b>never sent</b> to the Developer or any external server.</li>
+        <li><b>A pet photo you choose yourself</b> is copied only into <b>the App's private storage on your device</b> and is never sent to a developer server. To pick a photo the App uses the <b>Android system photo picker</b> and <b>does not request permission to access your whole gallery</b> (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>STORAGE</code>). (Section 3)</li>
+        <li>The App uses the <b>Google AdMob advertising SDK</b>, and only that SDK may process device information and the <b>advertising ID</b> to serve ads. Ads are <b>interstitial and banner</b>; the content rating is <b>MA (Mature)</b>, the App is for <b>ages 13 and up</b>, and only <b>non-personalized ads</b> are requested. (Section 4)</li>
+        <li>Vaccination, medication, and care reminders are <b>local notifications</b> scheduled on your device, using <b>notification and exact alarm permissions</b> (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>) so they can fire on time. The App does not send notification content to any server. (Section 6)</li>
+        <li>The records and schedules in the App are <b>for reference only</b>. For any health concern or diagnosis, please <b>consult a veterinarian</b>. The App does not diagnose or prescribe. (Section 9)</li>
+        <li>Uninstalling the App deletes the records and photos stored on your device.</li>
+      </ul>
+    </div>
+
+    <h3>1. Information the App does not collect</h3>
+    <p>The App <b>does not collect or transmit</b> the following:</p>
+    <ul>
+      <li>Your name, date of birth, phone number, address, or email address</li>
+      <li>Contacts, location, audio or video from the microphone or camera</li>
+      <li>Payment information — the App has no field for payment details and currently has no real payment feature. The in-app Support screen is in test mode and only stores the amount and date on your device.</li>
+      <li>Pet names, notes, vet records, and costs that you type — used only to show your records and calculate D-Days, charts, and cost totals, never sent off your device.</li>
+      <li>Your whole photo library — the App receives only the <b>single photo you deliberately pick</b> in the system photo picker, crops and compresses it, and copies it into the App; it does not read other photos or list your gallery.</li>
+    </ul>
+    <p>The App runs no server of its own and creates no account. Saving records, calculating vaccination dates, weight charts, cost totals, and the passport summary, and scheduling reminders are all processed on your device. Every feature other than ads works without an internet connection.</p>
+
+    <h3>2. Information stored on your device</h3>
+    <p>The App stores the following only in your device's internal storage (AsyncStorage, key <code>daily-pet:v1</code>). The Developer cannot see any of it.</p>
+    <table>
+      <tr><th>Pet profiles</th><td>Name, species (dog, cat, rabbit, bird, hamster, other), breed, sex, neutered status, birthday or adoption day, animal registration number (microchip), blood type, allergies or cautions, regular vet clinic name and phone number, one of 8 default illustrated avatars, created and updated timestamps</td></tr>
+      <tr><th>Pet photo</th><td>One photo that <b>you picked yourself</b>, cropped square and compressed, copied into the App's private storage (<code>pet-avatars/pet_&lt;id&gt;_&lt;time&gt;.jpg</code>). If you switch to another illustration or revert to the default avatar, the App deletes the file.</td></tr>
+      <tr><th>Vaccination book</th><td>Species checklist items (e.g., DHPPL 1st–5th and booster, coronavirus, kennel cough, rabies, influenza, heartworm test &amp; prevention / cat FVRCP, feline leukemia (FeLV), regular checkup, deworming &amp; parasite test) and items you added yourself: done status, due date, vaccination date, next due date, clinic, vaccine lot number, memo</td></tr>
+      <tr><th>Medication &amp; care schedules</th><td>Name, kind (medication or care), dose, frequency (daily, weekly, monthly, or every N days), start date, reminder time (hour and minute), on/off, and per-date completion checks</td></tr>
+      <tr><th>Weight</th><td>Date, weight (kg), note, and a goal weight for each pet</td></tr>
+      <tr><th>Symptom &amp; vet records</th><td>Date, one of 9 symptom tags (vomiting, diarrhea, poor appetite, cough, skin, ear, eye, checkup, other), note, clinic name, clinic cost (KRW)</td></tr>
+      <tr><th>Reminder settings</th><td>Medication and care reminders on/off, vaccination period reminders on/off</td></tr>
+      <tr><th>Display language</th><td>Device language (auto) / 한국어 / English</td></tr>
+      <tr><th>Support records (test mode)</th><td>Date, amount, and product ID records and the ad-free expiry time (no real payment at present)</td></tr>
+      <tr><th>App usage state</th><td>Onboarding completion, which coach marks were seen, rating prompt state and score and snooze time, launch count, active pet</td></tr>
+    </table>
+    <ul>
+      <li>None of this is sent off your device. Pet names, notes, and vet records may be private, but the only ways they leave the App are when you yourself tap [Copy passport summary], [Export JSON backup], or [Share app], send a feedback email, or tap [Call] for your vet clinic to open the phone app. (Section 7)</li>
+      <li><b>[More → Reset everything]</b> in the App deletes all saved pet profiles, vaccination, medication, weight, and vet records, and your pet photo files.</li>
+      <li>Uninstalling the App deletes the values and photo files stored on your device as well.</li>
+    </ul>
+
+    <h3>3. Pet photos and the photo picker</h3>
+    <p>You can choose a pet profile photo <b>only when you tap [Choose photo]</b>.</p>
+    <ul>
+      <li>The App opens the <b>Android system photo picker</b> and receives only the single photo you pick. This works without permission to read your whole photo library.</li>
+      <li>The App <b>does not request <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_EXTERNAL_STORAGE</code>, or <code>WRITE_EXTERNAL_STORAGE</code></b>, and they are removed from the manifest so the APK requests <b>none</b> of them. Camera and microphone permissions are not used either.</li>
+      <li>The chosen photo is <b>cropped square and compressed</b>, then copied only into <b>the App's private storage</b>. The App does not write to your photo album or save new photos there.</li>
+      <li>If you close the photo picker without saving, temporary files are cleaned up. If you switch to another illustrated avatar or tap [Revert to default avatar], the App deletes the previous photo file. Deleting a pet deletes that pet's photo file too.</li>
+      <li>Photo files are never sent to a developer server, and the App does not read or analyze photo content.</li>
+    </ul>
+    <div class="card tint">
+      <p style="margin:0">Note: <b>Export JSON backup</b> turns your records into text and hands it to the system share sheet; it does not export photo files. Backups are shared only through the share sheet, with no storage permission.</p>
+    </div>
+
+    <h3>4. Advertising (Google AdMob)</h3>
+    <p>The App is free and shows <b>Google AdMob</b> ads in the following two forms.</p>
+    <table>
+      <tr><th>Interstitial ad</th><td>Shown <b>after you save a vaccination, medication, weight, or vet record</b>. It is not shown again for <b>45 seconds</b> after the previous impression.</td></tr>
+      <tr><th>Banner ad</th><td>A banner (LARGE_BANNER) at the bottom of the <b>exit confirmation popup</b> shown when you try to leave the App. There is no persistent banner elsewhere.</td></tr>
+    </table>
+
+    <div class="card mint">
+      <strong>Ad settings</strong>
+      <ul>
+        <li>The App is intended for users <b>aged 13 and older</b>, and its ad content rating is <b>MA (Mature)</b>.</li>
+        <li>It is not tagged as child-directed, and no under-age-of-consent setting is applied.</li>
+        <li>All ads are requested as <b>non-personalized ads only</b>. Ads are not chosen based on your pet records or your app usage history.</li>
+        <li>The App does not pass your pet information, vet records, or photos to the ad SDK and does not use the advertising ID for personalized ads.</li>
+      </ul>
+    </div>
+
+    <p>To serve ads and prevent abuse, <b>Google LLC</b> and the Google Mobile Ads SDK may collect and process the following, solely for serving and managing non-personalized ads as described above:</p>
+    <ul>
+      <li>Advertising identifier (Android advertising ID) and device identifiers</li>
+      <li>Device information such as device model, OS version, language, and screen size</li>
+      <li>IP address (and the approximate region derived from it)</li>
+      <li>Ad impressions and clicks and other ad-related app usage records</li>
+    </ul>
+    <p>The App does not read or keep this information itself, and the Developer does not receive it in a form that identifies an individual user.</p>
+    <ul>
+      <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+      <li>How Google uses information for ads: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a></li>
+      <li>To opt out of ad personalization: on your device go to <b>[Settings → Google → Ads]</b> to turn off ad personalization or reset/delete your advertising ID.</li>
+    </ul>
+    <p>If you use the App's <b>Support</b> feature, interstitial ads and the exit popup banner are hidden for <b>30 days</b> and no ads are requested in that period. (Support is currently in test mode.)</p>
+
+    <h3>5. Permissions the App requests and permissions it does not use</h3>
+    <table>
+      <tr><th>Notifications<br><code>POST_NOTIFICATIONS</code></th><td>Used only to show vaccination, medication, and care reminders. Requested on Android 13 and above. (Section 6)</td></tr>
+      <tr><th>Exact alarms<br><code>SCHEDULE_EXACT_ALARM</code></th><td>Used only to schedule medication, care, and vaccination reminders to fire on time. On Android 14 and above, the App can open [App info → Alarms &amp; reminders] for you.</td></tr>
+      <tr><th>Vibration<br><code>VIBRATE</code></th><td>Used only for light haptic feedback when saving records or tapping buttons.</td></tr>
+      <tr><th>Internet<br><code>INTERNET</code></th><td>Used only to show ads. Pet records, photos, and settings are never sent anywhere.</td></tr>
+      <tr><th>Photos, media &amp; storage<br><code>READ_MEDIA_IMAGES</code> etc.</th><td><b>Not used.</b> The App does not request permission to access your whole gallery; it receives only the single photo you pick in the Android system photo picker. The APK requests <b>none</b> of <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_EXTERNAL_STORAGE</code>, or <code>WRITE_EXTERNAL_STORAGE</code>. Camera, microphone, location, and contacts permissions are not used either.</td></tr>
+    </table>
+    <div class="card tint">
+      <p style="margin:0">Note: merging ad, notification, and badge libraries brings in <code>WAKE_LOCK</code>, <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, <code>FOREGROUND_SERVICE</code>, <code>com.google.android.c2dm.permission.RECEIVE</code>, and some manufacturer launcher badge permissions. These are SDK permissions for scheduling notifications and serving ads; the App does not use them to read or save photos, files, contacts, or location.</p>
+    </div>
+
+    <h3>6. Vaccination, medication, and care reminders (local notifications)</h3>
+    <p>When you turn reminders on, the App schedules <b>local notifications</b> on your device (notification channel <code>pet-care-reminders</code>). The notification text is built from fixed strings inside the App plus the pet and item names, dose, and time, and is never sent to any push server or external service.</p>
+    <ul>
+      <li><b>Medication and care reminders</b> — fire at the time you set, daily, weekly, monthly, or on a custom interval (e.g., every 14 days). Custom intervals and monthly schedules on the 29th–31st have their next 4 dates scheduled in advance.</li>
+      <li><b>Vaccination period reminders</b> — fire <b>7 days before, 1 day before, and at 9:00 AM on the due date</b>. When you mark an item as done, the remaining due reminders are cancelled and rescheduled.</li>
+      <li>You can turn each reminder off or reschedule them in [More → Reminders]. Turning them off cancels the scheduled notifications.</li>
+      <li>If you turn off the App's notification permission, reminders will not fire. Every other feature works without notification permission.</li>
+      <li>Some devices may limit exact alarms; in that case, following the on-screen guide to allow [Alarms &amp; reminders] lets them fire on time.</li>
+    </ul>
+
+    <h3>7. Backup, sharing, and external links</h3>
+    <ul>
+      <li>[Copy passport summary] builds a one-page text summary of the selected pet's profile, recent vaccinations, current medications, latest weight, and the disclaimer, and copies it to the device <b>clipboard</b>.</li>
+      <li>[Export JSON backup] turns all records into JSON text and hands it to the system share sheet; [Copy JSON backup] copies the same text to the clipboard. It goes only to the app you pick (a messenger, notes, Drive, etc.); the Developer receives no copy.</li>
+      <li>The [Call] button for your vet clinic only opens the device phone app with a <code>tel:</code> address; the App does not place calls or read call contents.</li>
+      <li>[Share app] hands an app introduction and the store link to the system share sheet. [Store rating &amp; review] opens the App's Google Play page.</li>
+      <li>Choosing 1–3 stars opens your email app to send feedback. An email is sent only when you tap send.</li>
+      <li>Contact email: <span class="contact">esizjh@gmail.com</span>.</li>
+    </ul>
+
+    <h3>8. Retention and deletion</h3>
+    <ul>
+      <li><b>Retention</b> — App data is kept only on your device; the Developer does not store or view it. There is no separate retention period; it stays on your device until you delete it.</li>
+      <li><b>Deletion</b> — Delete one pet in [More → Pet management] (delete in the edit screen), which also deletes that pet's vaccination, medication, check, weight, and vet records and photo file. Delete everything in [More → Reset everything], or uninstall the App to delete all values and photo files stored on your device.</li>
+      <li>The App keeps no account or data on a server, so the Developer holds no account data to delete separately.</li>
+      <li>Note: if you have Android's automatic backup turned on, the operating system may include app data in the backup of your own Google account. That backup follows your device settings and is not accessible to the Developer.</li>
+    </ul>
+
+    <h3>9. About medical information</h3>
+    <div class="card warn">
+      <p style="margin:0"><b>Recommended vaccination timing, medication and care intervals, weight trends, and symptom records in the App are all for reference only.</b> The App is not a medical device and does not diagnose, treat, or prevent disease. For any health concern or diagnosis, and for vaccination and medication plans, please <b>consult a veterinarian</b>.</p>
+    </div>
+    <ul>
+      <li>Recommended ages in the vaccination checklist (e.g., weeks after birth) are general guidance; your veterinarian's judgment takes priority based on your pet's age, breed, and health.</li>
+      <li>Weight and cost totals and D-Day badges are calculations of the records you entered and do not replace medical advice.</li>
+    </ul>
+
+    <h3>10. Third-party services</h3>
+    <p>The only external services the App uses are Google AdMob (ads) and Google Play (distribution, ratings, and update notices), each governed by its own privacy policy. The App does not sell your data or provide it to other companies.</p>
+
+    <h3>11. Children's privacy</h3>
+    <p>The App is intended for users <b>aged 13 and older</b> and is not directed to children under 13. The Developer does not knowingly collect personal information from children. If you learn that a child under 13 has used the App, please contact us.</p>
+
+    <h3>12. Changes to this policy</h3>
+    <p>If the App's features or ad practices change, this policy will be updated on this page with a new effective date. Material changes will be announced in the App's guide screen or on this page.</p>
+
+    <h3>13. Contact</h3>
+    <p>If you have any questions about this policy or how the App handles information, please contact <span class="contact">esizjh@gmail.com</span>.</p>
+  </section>
+
+  <footer>
+    하루 펫로그 (Daily Pet Log) · com.triplej.dailypet · Triple J Apps<br>
+    <a href="index.html">TripleHome</a> · <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a>
+  </footer>
+
+</div>
+</body>
+</html>
