@@ -176,7 +176,7 @@
       <tr><th>앱 이용 상태</th><td>온보딩 완료 여부, 화면별 안내(코치마크) 확인 여부, 별점 유도 표시 여부와 평가 점수·다시 알림 시각, 실행 횟수, 선택한 반려동물</td></tr>
     </table>
     <ul>
-      <li>이 값들은 <b>기기 밖으로 전송되지 않습니다.</b> 반려동물 이름·메모·진료 기록은 사적인 내용일 수 있지만, 앱 밖으로 나가는 경로는 이용자가 직접 [여권 요약 복사]·[JSON 백업 내보내기]·[앱 공유]를 누르거나 문의 메일을 보내는 경우, 또는 단골 병원 [전화] 버튼으로 전화 앱을 여는 경우뿐입니다. (7장)</li>
+      <li>이 값들은 <b>기기 밖으로 전송되지 않습니다.</b> 반려동물 이름·메모·진료 기록은 사적인 내용일 수 있지만, 앱 밖으로 나가는 경로는 이용자가 직접 [여권 요약 복사]·[여권 이미지 공유]·[JSON 백업 내보내기]·[앱 공유]를 누르거나 문의 메일을 보내는 경우, 또는 단골 병원 [전화] 버튼으로 전화 앱을 여는 경우뿐입니다. (7장)</li>
       <li>앱 안의 <b>[더 보기 → 전체 초기화]</b>를 누르면 저장된 반려동물 프로필과 모든 접종·약·몸무게·진료 기록, 반려동물 사진 파일이 함께 지워집니다.</li>
       <li>앱을 삭제하면 기기에 저장된 값과 사진 파일도 함께 삭제됩니다.</li>
     </ul>
@@ -251,6 +251,7 @@
     <h3>7. 백업 · 공유 · 외부 연결</h3>
     <ul>
       <li>[여권 요약 복사]는 선택한 반려동물의 프로필·최근 접종·복용 중인 약·최근 몸무게·안내 문구를 한 장 텍스트로 만들어 <b>기기의 클립보드</b>에 복사합니다.</li>
+      <li>[여권 이미지 공유]는 선택한 반려동물의 여권 카드를 <b>PNG 이미지</b>로 만들어 앱 링크 문구와 함께 <b>기기의 기본 공유 화면</b>으로 전달합니다. 이미지는 기기의 임시 캐시 폴더에만 잠시 만들어지며 사진 앨범에 저장하지 않고 저장소 권한도 쓰지 않습니다. 이용자가 고른 앱으로만 전달되며, 개발자는 사본을 받지 않습니다.</li>
       <li>[JSON 백업 내보내기]는 모든 기록을 JSON 텍스트로 만들어 기기의 기본 공유 화면으로 전달하고, [JSON 백업 복사]는 같은 내용을 클립보드에 복사합니다. 이용자가 고른 앱(메신저·메모·드라이브 등)으로만 전달되며, 개발자는 사본을 받지 않습니다.</li>
       <li>단골 동물병원의 [전화] 버튼은 기기의 전화 앱을 <code>tel:</code> 주소로 열기만 하며, 통화를 대신 걸거나 통화 내용을 읽지 않습니다.</li>
       <li>[앱 공유]는 앱 소개 글과 스토어 주소를 기기의 공유 화면으로 전달합니다. [스토어 별점 · 리뷰]는 Play 스토어의 앱 페이지를 엽니다.</li>
@@ -336,7 +337,7 @@
       <tr><th>App usage state</th><td>Onboarding completion, which coach marks were seen, rating prompt state and score and snooze time, launch count, active pet</td></tr>
     </table>
     <ul>
-      <li>None of this is sent off your device. Pet names, notes, and vet records may be private, but the only ways they leave the App are when you yourself tap [Copy passport summary], [Export JSON backup], or [Share app], send a feedback email, or tap [Call] for your vet clinic to open the phone app. (Section 7)</li>
+      <li>None of this is sent off your device. Pet names, notes, and vet records may be private, but the only ways they leave the App are when you yourself tap [Copy passport summary], [Share passport image], [Export JSON backup], or [Share app], send a feedback email, or tap [Call] for your vet clinic to open the phone app. (Section 7)</li>
       <li><b>[More → Reset everything]</b> in the App deletes all saved pet profiles, vaccination, medication, weight, and vet records, and your pet photo files.</li>
       <li>Uninstalling the App deletes the values and photo files stored on your device as well.</li>
     </ul>
@@ -411,6 +412,7 @@
     <h3>7. Backup, sharing, and external links</h3>
     <ul>
       <li>[Copy passport summary] builds a one-page text summary of the selected pet's profile, recent vaccinations, current medications, latest weight, and the disclaimer, and copies it to the device <b>clipboard</b>.</li>
+      <li>[Share passport image] turns the selected pet's passport card into a <b>PNG image</b> and hands it with the App link text to the system <b>share sheet</b>. The image is created only as a temporary file in the device cache, is not saved to your photo album, and requires no storage permission. It goes only to the app you pick; the Developer receives no copy.</li>
       <li>[Export JSON backup] turns all records into JSON text and hands it to the system share sheet; [Copy JSON backup] copies the same text to the clipboard. It goes only to the app you pick (a messenger, notes, Drive, etc.); the Developer receives no copy.</li>
       <li>The [Call] button for your vet clinic only opens the device phone app with a <code>tel:</code> address; the App does not place calls or read call contents.</li>
       <li>[Share app] hands an app introduction and the store link to the system share sheet. [Store rating &amp; review] opens the App's Google Play page.</li>
