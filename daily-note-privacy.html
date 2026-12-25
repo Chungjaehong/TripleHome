@@ -120,6 +120,13 @@
     th { background: var(--tint); }
     header.hero { box-shadow: 0 14px 34px rgba(0, 0, 0, .45); }
   }
+  @media (max-width: 560px) {
+    .wrap { padding: 20px 14px 64px; }
+    header.hero { padding: 22px 18px; }
+    body, p, li, td, th { overflow-wrap: anywhere; }
+    table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    code { overflow-wrap: anywhere; word-break: break-word; }
+  }
 </style>
 </head>
 <body>
