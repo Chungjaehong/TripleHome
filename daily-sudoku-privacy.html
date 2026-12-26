@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하루 스도쿠 개인정보처리방침 · Daily Sudoku Privacy Policy</title>
+<meta name="description" content="하루 스도쿠(Daily Sudoku, com.triplej.dailysudoku) Android 앱의 개인정보처리방침 (한국어 / English). Studio Bomi. 진행 중인 게임·풀이 기록·설정은 기기 안에만 저장, 서버 전송 없음, 사진·저장소·카메라 권한 없음, 인앱 결제(BILLING) 권한 없음, Google AdMob 광고(홈 제외 하단 배너·전면 120초/일 5회·보상형 힌트/이어하기·종료 팝업·비맞춤형·MA·만 13세 이상), 정확 알람(SCHEDULE_EXACT_ALARM)·알림(POST_NOTIFICATIONS), 기기 안에서 생성하는 유일해 보장 스도쿠 퍼즐(4개 국어·4개 테마).">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://chungjaehong.github.io/TripleHome/daily-sudoku-privacy.html">
+<meta name="theme-color" content="#C26A1C">
+<style>
+  :root {
+    --bg: #FBF5E9;
+    --bg-2: #F3E9D5;
+    --card: #FFFDF8;
+    --tint: #F7EFDF;
+    --ink: #3A3027;
+    --ink-strong: #2B2118;
+    --soft: #6E5F4D;
+    --faint: #9C8C76;
+    --line: #EADDC6;
+    --brand: #C26A1C;
+    --brand-deep: #C26A1C;
+    --brand-mid: #D9822B;
+    --brand-dark: #8A4A12;
+    --brand-pale: #FCECDA;
+    --brand-line: #F3CFA8;
+    --accent: #3F8F73;
+    --accent-deep: #2C6E57;
+    --accent-pale: #E4F2EC;
+    --accent-line: #BFE0D2;
+    --gold: #E0A23A;
+    --gold-pale: #FBEFD4;
+    --gold-line: #F0D9A8;
+    --info: #2F6D8A;
+    --info-pale: #DCEAF2;
+    --info-line: #B9D3E0;
+    --green: #3E7D5C;
+    --green-pale: #DBEAE0;
+    --green-line: #B5D9C5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(1100px 520px at 50% -140px, #F3D9B4 0%, var(--bg) 62%) no-repeat, var(--bg);
+    color: var(--ink);
+    font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.75;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 80px; }
+  header.hero {
+    background: linear-gradient(135deg, #8A4A12 0%, #C26A1C 46%, #E0A23A 78%, #F3CFA8 138%);
+    color: #FFFDF8;
+    border-radius: 24px;
+    padding: 26px 24px;
+    margin-bottom: 22px;
+    border: 1px solid rgba(243, 207, 168, .6);
+    box-shadow: 0 14px 34px rgba(194, 106, 28, .3);
+  }
+  header.hero h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -.4px; }
+  header.hero p { margin: 0; font-size: 14px; color: #FBE9CF; }
+  .langnav { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+  .langnav a {
+    color: #FFFDF8; text-decoration: none; font-size: 13px; font-weight: 700;
+    border: 1px solid rgba(251, 233, 207, .65); padding: 6px 14px; border-radius: 999px;
+    background: rgba(255, 255, 255, .08);
+  }
+  .langnav a:hover { background: rgba(255, 255, 255, .22); }
+  section.lang { margin-top: 34px; }
+  h2.langtitle {
+    font-size: 15px; font-weight: 800; color: var(--brand);
+    letter-spacing: .04em; text-transform: uppercase;
+    margin: 0 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--line);
+  }
+  h1.doc { font-size: 26px; margin: 0 0 4px; letter-spacing: -.6px; color: var(--ink-strong); }
+  h3 { font-size: 18px; margin: 26px 0 8px; letter-spacing: -.3px; color: var(--ink-strong); }
+  p, li { font-size: 15px; color: #463A2E; }
+  .meta { font-size: 13.5px; color: var(--soft); margin: 0 0 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 18px 20px; margin: 14px 0;
+    box-shadow: 0 4px 14px rgba(51, 55, 63, .05);
+  }
+  .card.tint { background: var(--tint); }
+  .card.rose { background: var(--brand-pale); border-color: var(--brand-line); }
+  .card.red { background: var(--brand-pale); border-color: var(--brand-line); }
+  .card.green { background: var(--green-pale); border-color: var(--green-line); }
+  .card.gold { background: var(--gold-pale); border-color: var(--gold-line); }
+  .card.info { background: var(--info-pale); border-color: var(--info-line); }
+  .card.summary { border-left: 5px solid var(--brand); }
+  .card.warn { border-left: 5px solid var(--accent-deep); }
+  .card.summary ul, .card ul { margin: 6px 0 0; padding-left: 18px; }
+  .card.summary li, .card li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14.5px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--soft); font-weight: 700; width: 32%; background: var(--tint); }
+  tr:last-child td, tr:last-child th { border-bottom: none; }
+  a { color: var(--brand-dark); font-weight: 600; }
+  code { background: var(--brand-pale); color: var(--brand-dark); padding: 1px 6px; border-radius: 6px; font-size: 13.5px; }
+  .contact { font-weight: 800; color: var(--accent-deep); }
+  footer { margin-top: 40px; font-size: 13px; color: var(--soft); text-align: center; line-height: 1.9; }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1B1610; --bg-2: #120E09; --card: #2A231A; --tint: #342B20;
+      --ink: #F1E8DA; --ink-strong: #FFFFFF; --soft: #C6B7A2; --faint: #9B8C78;
+      --line: #46392A; --brand: #F0A55E; --brand-deep: #F5B97C; --brand-dark: #FCD9B4;
+      --brand-pale: #3A2A18; --brand-line: #654728;
+      --accent: #7FD0AC; --accent-deep: #9FE0C3; --accent-pale: #1C3028; --accent-line: #315245;
+      --gold: #EBC078; --gold-pale: #33291A; --gold-line: #574529;
+      --info: #9CCBE4; --info-pale: #1C2C38; --info-line: #33506A;
+      --green: #7FD0AC; --green-pale: #182C22; --green-line: #2A4C3C;
+    }
+    body { background: var(--bg); }
+    p, li { color: #E4D8C6; }
+    .card { box-shadow: none; }
+    .card.rose { border-color: var(--brand-line); }
+    .card.red { border-color: var(--brand-line); }
+    .card.green { border-color: var(--green-line); }
+    .card.gold { border-color: var(--gold-line); }
+    .card.info { border-color: var(--info-line); }
+    th { background: var(--tint); }
+    header.hero { box-shadow: 0 14px 34px rgba(0, 0, 0, .5); }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 20px 14px 64px; }
+    header.hero { padding: 22px 18px; }
+    body, p, li, td, th { overflow-wrap: anywhere; }
+    table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    code { overflow-wrap: anywhere; word-break: break-word; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>하루 스도쿠 · Daily Sudoku</h1>
+    <p>개인정보처리방침 · Privacy Policy</p>
+    <nav class="langnav">
+      <a href="#ko">한국어</a>
+      <a href="#en">English</a>
+      <a href="mailto:esizjh@gmail.com">문의 esizjh@gmail.com</a>
+    </nav>
+  </header>
+
+  <!-- ===================== 한국어 ===================== -->
+  <section class="lang" id="ko" lang="ko">
+    <h2 class="langtitle">한국어</h2>
+    <h1 class="doc">하루 스도쿠 개인정보처리방침</h1>
+    <p class="meta">시행일: 2026년 12월 26일 · 최종 수정: 2026년 12월 26일</p>
+
+    <p>하루 스도쿠(Daily Sudoku, 패키지 <code>com.triplej.dailysudoku</code>, 이하 "앱")는 Studio Bomi(이하 "개발자")가 만든 안드로이드 스도쿠 퍼즐 게임입니다. 이 방침은 앱이 진행 중인 게임·풀이 기록·설정을 어떻게 다루고, 무엇을 다루지 않는지 알려 드립니다.<br>
+    문의: <span class="contact">esizjh@gmail.com</span></p>
+
+    <div class="card summary">
+      <strong>한눈에 보기</strong>
+      <ul>
+        <li>앱은 <b>회원가입도 로그인도 없고</b>, 이름·전화번호·주소·이메일 같은 개인정보를 <b>수집하지 않습니다.</b></li>
+        <li><b>진행 중인 게임, 풀이 기록, 도장 달력, 설정은 오직 이용자의 기기 안</b>(AsyncStorage <code>daily-sudoku:v1</code>)<b>에만</b> 저장되며, 개발자나 외부 서버로 <b>전송되지 않습니다.</b></li>
+        <li>스도쿠 퍼즐은 <b>기기 안에서 직접 생성</b>합니다(100% 오프라인, 유일해 보장). <b>오늘의 스도쿠</b>도 날짜로부터 기기 안에서 정해집니다.</li>
+        <li>앱은 <b>사진·저장소·카메라·마이크·위치·연락처 권한을 하나도 사용하지 않습니다.</b> APK의 권한 목록에서 <code>READ_MEDIA_IMAGES</code>·<code>READ_MEDIA_VIDEO</code>·<code>READ_EXTERNAL_STORAGE</code>·<code>WRITE_EXTERNAL_STORAGE</code>·<code>CAMERA</code>·<code>RECORD_AUDIO</code>·<code>SYSTEM_ALERT_WINDOW</code>가 모두 <b>0건</b>입니다. (3장)</li>
+        <li><b>인앱 결제 권한(<code>com.android.vending.BILLING</code>)이 없습니다.</b> 후원하기·광고 제거는 현재 <b>테스트(시뮬레이션) 모드</b>이며 실제 결제가 이루어지지 않습니다. (5장)</li>
+        <li>앱은 <b>Google AdMob 광고 SDK</b>를 사용하며, 이 SDK만 광고 게재를 위해 기기 정보와 <b>광고 식별자</b>를 처리할 수 있습니다. 광고는 <b>하단 배너(자유 · 기록 · 더보기 탭, 홈 탭 제외)·전면·보상형(힌트 · 이어하기)·종료 확인 팝업 배너</b> 형태이고 콘텐츠 등급은 <b>MA(성인용)</b>, <b>만 13세 이상</b> 대상이며, <b>맞춤형이 아닌 광고</b>만 요청합니다. (4장)</li>
+        <li>매일 스도쿠 알림을 켜면 <b>정확 알람(<code>SCHEDULE_EXACT_ALARM</code>)</b>과 <b>알림(<code>POST_NOTIFICATIONS</code>)</b> 권한을 사용해 기기 안에서 하루 1번 알려 드립니다. 기본값은 꺼짐이며, 서버 푸시는 쓰지 않습니다. (8장)</li>
+        <li>결과 <b>공유 카드</b>는 앱 임시 캐시에 PNG로만 만들어 시스템 공유 화면으로 넘기며, 저장소·사진 권한 없이 동작합니다. (7장)</li>
+        <li>앱을 지우면 기기에 저장된 진행 중인 게임·풀이 기록·설정도 함께 지워집니다.</li>
+      </ul>
+    </div>
+
+    <h3>1. 앱이 수집하지 않는 정보</h3>
+    <p>앱은 아래 정보를 <b>수집하거나 외부로 전송하지 않습니다.</b></p>
+    <ul>
+      <li>이용자의 이름, 생년월일, 전화번호, 주소, 이메일 주소</li>
+      <li>연락처, 위치 정보, 마이크·카메라로 얻는 소리나 영상, 사진</li>
+      <li>결제 수단 정보 — 앱에는 카드 번호나 계좌를 입력하는 칸이 없으며, 현재 버전은 실제 결제 자체가 없습니다. (5장)</li>
+      <li>이용자의 플레이 내용 — 진행 중인 게임, 넣은 숫자와 연필 메모, 풀이 기록, 도장 달력, 연속 풀이 일수는 이어하기와 기록·통계를 보여 주는 데만 쓰이며 기기 밖으로 전송되지 않습니다.</li>
+      <li>앱 사용 기록의 외부 전송 — 실행 횟수, 별점 유도 상태, 전면광고 노출 횟수, 코치마크 완료 여부, 업데이트 안내 기록은 기기에만 저장됩니다. (2장)</li>
+    </ul>
+    <p>앱은 자체 서버를 운영하지 않으며, 계정을 만들지도 않습니다. 퍼즐 생성과 유일해 검증, 오늘의 스도쿠 선택, 풀이 기록·도장 달력, 공유 카드 생성은 모두 기기 안에서 이루어지며, <b>광고와 업데이트 확인을 제외한 모든 기능은 인터넷 없이 동작합니다.</b></p>
+
+    <h3>2. 기기에 저장되는 정보</h3>
+    <p>앱은 아래 항목을 기기 내부 저장소(AsyncStorage, 키 <code>daily-sudoku:v1</code> · 손상 백업 <code>daily-sudoku:v1:corrupt</code>)에만 저장하며, 개발자는 이 내용을 받아 보지 못합니다.</p>
+    <table>
+      <tr><th>진행 중인 게임</th><td>퍼즐의 문제(처음부터 주어진 숫자)와 정답, 이용자가 넣은 숫자와 연필 메모, 타이머, 하트(3개), 남은 힌트, 실행 취소 기록, 모드(오늘의 스도쿠 / 자유 플레이), 난이도(쉬움 · 보통 · 어려움 · 마스터), 날짜 키(YYYY-MM-DD), 상태(풀이 중 / 게임 오버 / 클리어). 앱을 꺼도 이어서 할 수 있도록 최근 1판을 보관합니다.</td></tr>
+      <tr><th>풀이 기록 · 통계</th><td>난이도별 클리어 횟수 · 최고 기록 · 총 풀이 시간(평균 풀이 시간 계산용), 최근 클리어 기록(모드 · 난이도 · 날짜 · 풀이 시간 · 남은 하트 · 사용한 힌트 · 실수 횟수 · 클리어 시각), 오늘의 스도쿠 도장(날짜별 도장과 클리어 시간), 연속 풀이 일수와 최고 연속 기록</td></tr>
+      <tr><th>설정</th><td>표시 언어(기기 언어 자동 / 한국어 / English / 日本語 / Español), 보드 테마(크림 · 포레스트 · 네이비 · 라벤더), 매일 스도쿠 알림 켜기·끄기와 알림 시각(기본 07:00)</td></tr>
+      <tr><th>진행 상태</th><td>코치마크 완료 화면 목록, 안내(온보딩) 완료 여부</td></tr>
+      <tr><th>후원 기록(테스트 모드)</th><td>후원 날짜·금액·상품 ID(<code>support_1000</code>·<code>support_3000</code>·<code>support_5000</code>·<code>support_10000</code>)·테스트 여부</td></tr>
+      <tr><th>광고 제거 상태</th><td>광고 제거 만료 시각과 마지막으로 구매한 기간권 종류(월/연) — 현재 테스트 모드에서만 쓰입니다. (5장)</td></tr>
+      <tr><th>앱 이용 상태</th><td>앱 실행 횟수, 별점 유도 표시 여부와 평가 점수·다시 알림 시각, 전면광고 하루 노출 횟수(<code>daily-sudoku:interstitial-daily</code>), 업데이트 안내 표시 기록(<code>@daily-sudoku/update-prompt</code>)</td></tr>
+    </table>
+    <ul>
+      <li>이 값들은 <b>기기 밖으로 전송되지 않습니다.</b> 풀이 기록이 앱 밖으로 나가는 경로는 이용자가 직접 <b>[결과 공유 → 이미지 공유 · 텍스트 복사]·[앱 공유]</b>를 누르거나 문의 메일을 보내는 경우, 또는 <b>[스토어 별점 · 리뷰]·[추천 게임]</b>으로 스토어 페이지를 여는 경우뿐입니다. (7장)</li>
+      <li>앱 안의 <b>[더보기 → 전체 초기화]</b>를 누르면 진행 중인 게임과 풀이 기록·도장 달력·통계가 지워지고, 언어·테마·알림 설정과 후원·광고 제거 상태는 그대로 남습니다.</li>
+      <li>앱을 삭제하면 기기에 저장된 값도 함께 삭제됩니다.</li>
+    </ul>
+
+    <h3>3. 앱이 요청하는 권한과 사용하지 않는 권한</h3>
+    <table>
+      <tr><th>알림<br><code>POST_NOTIFICATIONS</code></th><td><b>매일 스도쿠 알림</b>을 켰을 때만 요청하며, 정해진 시각에 "🧩 오늘의 스도쿠가 기다리고 있어요" 같은 알림을 보여 주는 데 씁니다. 기본값은 꺼짐이며, 켜지 않으면 요청하지 않습니다.</td></tr>
+      <tr><th>정확 알람<br><code>SCHEDULE_EXACT_ALARM</code></th><td>매일 정해진 시각에 <b>정확한 알람(<code>alarmClock</code>)</b>으로 스도쿠 알림을 예약하는 데만 씁니다. 권한이 허용되지 않았거나 기기에서 꺼져 있으면 앱 안에서 "알람 및 리마인더" 설정 화면으로 안내합니다.</td></tr>
+      <tr><th>진동<br><code>VIBRATE</code></th><td>숫자를 넣거나 퍼즐을 완성할 때 가벼운 진동(햅틱)에만 씁니다.</td></tr>
+      <tr><th>인터넷<br><code>INTERNET</code></th><td>광고 표시와 앱 업데이트 확인(<code>version.json</code>)에만 씁니다. 진행 중인 게임·풀이 기록·설정 데이터는 어디로도 보내지 않습니다.</td></tr>
+      <tr><th>사진 · 미디어 · 저장소<br><code>READ_MEDIA_IMAGES</code> 등</th><td><b>사용하지 않습니다.</b> 앱은 사진을 고르거나 갤러리에 저장하지 않으며, APK의 권한 목록에서 <code>READ_MEDIA_IMAGES</code>·<code>READ_MEDIA_VIDEO</code>·<code>READ_EXTERNAL_STORAGE</code>·<code>WRITE_EXTERNAL_STORAGE</code>가 <b>0건</b>입니다. 결과 공유 카드 이미지는 앱 임시 캐시에만 만들어 시스템 공유 화면으로 넘깁니다.</td></tr>
+      <tr><th>카메라 · 마이크 · 위치 · 연락처</th><td><b>사용하지 않습니다.</b> 카메라(<code>CAMERA</code>), 마이크(<code>RECORD_AUDIO</code>), 위치, 연락처 권한을 요청하지 않으며 매니페스트에서도 제거해 두었습니다.</td></tr>
+      <tr><th>시스템 화면 덮기<br><code>SYSTEM_ALERT_WINDOW</code></th><td><b>사용하지 않습니다.</b> 매니페스트에서 제거해 두었습니다.</td></tr>
+      <tr><th>인앱 결제<br><code>com.android.vending.BILLING</code></th><td><b>사용하지 않습니다.</b> 현재 버전은 인앱 결제 권한이 매니페스트에서 제거되어 있고(0건), 후원하기·광고 제거는 실제 결제 없는 테스트(시뮬레이션) 모드입니다. (5장)</td></tr>
+    </table>
+    <div class="card tint">
+      <p style="margin:0">참고: 광고·알림 라이브러리를 합치면서 <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>(재부팅 뒤 예약한 알림 유지), <code>AD_ID</code>(광고 ID), <code>ACCESS_ADSERVICES_AD_ID</code>·<code>ACCESS_ADSERVICES_ATTRIBUTION</code>·<code>ACCESS_ADSERVICES_TOPICS</code>, 알림 배지·런처 바로가기 관련 권한이 매니페스트에 함께 들어 있습니다. 이는 광고 표시와 알림 예약을 위한 SDK 권한이며, 앱은 이 권한으로 사진·파일·연락처·위치를 읽거나 저장하지 않습니다.</p>
+    </div>
+
+    <h3>4. 광고 (Google AdMob)</h3>
+    <p>앱은 무료로 제공되며, <b>Google AdMob</b> 광고가 아래 네 가지 형태로 표시됩니다.</p>
+    <ul>
+      <li><b>하단 배너 광고</b> — <b>자유 · 기록 · 더보기</b> 탭 화면 아래쪽에 표시됩니다(높이 50dp 고정). <b>홈</b> 탭에는 배너 광고가 없습니다.</li>
+      <li><b>전면 광고</b> — 퍼즐을 <b>클리어한 직후</b> 표시됩니다. 직전 노출 후 <b>120초</b> 동안 다시 표시하지 않으며, <b>하루 최대 5회</b>까지 노출합니다(날짜가 바뀌면 횟수가 초기화됩니다).</li>
+      <li><b>보상형 광고(선택)</b> — 힌트를 다 썼을 때 <b>"광고 보고 힌트 +1"</b>, 하트 3개를 다 잃어 게임 오버가 되었을 때 <b>"광고 보고 이어하기"</b>를 이용자가 눌러야만 표시됩니다. 광고를 끝까지 보아 보상을 받은 경우에만 힌트 +1 또는 하트 1개 회복 + 직전 실수 1수 되돌리기가 지급되며, 중간에 닫으면 지급되지 않습니다.</li>
+      <li><b>종료 확인 팝업 배너</b> — 앱을 종료하려 할 때 뜨는 <b>종료 확인 팝업</b>의 하단 배너(LARGE_BANNER).</li>
+    </ul>
+    <p><b>광고 설정</b></p>
+    <ul>
+      <li>이 앱은 <b>만 13세 이상</b> 이용자를 대상으로 만들었고, 광고 콘텐츠 등급은 <b>MA(성인용)</b>입니다.</li>
+      <li>아동 대상으로 지정하지 않았으며, 만 14세 미만 이용자 동의 설정도 적용하지 않습니다.</li>
+      <li>모든 광고는 <b>맞춤형이 아닌 광고(비맞춤형)</b>로만 요청합니다. 이용자의 플레이 내용이나 앱 사용 기록을 바탕으로 광고를 고르지 않습니다.</li>
+      <li>앱은 이용자의 게임 진행 상황·풀이 기록·설정을 광고 SDK에 전달하지 않으며, 광고 식별자를 맞춤형 광고에 사용하지 않습니다.</li>
+    </ul>
+    <p>광고를 제공하고 부정 사용을 막기 위해 <b>Google LLC</b>와 Google 광고 SDK가 아래 정보를 수집·처리할 수 있습니다. 이 정보는 위와 같이 맞춤형이 아닌 광고의 게재와 관리에만 쓰입니다.</p>
+    <ul>
+      <li>광고 식별자(Android 광고 ID)와 기기 식별 정보</li>
+      <li>기기 종류, 운영체제 버전, 언어, 화면 크기 같은 기기 정보</li>
+      <li>IP 주소(이를 바탕으로 한 대략적인 지역)</li>
+      <li>광고 노출·클릭 등 광고와 관련된 앱 사용 기록</li>
+    </ul>
+    <p>앱은 이 정보를 따로 읽거나 보관하지 않으며, 개발자는 개별 이용자를 알아볼 수 있는 형태로 제공받지 않습니다.</p>
+    <div class="card info">
+      <p style="margin:0">Google 개인정보처리방침: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a><br>
+      Google의 광고 관련 정보: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a><br>
+      광고 개인 최적화 끄기: 기기의 [설정 → Google → 광고]에서 "광고 개인 최적화"를 끄거나 광고 ID를 재설정·삭제할 수 있습니다.</p>
+    </div>
+
+    <h3>5. 후원하기 · 광고 제거 (현재 테스트 모드 · 인앱 결제 없음)</h3>
+    <p>앱 안에는 <b>후원하기</b>와 <b>광고 제거</b> 메뉴가 있으며, 상품 구성은 아래와 같습니다. 다만 <b>현재 버전은 실제 결제가 이루어지지 않는 테스트(시뮬레이션) 모드</b>이며, APK에 인앱 결제 권한(<code>com.android.vending.BILLING</code>)이 <b>없습니다</b>.</p>
+    <table>
+      <tr><th>후원하기(순수 응원 · 후원) 4종</th><td>🍬 사탕 하나 <b>₩1,000</b> · ☕ 커피 한 잔 <b>₩3,000</b> · 🍰 디저트 한 조각 <b>₩5,000</b> · 🍚 든든한 한 끼 <b>₩10,000</b> (한국어 외 표시는 $0.99 · $2.49 · $3.99 · $7.99). <b>광고 제거 혜택은 포함되지 않습니다.</b></td></tr>
+      <tr><th>광고 제거 기간권 2종</th><td>월 광고 제거 <b>₩3,900 / 월</b>(30일) · 1년 광고 제거 <b>₩29,000 / 년</b>(365일, 추천 · 약 38% 할인, 월 환산 약 ₩2,417). 광고 제거 기간에는 배너·전면·보상형·종료 팝업 광고를 요청하지 않으며, 보상형 혜택은 광고 없이 바로 지급됩니다.</td></tr>
+      <tr><th>현재 버전</th><td>결제 화면을 누르면 실제 돈이 나가지 않고, 앱은 기기에 후원 기록과 광고 제거 기간만 기록합니다. <b>결제 정보를 받지 않으며</b>, 카드 번호·계좌를 입력하는 칸도 없습니다.</td></tr>
+      <tr><th>실제 결제가 연결되면</th><td>결제는 <b>Google Play 인앱 결제</b>가 처리하고 개발자와 앱은 결제 수단 정보를 받지도 저장하지도 않습니다. 그때 이 방침을 실제 결제 내용에 맞춰 갱신합니다.</td></tr>
+    </table>
+    <p>구매·환불·결제 문의는 Google Play 고객센터와 Google Play 개인정보처리방침이 적용됩니다: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+
+    <h3>6. 스도쿠 퍼즐과 오늘의 스도쿠</h3>
+    <p>앱에 나오는 모든 스도쿠 퍼즐은 <b>기기 안에서 직접 생성</b>되며, 어떤 퍼즐에도 정답이 하나뿐임(유일해)을 계산으로 확인한 뒤 출제합니다. 이용 기록을 수집하지 않습니다.</p>
+    <table>
+      <tr><th>난이도 4단계</th><td><b>쉬움 · 보통 · 어려움 · 마스터</b> — 처음부터 주어진 숫자(힌트 수)가 단계별로 달라지며, 어느 단계든 정답은 하나뿐입니다. 자유 플레이에서 난이도를 골라 <b>무한으로</b> 새 퍼즐을 만들 수 있습니다.</td></tr>
+      <tr><th>오늘의 스도쿠</th><td>날짜(YYYY-MM-DD, 기기 로컬 시간 기준)를 씨앗으로 <b>매일 같은 퍼즐 1판</b>(보통 난이도)이 정해지며, 기기 안에서 계산됩니다. 클리어하면 도장 달력에 🧩 도장이 찍히고 연속 풀이 일수가 늘어납니다.</td></tr>
+      <tr><th>게임 규칙</th><td>가로 9칸 · 세로 9칸 · 3×3 박스에 1부터 9까지를 한 번씩만 채우면 완성입니다. 기본 하트 3개 · 힌트 3개 · 실행 취소 무제한.</td></tr>
+      <tr><th>테마 · 4개국어</th><td>보드 테마 4종(<b>크림 · 포레스트 · 네이비 · 라벤더</b>), 앱 UI는 <b>한국어 · English · 日本語 · Español</b> 4개국어를 지원합니다.</td></tr>
+    </table>
+
+    <h3>7. 공유, 외부 링크, 업데이트 확인</h3>
+    <ul>
+      <li><b>[결과 공유 → 이미지 공유]</b> — 퍼즐을 클리어했을 때 풀이 결과로 만든 카드(난이도 · 시간 · 날짜 · 미니 보드)를 앱 임시 캐시에 PNG로 만든 뒤 시스템 <b>공유 화면</b>으로 넘깁니다. 저장소·사진 권한 없이 동작하며, 앱 링크 문구를 함께 담아 보냅니다. 이용자가 고른 앱으로만 전달되고 개발자는 사본을 받지 않습니다.</li>
+      <li><b>[텍스트 복사]</b> — 클리어 결과 문구(난이도 · 시간 · 날짜 · 앱 링크)를 클립보드에 복사합니다.</li>
+      <li><b>[앱 공유]</b> — 앱 소개와 Google Play 링크를 시스템 공유 화면으로 넘깁니다.</li>
+      <li><b>[스토어 별점 · 리뷰]</b>는 앱의 Google Play 페이지를 엽니다. 별점에서 1~3점을 고르면 메일 앱을 열어 의견을 보내도록 안내합니다. 메일은 이용자가 보내기를 누를 때만 전송됩니다.</li>
+      <li><b>[Studio Bomi 추천 게임]</b> — 개발자가 만든 다른 게임 앱 <b>하루 노노그램</b>(<code>com.triplej.dailynonogram</code>)의 Google Play 페이지로 가는 링크입니다. 누를 때만 스토어를 열며, 열 수 없으면 TripleHome 페이지로 안내합니다.</li>
+      <li><b>업데이트 확인</b> — 앱을 열 때 <code>https://chungjaehong.github.io/TripleHome/version.json</code>을 읽어 새 버전 안내를 보여 줍니다. 이 요청에는 게임 진행 상황이나 풀이 기록이 담기지 않으며, 같은 버전은 24시간에 한 번만 안내합니다. <code>version.json</code>에 하루 스도쿠 항목이 없으면 조용히 넘어갑니다.</li>
+      <li>문의 이메일: <span class="contact">esizjh@gmail.com</span>.</li>
+    </ul>
+
+    <h3>8. 알림과 백그라운드 동작</h3>
+    <ul>
+      <li><b>매일 스도쿠 알림</b> — [더보기 → 매일 스도쿠 알림]에서 켜고 시각(기본 07:00)을 정하면 기기 안에 <b>정확 알람(<code>alarmClock</code>)</b>으로 하루 1건을 예약해 그 시각에 알림을 보여 줍니다(알림 채널 <code>sudoku-reminders</code>). 기본값은 꺼짐이며, 알림 문구는 앱에 내장된 안내 문구이고 서버 푸시는 쓰지 않습니다. 정확 알람 권한이 허용되지 않았거나 기기 설정에서 꺼져 있으면 앱 안에서 설정 화면("알람 및 리마인더" · 앱 알림 설정)으로 안내하고, [알림 다시 예약]으로 다시 예약할 수 있습니다.</li>
+      <li>앱은 위치를 읽지 않으며, 백그라운드에서 게임 진행 상황이나 풀이 기록을 보내지 않습니다. 저장은 앱이 화면에 떠 있을 때 기기 안에서만 이루어집니다.</li>
+      <li>앱이 백그라운드로 가면 타이머와 퍼즐 화면은 멈추고, 백그라운드에서 소리나 광고를 재생하지 않습니다.</li>
+    </ul>
+
+    <h3>9. 데이터 보관 · 삭제</h3>
+    <ul>
+      <li><b>보관</b> — 앱 데이터는 이용자의 기기에만 보관되며, 개발자는 보관하거나 열람하지 않습니다. 별도의 보관 기간 제한은 없으며, 이용자가 삭제할 때까지 기기에 남습니다.</li>
+      <li><b>삭제</b> — 진행 중인 게임과 풀이 기록·도장 달력·통계는 <b>[더보기 → 전체 초기화]</b>로 지울 수 있습니다(확인 창을 거치며 되돌릴 수 없습니다. 언어·테마·알림 설정과 후원·광고 제거 상태는 남습니다). 앱을 삭제하면 기기에 저장된 모든 값이 함께 삭제됩니다.</li>
+      <li>앱은 서버에 계정이나 데이터를 두지 않으므로, 개발자에게 별도로 삭제를 요청할 계정 데이터가 없습니다.</li>
+      <li>참고: 이용자가 기기의 Android 자동 백업 기능을 켜 둔 경우, 운영체제가 앱 데이터를 이용자 본인의 Google 계정 백업에 포함할 수 있습니다. 이 백업은 이용자의 기기 설정에 따르며, 개발자는 접근할 수 없습니다.</li>
+    </ul>
+
+    <h3>10. 제3자 서비스</h3>
+    <p>앱이 이용하는 외부 서비스는 <b>Google AdMob(광고)</b>와 <b>Google Play(배포·평점·업데이트 안내)</b>뿐입니다. Google 서비스는 Google의 개인정보처리방침을 따릅니다. 앱은 이용자의 데이터를 판매하거나 다른 회사에 제공하지 않습니다.</p>
+
+    <h3>11. 아동의 개인정보</h3>
+    <p>앱은 <b>만 13세 이상</b> 이용자를 대상으로 하며 만 13세 미만 아동을 대상으로 하지 않습니다. 개발자는 아동의 개인정보를 고의로 수집하지 않습니다. 만 13세 미만 아동이 앱을 사용한 사실을 알게 되면 문의처로 연락해 주세요.</p>
+
+    <h3>12. 방침의 변경</h3>
+    <p>앱의 기능, 광고 방식, 결제 방식이 바뀌면 이 페이지에 새 시행일과 함께 방침을 갱신합니다. 중요한 변경은 앱 안 안내 화면이나 이 페이지에서 알려 드립니다.</p>
+
+    <h3>13. 문의</h3>
+    <p>이 방침이나 앱의 정보 처리에 대해 궁금한 점이 있으면 <span class="contact">esizjh@gmail.com</span>으로 연락해 주세요.</p>
+  </section>
+
+  <!-- ===================== English ===================== -->
+  <section class="lang" id="en" lang="en">
+    <h2 class="langtitle">English</h2>
+    <h1 class="doc">Daily Sudoku Privacy Policy</h1>
+    <p class="meta">Effective date: December 26, 2026 · Last updated: December 26, 2026</p>
+
+    <p>Daily Sudoku (package <code>com.triplej.dailysudoku</code>, the “App”) is an Android sudoku puzzle game made by Studio Bomi (the “Developer”). This policy explains how the App handles your current game, play records, and settings, and what it does not handle.<br>
+    Contact: <span class="contact">esizjh@gmail.com</span></p>
+
+    <div class="card summary">
+      <strong>At a glance</strong>
+      <ul>
+        <li>There is <b>no sign-up and no login</b>, and the App <b>does not collect</b> personal information such as your name, phone number, address, or email.</li>
+        <li><b>Your current game, play records, stamp calendar, and settings are stored only on your device</b> (AsyncStorage <code>daily-sudoku:v1</code>) and are <b>not sent</b> to the Developer or any external server.</li>
+        <li>Sudoku puzzles are <b>generated on your device</b> (100% offline, unique solution guaranteed). The <b>Daily Sudoku</b> is also chosen on your device from the date.</li>
+        <li>The App uses <b>no photo, storage, camera, microphone, location, or contacts permissions</b>. In the APK permission list, <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>CAMERA</code>, <code>RECORD_AUDIO</code>, and <code>SYSTEM_ALERT_WINDOW</code> are all <b>absent (0)</b>. (Section 3)</li>
+        <li>The App <b>does not request the in-app billing permission (<code>com.android.vending.BILLING</code>)</b>. Support and ad removal currently run in <b>test (simulation) mode</b> and take no real payment. (Section 5)</li>
+        <li>The App uses the <b>Google AdMob ads SDK</b>, and only this SDK may process device information and the <b>advertising ID</b> to serve ads. Ads appear as a <b>bottom banner (Free, Records, and More tabs, not Home), interstitial, rewarded ad (hint / continue), and exit-confirmation popup banner</b>; the content rating is <b>MA (Mature)</b>, for <b>ages 13 and older</b>, and only <b>non-personalized ads</b> are requested. (Section 4)</li>
+        <li>If you turn on the daily sudoku reminder, the App uses the <b>exact alarm (<code>SCHEDULE_EXACT_ALARM</code>)</b> and <b>notification (<code>POST_NOTIFICATIONS</code>)</b> permissions to remind you once a day on your device. It is off by default, and no server push is used. (Section 8)</li>
+        <li>The result <b>share card</b> is rendered to PNG only in the app's temporary cache and passed to the system share sheet; it works without storage or photo permission. (Section 7)</li>
+        <li>Uninstalling the App deletes the current game, play records, and settings stored on your device.</li>
+      </ul>
+    </div>
+
+    <h3>1. Information the App does not collect</h3>
+    <p>The App does <b>not collect or transmit</b> any of the following.</p>
+    <ul>
+      <li>Your name, date of birth, phone number, address, or email address</li>
+      <li>Contacts, location, audio or video from the microphone or camera, or photos</li>
+      <li>Payment details — the App has no field for card numbers or bank accounts, and this version takes no real payment. (Section 5)</li>
+      <li>Your play content — the current game, entered numbers and pencil notes, play records, the stamp calendar, and the streak — used only to resume your game and show records and statistics; never sent off the device.</li>
+      <li>External transmission of usage data — launch count, rating-prompt state, daily interstitial count, coachmark completion, and update-notice records are stored only on your device. (Section 2)</li>
+    </ul>
+    <p>The App runs no server of its own and creates no account. Puzzle generation and uniqueness checking, choosing the daily sudoku, play records and the stamp calendar, and share-card creation all happen on your device, and <b>every feature except ads and the update check works offline.</b></p>
+
+    <h3>2. Information stored on your device</h3>
+    <p>The App stores the following only in your device's internal storage (AsyncStorage, key <code>daily-sudoku:v1</code>, corrupt backup <code>daily-sudoku:v1:corrupt</code>); the Developer cannot receive or see it.</p>
+    <table>
+      <tr><th>Current game</th><td>The puzzle (numbers given from the start) and its solution, the numbers you entered and your pencil notes, timer, hearts (3), remaining hints, undo history, mode (Daily Sudoku / Free play), difficulty (Easy · Medium · Hard · Master), date key (YYYY-MM-DD), and status (playing / game over / cleared). One most recent game is kept so you can resume after closing the App.</td></tr>
+      <tr><th>Play records · statistics</th><td>Clears, best time, and total solve time per difficulty (for average solve time), recent clear records (mode · difficulty · date · time · hearts left · hints used · mistakes · cleared at), Daily Sudoku stamps (stamp and clear time per date), and your play streak and best streak</td></tr>
+      <tr><th>Settings</th><td>Display language (follow device / 한국어 / English / 日本語 / Español), board theme (Cream · Forest · Navy · Lavender), and the daily sudoku reminder on/off and time (default 07:00)</td></tr>
+      <tr><th>Progress</th><td>Coachmark screens completed, onboarding completion</td></tr>
+      <tr><th>Support records (test mode)</th><td>Support date, amount, product ID (<code>support_1000</code>, <code>support_3000</code>, <code>support_5000</code>, <code>support_10000</code>), and whether it was a test</td></tr>
+      <tr><th>Ad-removal state</th><td>Ad-removal expiry time and the last pass type (monthly/yearly) — used only in test mode. (Section 5)</td></tr>
+      <tr><th>App state</th><td>Launch count, rating-prompt state and score / snooze time, daily interstitial count (<code>daily-sudoku:interstitial-daily</code>), update-notice record (<code>@daily-sudoku/update-prompt</code>)</td></tr>
+    </table>
+    <ul>
+      <li>These values are <b>never sent off your device</b>. The only ways play records leave the App are when you tap <b>[Share result → Share image · Copy text], [Share app]</b>, send us an email, or open the store through <b>[Store rating · review]</b> or <b>[Recommended games]</b>. (Section 7)</li>
+      <li><b>[More → Reset all]</b> erases the current game, play records, stamp calendar, and statistics; your language, theme, and reminder settings and your support / ad-removal state stay.</li>
+      <li>Uninstalling the App deletes the values stored on your device as well.</li>
+    </ul>
+
+    <h3>3. Permissions the App requests, and permissions it does not use</h3>
+    <table>
+      <tr><th>Notifications<br><code>POST_NOTIFICATIONS</code></th><td>Requested only when you turn on the <b>daily sudoku reminder</b>, to show a reminder at your chosen time (e.g. “🧩 Today's sudoku is waiting”). Off by default, and not requested unless you turn it on.</td></tr>
+      <tr><th>Exact alarm<br><code>SCHEDULE_EXACT_ALARM</code></th><td>Used only to schedule the daily sudoku reminder as an <b>exact alarm</b> (<code>alarmClock</code>). If the permission is not granted or is turned off on your device, the App shows a shortcut to the “Alarms &amp; reminders” settings screen.</td></tr>
+      <tr><th>Vibrate<br><code>VIBRATE</code></th><td>Used only for light haptic feedback when you enter a number or clear a puzzle.</td></tr>
+      <tr><th>Internet<br><code>INTERNET</code></th><td>Used only for ads and the app update check (<code>version.json</code>). Your current game, play records, and settings are never sent anywhere.</td></tr>
+      <tr><th>Photos · media · storage<br><code>READ_MEDIA_IMAGES</code> etc.</th><td><b>Not used.</b> The App neither picks photos nor saves them to the gallery, and in the APK permission list <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_EXTERNAL_STORAGE</code>, and <code>WRITE_EXTERNAL_STORAGE</code> are <b>absent (0)</b>. Result share-card images are made only in the app's temporary cache and passed to the system share sheet.</td></tr>
+      <tr><th>Camera · microphone · location · contacts</th><td><b>Not used.</b> The App requests no camera (<code>CAMERA</code>), microphone (<code>RECORD_AUDIO</code>), location, or contacts permission, and they are removed from the manifest as well.</td></tr>
+      <tr><th>Draw over other apps<br><code>SYSTEM_ALERT_WINDOW</code></th><td><b>Not used.</b> Removed from the manifest.</td></tr>
+      <tr><th>In-app billing<br><code>com.android.vending.BILLING</code></th><td><b>Not used.</b> In this version the billing permission is removed from the manifest (0), and support / ad removal run in test (simulation) mode with no real payment. (Section 5)</td></tr>
+    </table>
+    <div class="card tint">
+      <p style="margin:0">Note: merging the ads and notifications libraries also brings <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code> (keeping scheduled reminders after a reboot), <code>AD_ID</code> (advertising ID), <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, and notification-badge / launcher-shortcut permissions into the manifest. These are SDK permissions for showing ads and scheduling reminders; the App does not use them to read or store photos, files, contacts, or location.</p>
+    </div>
+
+    <h3>4. Advertising (Google AdMob)</h3>
+    <p>The App is free, and <b>Google AdMob</b> ads appear in the four forms below.</p>
+    <ul>
+      <li><b>Bottom banner ad</b> — shown at the bottom of the <b>Free, Records, and More</b> tabs (fixed 50dp height). The <b>Home</b> tab has no banner ad.</li>
+      <li><b>Interstitial ad</b> — shown <b>right after you clear a puzzle</b>. It is not shown again for <b>120 seconds</b> after the previous impression and up to <b>5 times a day</b> (the count resets when the date changes).</li>
+      <li><b>Rewarded ad (optional)</b> — shown only when you tap <b>“Watch an ad for +1 hint”</b> after running out of hints, or <b>“Watch an ad to continue”</b> after losing all 3 hearts. The hint +1, or 1 heart restored plus your last mistake undone, is granted only when you finish the ad and earn the reward; closing it early grants nothing.</li>
+      <li><b>Exit-confirmation popup banner</b> — the bottom banner (LARGE_BANNER) of the <b>exit confirmation popup</b> shown when you try to close the App.</li>
+    </ul>
+    <p><b>Ad settings</b></p>
+    <ul>
+      <li>The App is intended for users <b>aged 13 and older</b>, and its ad content rating is <b>MA (Mature)</b>.</li>
+      <li>It is not designated as child-directed, and no under-14 consent setting is applied.</li>
+      <li>All ads are requested as <b>non-personalized ads</b> only. Ads are not chosen from your play content or app usage.</li>
+      <li>The App does not pass your game progress, play records, or settings to the ads SDK, and does not use the advertising ID for personalized ads.</li>
+    </ul>
+    <p>To serve ads and prevent abuse, <b>Google LLC</b> and the Google ads SDK may collect and process the following. This information is used only to deliver and manage non-personalized ads as described above.</p>
+    <ul>
+      <li>Advertising identifier (Android Ad ID) and device identifiers</li>
+      <li>Device information such as device type, OS version, language, and screen size</li>
+      <li>IP address (and approximate region derived from it)</li>
+      <li>Ad-related app usage records such as impressions and clicks</li>
+    </ul>
+    <p>The App does not read or keep this information separately, and the Developer does not receive it in a form that identifies an individual user.</p>
+    <div class="card info">
+      <p style="margin:0">Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a><br>
+      How Google uses information for ads: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a><br>
+      Opt out of ad personalization: on your device, go to [Settings → Google → Ads] to turn off “Ad personalization” or reset/delete your advertising ID.</p>
+    </div>
+
+    <h3>5. Support and ad removal (currently test mode, no in-app billing)</h3>
+    <p>The App has <b>Support</b> and <b>Remove ads</b> menus with the products below. However, <b>this version runs in test (simulation) mode without real payment</b>, and the APK has <b>no in-app billing permission</b> (<code>com.android.vending.BILLING</code>).</p>
+    <table>
+      <tr><th>Support (pure tip) — 4 gifts</th><td>🍬 A candy <b>₩1,000</b> · ☕ A cup of coffee <b>₩3,000</b> · 🍰 A slice of dessert <b>₩5,000</b> · 🍚 A hearty meal <b>₩10,000</b> (shown as $0.99 · $2.49 · $3.99 · $7.99 outside Korean). <b>Ad removal is not included.</b></td></tr>
+      <tr><th>Ad removal passes — 2</th><td>Monthly ad removal <b>₩3,900 / month</b> (30 days) · 1-year ad removal <b>₩29,000 / year</b> (365 days, recommended · about 38% off, ≈ ₩2,417 per month). While ad removal is active, no banner, interstitial, rewarded, or exit-popup ads are requested, and rewarded benefits are granted right away without an ad.</td></tr>
+      <tr><th>This version</th><td>Tapping the purchase screen takes no real money; the App only records the support entry and the ad-removal period on your device. <b>No payment information is collected</b>, and there is no field for card numbers or bank accounts.</td></tr>
+      <tr><th>When real payments are connected</th><td><b>Google Play in-app billing</b> processes the payment, and neither the Developer nor the App receives or stores payment-method details. This policy will be updated then to match the real payment practices.</td></tr>
+    </table>
+    <p>Purchase, refund, and billing inquiries are governed by Google Play Help and the Google Play Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+
+    <h3>6. Sudoku puzzles and the Daily Sudoku</h3>
+    <p>Every sudoku puzzle in the App is <b>generated on your device</b>, and each one is served only after the App has verified by calculation that it has exactly one solution. The Developer does not collect usage records.</p>
+    <table>
+      <tr><th>Four difficulties</th><td><b>Easy · Medium · Hard · Master</b> — the number of given digits differs by level, and every level has exactly one solution. In Free play you can pick a difficulty and create <b>endless</b> new puzzles.</td></tr>
+      <tr><th>Daily Sudoku</th><td>Using the date (YYYY-MM-DD, device local time) as a seed, <b>one puzzle per day</b> (Medium) is chosen and calculated on your device. Clearing it stamps 🧩 on the stamp calendar and extends your play streak.</td></tr>
+      <tr><th>Rules</th><td>Fill every row, column, and 3×3 box with the numbers 1 to 9, each exactly once. 3 hearts, 3 hints, unlimited undo by default.</td></tr>
+      <tr><th>Themes · four languages</th><td>Four board themes (<b>Cream · Forest · Navy · Lavender</b>) and the App UI in <b>Korean, English, Japanese, and Spanish</b>.</td></tr>
+    </table>
+
+    <h3>7. Sharing, external links, and the update check</h3>
+    <ul>
+      <li><b>[Share result → Share image]</b> — after clearing a puzzle, a card made from your result (difficulty, time, date, mini board) is rendered to PNG in the app's temporary cache and passed to the system <b>share sheet</b>. It works without storage or photo permission and carries the app link text. The image goes only to the app you choose; the Developer receives no copy.</li>
+      <li><b>[Copy text]</b> — copies the clear result text (difficulty, time, date, app link) to the clipboard.</li>
+      <li><b>[Share app]</b> — passes the app introduction and Google Play link to the system share sheet.</li>
+      <li><b>[Store rating · review]</b> opens the App's Google Play page. If you choose 1–3 stars, the App opens your mail app to send feedback. The email is sent only when you tap send.</li>
+      <li><b>[More Studio Bomi games]</b> — links to the Google Play page of the Developer's other game app <b>Daily Nonogram</b> (<code>com.triplej.dailynonogram</code>). The store opens only when you tap it, and if it cannot be opened the App directs you to the TripleHome page instead.</li>
+      <li><b>Update check</b> — when the App opens it reads <code>https://chungjaehong.github.io/TripleHome/version.json</code> to show a new-version notice. The request carries no game progress or play records, and the same version is announced only once every 24 hours. If <code>version.json</code> has no Daily Sudoku entry, the App skips it silently.</li>
+      <li>Contact email: <span class="contact">esizjh@gmail.com</span>.</li>
+    </ul>
+
+    <h3>8. Notifications and background behavior</h3>
+    <ul>
+      <li><b>Daily sudoku reminder</b> — when you turn it on in [More → Daily sudoku reminder] and choose a time (default 07:00), the App schedules one <b>exact alarm</b> (<code>alarmClock</code>) per day on your device (notification channel <code>sudoku-reminders</code>). It is off by default; the reminder text is bundled in the App, and no server push is used. If the exact-alarm permission is not granted or is turned off in device settings, the App shows a shortcut to the settings screen (“Alarms &amp; reminders” · app notification settings), and [Reschedule reminder] lets you schedule it again.</li>
+      <li>The App does not read location and does not send game progress or play records in the background. Saving happens only on the device while the App is on screen.</li>
+      <li>When the App goes to the background, the timer and puzzle screen pause, and no sound or ads play in the background.</li>
+    </ul>
+
+    <h3>9. Retention and deletion</h3>
+    <ul>
+      <li><b>Retention</b> — App data is kept only on your device; the Developer does not store or view it. There is no separate retention period; it stays on your device until you delete it.</li>
+      <li><b>Deletion</b> — the current game, play records, stamp calendar, and statistics can be erased with <b>[More → Reset all]</b> (after a confirmation dialog; this cannot be undone; your language, theme, and reminder settings and your support / ad-removal state stay). Uninstalling the App deletes all values stored on your device.</li>
+      <li>The App keeps no account or data on a server, so the Developer holds no account data to delete separately.</li>
+      <li>Note: if you have Android's automatic backup turned on, the operating system may include app data in the backup of your own Google account. That backup follows your device settings and is not accessible to the Developer.</li>
+    </ul>
+
+    <h3>10. Third-party services</h3>
+    <p>The only external services the App uses are <b>Google AdMob (ads)</b> and <b>Google Play (distribution, ratings, and update notices)</b>. Google services follow Google's privacy policy. The App does not sell your data or provide it to other companies.</p>
+
+    <h3>11. Children's privacy</h3>
+    <p>The App is intended for users <b>aged 13 and older</b> and is not directed to children under 13. The Developer does not knowingly collect personal information from children. If you learn that a child under 13 has used the App, please contact us.</p>
+
+    <h3>12. Changes to this policy</h3>
+    <p>If the App's features, ad practices, or billing practices change, this policy will be updated on this page with a new effective date. Material changes will be announced in the App's guide screen or on this page.</p>
+
+    <h3>13. Contact</h3>
+    <p>If you have any questions about this policy or how the App handles information, please contact <span class="contact">esizjh@gmail.com</span>.</p>
+  </section>
+
+  <footer>
+    하루 스도쿠 (Daily Sudoku) · com.triplej.dailysudoku · Studio Bomi<br>
+    <a href="index.html">TripleHome</a> · <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a>
+  </footer>
+
+</div>
+</body>
+</html>
