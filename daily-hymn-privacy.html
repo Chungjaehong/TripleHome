@@ -200,7 +200,7 @@
     <h3>3. 앱이 요청하는 권한과 사용하지 않는 권한</h3>
     <table>
       <tr><th>알림<br><code>POST_NOTIFICATIONS</code></th><td><b>매일 찬송 알림</b>을 켰을 때만 요청하며, 정해진 시각에 "오늘의 찬송이 기다리고 있어요" 알림을 보여 주는 데 씁니다. 기본값은 꺼짐이며, 켜지 않으면 요청하지 않습니다.</td></tr>
-      <tr><th>정확 알람<br><code>SCHEDULE_EXACT_ALARM</code></th><td>매일 정해진 시각에 <b>정확한 알람(알람 시계)</b>으로 매일 찬송 알림을 예약하는 데만 씁니다. 권한이 허용되지 않았거나 기기에서 꺼져 있으면 앱 안에서 설정 화면으로 안내합니다.</td></tr>
+      <tr><th>정확 알람<br><code>SCHEDULE_EXACT_ALARM</code></th><td>매일 정해진 시각에 <b>정확한 알람(<code>alarmClock</code>)</b>으로 매일 찬송 알림을 예약하는 데만 씁니다. 권한이 허용되지 않았거나 기기에서 꺼져 있으면 앱 안에서 설정 화면으로 안내합니다.</td></tr>
       <tr><th>진동<br><code>VIBRATE</code></th><td>버튼을 누르거나 묵상 노트를 저장할 때 가벼운 진동(햅틱)에만 씁니다.</td></tr>
       <tr><th>인터넷<br><code>INTERNET</code></th><td>광고 표시와 앱 업데이트 확인(<code>version.json</code>)에만 씁니다. 묵상 노트·설정 데이터는 어디로도 보내지 않습니다.</td></tr>
       <tr><th>백그라운드 오디오<br><code>FOREGROUND_SERVICE</code> · <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> · <code>WAKE_LOCK</code> · <code>MODIFY_AUDIO_SETTINGS</code></th><td>오르간 반주를 <b>화면이 꺼지거나 다른 앱으로 전환해도 계속 재생</b>하고, 알림창·잠금화면의 미디어 컨트롤(재생/일시정지 · 이전/다음 곡)을 표시하는 데만 씁니다. 재생을 멈추면 포그라운드 서비스도 함께 종료됩니다. 앱은 소리를 녹음하지 않습니다(마이크 권한 없음).</td></tr>
@@ -278,7 +278,7 @@
 
     <h3>8. 알림과 백그라운드 동작</h3>
     <ul>
-      <li><b>매일 찬송 알림</b> — 기본값은 꺼짐입니다. [더 보기]에서 켜고 시각을 정하면 기기 안에 <b>정확 알람</b>으로 하루 1건을 예약해 그 시각에 알림을 보여 줍니다(알림 채널 <code>hymn-reminders</code>, 기본 시각 오전 7:00). 알림 문구는 기기에 저장된 오늘의 찬송 안내이며, 서버 푸시는 쓰지 않습니다. 정확 알람 권한이 허용되지 않았거나 기기 설정에서 꺼져 있으면 앱 안에서 설정 화면("알람 및 리마인더" · 앱 알림 설정)으로 안내합니다.</li>
+      <li><b>매일 찬송 알림</b> — 기본값은 꺼짐입니다. [더 보기]에서 켜고 시각을 정하면 기기 안에 <b>정확 알람(<code>alarmClock</code>)</b>으로 하루 1건을 예약해 그 시각에 알림을 보여 줍니다(알림 채널 <code>hymn-reminders</code>, 기본 시각 오전 7:00). 알림 문구는 기기에 저장된 오늘의 찬송 안내이며, 서버 푸시는 쓰지 않습니다. 정확 알람 권한이 허용되지 않았거나 기기 설정에서 꺼져 있으면 앱 안에서 설정 화면("알람 및 리마인더" · 앱 알림 설정)으로 안내합니다.</li>
       <li><b>백그라운드 오디오 재생</b> — 오르간 반주는 <b>화면을 꺼도 계속 재생</b>됩니다. 이를 위해 미디어 재생 전용 <b>포그라운드 서비스</b>(<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>)와 알림을 사용하며, 알림창·잠금화면에 재생/일시정지 · 이전/다음 곡 컨트롤을 표시합니다. <code>WAKE_LOCK</code>으로 재생 중 화면이 잠들어도 소리가 끊기지 않게 하고, <code>MODIFY_AUDIO_SETTINGS</code>로 다른 앱과 겹치지 않도록(<code>doNotMix</code>) 오디오를 다룹니다. 앱은 소리를 녹음하지 않습니다(마이크 권한 없음).</li>
       <li>앱은 위치를 읽지 않으며, 백그라운드에서 묵상 노트를 보내지 않습니다. 묵상 노트 저장은 앱이 화면에 떠 있을 때 기기 안에서만 이루어집니다.</li>
       <li>재생을 멈추거나 앱을 닫으면 포그라운드 서비스는 함께 종료됩니다.</li>
@@ -361,7 +361,7 @@
     <h3>3. Permissions the App requests, and permissions it does not use</h3>
     <table>
       <tr><th>Notifications<br><code>POST_NOTIFICATIONS</code></th><td>Requested only when you turn on the <b>daily hymn reminder</b>, to show one reminder at your chosen time (“The hymn of the day is waiting”). Off by default, and not requested unless you turn it on.</td></tr>
-      <tr><th>Exact alarm<br><code>SCHEDULE_EXACT_ALARM</code></th><td>Used only to schedule the daily hymn reminder as an <b>exact alarm</b>. If the permission is not granted or is turned off on your device, the App shows a shortcut to the settings screen.</td></tr>
+      <tr><th>Exact alarm<br><code>SCHEDULE_EXACT_ALARM</code></th><td>Used only to schedule the daily hymn reminder as an <b>exact alarm</b> (<code>alarmClock</code>). If the permission is not granted or is turned off on your device, the App shows a shortcut to the settings screen.</td></tr>
       <tr><th>Vibrate<br><code>VIBRATE</code></th><td>Used only for light haptic feedback on buttons and when you save a meditation note.</td></tr>
       <tr><th>Internet<br><code>INTERNET</code></th><td>Used only for ads and the app update check (<code>version.json</code>). Meditation notes and settings are never sent anywhere.</td></tr>
       <tr><th>Background audio<br><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code>, <code>MODIFY_AUDIO_SETTINGS</code></th><td>Used only so the organ accompaniment <b>keeps playing when the screen is off or you switch to another app</b> and to show media controls (play/pause, previous/next) on the notification shade and lock screen. The foreground service stops when playback stops. The App does not record audio (no microphone permission).</td></tr>
@@ -439,7 +439,7 @@
 
     <h3>8. Notifications and background behavior</h3>
     <ul>
-      <li><b>Daily hymn reminder</b> — off by default. When you turn it on in [More] and choose a time, the App schedules one <b>exact alarm</b> per day on your device (notification channel <code>hymn-reminders</code>, default 7:00 AM). The reminder text is the hymn-of-the-day notice stored on the device, and no server push is used. If the exact-alarm permission is not granted or is turned off in device settings, the App shows a shortcut to the settings screen (“Alarms & reminders” · app notification settings).</li>
+      <li><b>Daily hymn reminder</b> — off by default. When you turn it on in [More] and choose a time, the App schedules one <b>exact alarm</b> (<code>alarmClock</code>) per day on your device (notification channel <code>hymn-reminders</code>, default 7:00 AM). The reminder text is the hymn-of-the-day notice stored on the device, and no server push is used. If the exact-alarm permission is not granted or is turned off in device settings, the App shows a shortcut to the settings screen (“Alarms & reminders” · app notification settings).</li>
       <li><b>Background audio playback</b> — the organ accompaniment <b>keeps playing with the screen off</b>. For this the App uses a <b>media playback foreground service</b> (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>) and a notification, showing play/pause and previous/next controls on the notification shade and lock screen. <code>WAKE_LOCK</code> keeps audio from cutting out while the screen sleeps, and <code>MODIFY_AUDIO_SETTINGS</code> lets the App handle audio without overlapping other apps (<code>doNotMix</code>). The App does not record audio (no microphone permission).</li>
       <li>The App does not read location and does not send meditation notes in the background. Meditation notes are saved only on the device while the App is on screen.</li>
       <li>When playback stops or the App is closed, the foreground service stops as well.</li>
