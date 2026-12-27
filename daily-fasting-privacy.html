@@ -1,0 +1,345 @@
+<!doctype html>
+<!-- 하루단식(com.triplej.dailyfasting) v1.0.1 (versionCode 2) 개인정보처리방침 초안 (2026-12-27 작성)
+     배포 시점에 repos/TripleHome/daily-fasting-privacy.html 로 복사 → sitemap.xml 추가 → index.html·en/index.html 링크
+     → 커밋·푸시 후 HTTP 200 확인 → Play Console 개인정보처리방침 URL 을
+       https://chungjaehong.github.io/TripleHome/daily-fasting-privacy.html 로 입력합니다. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하루단식 개인정보처리방침 · Daily Fasting Privacy Policy</title>
+<meta name="description" content="하루단식(Daily Fasting, com.triplej.dailyfasting) Android 앱 v1.0.1 (versionCode 2)의 개인정보처리방침 (한국어 / English). 계정·서버 없음, 단식·물·기분·체중 기록은 기기 안에만 저장, Google AdMob 비맞춤형 광고(MA·만 13세 이상), 단식 타이머·기록용 일반 라이프스타일 도구(의학적 진단·치료 목적 아님), 금지 권한 0건.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://chungjaehong.github.io/TripleHome/daily-fasting-privacy.html">
+<meta name="theme-color" content="#FCF8F0">
+<style>
+  :root {
+    --bg: #FCF8F0;
+    --bg-2: #F3ECDC;
+    --card: #FFFFFF;
+    --tint: #FBF4E6;
+    --paper: #FFFDF8;
+    --ink: #1F2248;
+    --ink-strong: #171A3A;
+    --soft: #4A4F7A;
+    --faint: #6E7196;
+    --grid: #E9E0CB;
+    --line: #D9D2C0;
+    --green: #7AC74F;
+    --green-deep: #3F8A22;
+    --green-dark: #2F6B1C;
+    --green-pale: #EAF8DF;
+    --yellow: #FFD93D;
+    --yellow-deep: #8A6A0B;
+    --yellow-pale: #FFF8DC;
+    --sky: #6BB8F5;
+    --sky-pale: #EAF5FE;
+    --pink: #F7A8B8;
+    --pink-pale: #FCD9E0;
+    --water: #4FA8E8;
+    --water-pale: #E8F4FD;
+    --outline: #1F2248;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.78;
+    background-color: var(--bg);
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+      radial-gradient(760px 420px at 8% 0%, rgba(196, 232, 174, 0.55) 0%, rgba(196, 232, 174, 0) 62%),
+      radial-gradient(720px 420px at 96% 4%, rgba(255, 235, 163, 0.55) 0%, rgba(255, 235, 163, 0) 62%),
+      radial-gradient(760px 460px at 0% 100%, rgba(191, 224, 250, 0.5) 0%, rgba(191, 224, 250, 0) 62%),
+      radial-gradient(760px 460px at 100% 100%, rgba(252, 217, 224, 0.55) 0%, rgba(252, 217, 224, 0) 62%);
+    background-size: 24px 24px, 24px 24px, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
+    background-attachment: scroll;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 28px 18px 84px; }
+  header.hero {
+    background: var(--card);
+    border: 2.4px solid var(--outline);
+    border-radius: 24px;
+    padding: 24px 22px 22px;
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--green-pale); border: 2px solid var(--outline); border-radius: 999px;
+    padding: 4px 14px; font-size: 12.5px; font-weight: 800; color: var(--green-dark);
+  }
+  .badge .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); display: inline-block; }
+  h1 { margin: 12px 0 6px; font-size: 28px; line-height: 1.3; color: var(--ink-strong); letter-spacing: -0.01em; }
+  .sub { margin: 0; color: var(--soft); font-weight: 700; font-size: 14px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip {
+    font-size: 12.5px; font-weight: 800; color: var(--ink-strong);
+    background: var(--tint); border: 1.5px solid var(--line); border-radius: 999px; padding: 5px 12px;
+  }
+  .chip.b { background: var(--sky-pale); }
+  .chip.y { background: var(--yellow-pale); }
+  .chip.p { background: var(--pink-pale); }
+  nav.jump { margin: 14px 0 0; font-size: 13px; }
+  nav.jump a { color: var(--green-dark); font-weight: 800; text-decoration: none; margin-right: 12px; white-space: nowrap; }
+  nav.jump a:hover { text-decoration: underline; }
+
+  .summary {
+    margin: 18px 0 0; background: var(--green-pale); border: 2.2px solid var(--outline);
+    border-radius: 20px; padding: 16px 18px;
+  }
+  .summary p { margin: 0 0 8px; font-weight: 800; color: var(--ink-strong); font-size: 15px; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  .summary li { margin: 3px 0; font-weight: 600; color: var(--ink); }
+
+  section.card {
+    background: var(--card); border: 2.2px solid var(--outline); border-radius: 20px;
+    padding: 20px 20px 14px; margin: 18px 0 0;
+  }
+  h2 {
+    margin: 0 0 10px; font-size: 19px; line-height: 1.35; color: var(--ink-strong);
+    display: inline-block; padding: 0 4px;
+    background: linear-gradient(transparent 58%, rgba(255, 217, 61, 0.62) 58%);
+  }
+  h3 { margin: 16px 0 4px; font-size: 15.5px; color: var(--ink-strong); }
+  p, li { font-size: 14.5px; color: var(--ink); font-weight: 500; }
+  p { margin: 8px 0; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  strong { color: var(--ink-strong); font-weight: 800; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px;
+    background: var(--tint); border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; color: var(--ink-strong);
+  }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; font-size: 13.5px; }
+  th, td { border: 1.5px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); font-weight: 800; color: var(--ink-strong); }
+  td code { white-space: nowrap; }
+  .ok { color: var(--green-dark); font-weight: 800; }
+  .no { color: #A23B33; font-weight: 800; }
+  .note {
+    background: var(--yellow-pale); border: 1.8px solid var(--outline); border-radius: 14px;
+    padding: 12px 14px; margin: 12px 0 6px; font-weight: 700; color: var(--ink-strong);
+  }
+  .note.blue { background: var(--sky-pale); }
+  .note.pink { background: var(--pink-pale); }
+  .note.water { background: var(--water-pale); }
+  .divider { height: 0; border: 0; border-top: 1.5px dashed var(--line); margin: 22px 0 0; }
+  .en { margin-top: 8px; }
+  .en h2 { background: linear-gradient(transparent 58%, rgba(107, 184, 245, 0.5) 58%); }
+  footer.foot {
+    margin-top: 20px; background: var(--paper); border: 2px solid var(--outline); border-radius: 20px;
+    padding: 16px 18px; font-size: 13.5px; color: var(--soft); font-weight: 600;
+  }
+  footer.foot strong { color: var(--ink-strong); }
+  a { color: var(--green-dark); font-weight: 800; }
+  @media (max-width: 520px) {
+    h1 { font-size: 23px; }
+    h2 { font-size: 17.5px; }
+    section.card { padding: 16px 14px 10px; }
+    table { font-size: 12.5px; }
+    th, td { padding: 6px 7px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge"><span class="dot"></span>하루단식 · Daily Fasting · 개인정보처리방침 / Privacy Policy</span>
+    <h1>하루단식 개인정보처리방침</h1>
+    <p class="sub">단식 타이머와 모눈종이 기록장 — 계정도 서버도 없이, 기록은 내 기기 안에만.</p>
+    <div class="meta">
+      <span class="chip">앱 하루단식 (Daily Fasting)</span>
+      <span class="chip b">패키지 <code>com.triplej.dailyfasting</code></span>
+      <span class="chip y">v1.0.1 (versionCode 2)</span>
+      <span class="chip p">시행일 2026-12-27 · 최종 수정 2026-12-27</span>
+    </div>
+    <nav class="jump" aria-label="목차">
+      <a href="#ko">한국어</a><a href="#en">English</a>
+    </nav>
+  </header>
+
+  <div class="summary">
+    <p>한눈에 요약</p>
+    <ul>
+      <li><strong>회원가입·로그인·계정이 없습니다.</strong> 이름·전화번호·이메일 같은 개인정보를 수집하지 않습니다.</li>
+      <li>단식 세션, 물 마시기, 기분·메모, 체중, 설정은 <strong>기기 안에만 저장</strong>되고 개발자 서버로 전송되지 않습니다.</li>
+      <li>광고는 <strong>Google AdMob의 비맞춤형 광고</strong>만 표시하며, 만 13세 이상(MA)을 대상으로 합니다.</li>
+      <li>사진·카메라·마이크·저장소·위치·연락처 권한을 <strong>요청하지 않습니다</strong> (알림·정확 알람·진동만 사용).</li>
+      <li>하루단식은 <strong>단식 타이머와 습관 기록을 돕는 일반 라이프스타일·건강 참고 도구</strong>이며, 의학적 진단·치료를 목적으로 하지 않습니다.</li>
+    </ul>
+  </div>
+
+  <!-- ══════════════════════════ 한국어 ══════════════════════════ -->
+  <section class="card" id="ko">
+    <h2>1. 적용 범위</h2>
+    <p>이 개인정보처리방침은 Studio Bomi(개인 개발자)가 제공하는 Android 앱 <strong>하루단식(Daily Fasting)</strong>, 패키지 <code>com.triplej.dailyfasting</code>, 버전 <strong>v1.0.1 (versionCode 2)</strong>에 적용됩니다. 앱을 설치하거나 사용하면 이 방침의 내용에 동의한 것으로 봅니다.</p>
+
+    <h2>2. 수집하지 않는 정보</h2>
+    <p>하루단식은 <strong>계정·회원가입·로그인이 없고, 개발자의 서버도 없습니다.</strong> 다음 정보를 수집·저장·전송하지 않습니다.</p>
+    <ul>
+      <li>이름, 전화번호, 이메일 주소, 주소, 생년월일 등 개인을 식별할 수 있는 정보</li>
+      <li>위치 정보, 연락처, 사진·동영상·파일, 카메라·마이크 입력</li>
+      <li>단식 기록·메모·체중 등 앱 안에 입력한 내용 (기기 밖으로 보내지 않습니다)</li>
+    </ul>
+
+    <h2>3. 기기에만 저장되는 정보</h2>
+    <p>앱의 모든 기록과 설정은 기기 내부 저장소(AsyncStorage, 키 <code>daily-fasting:v1</code>)에만 저장되며, 앱을 삭제하면 함께 지워집니다.</p>
+    <table>
+      <tr><th>항목</th><th>내용</th></tr>
+      <tr><td>단식 세션</td><td>진행 중인 단식과 완료한 단식의 계획(12:12·14:10·16:8·18:6·20:4·23:1·커스텀), 시작·종료 시각, 상태(완료·일찍 마침)</td></tr>
+      <tr><td>오늘의 기록</td><td>날짜별 물 마시기 기록과 목표, 기분 5단계, 한 줄 메모(최대 80자), 체중 기록(kg/lb)</td></tr>
+      <tr><td>설정</td><td>마지막 단식 계획·커스텀 시간, 일일 수분 목표, 체중 단위, 노트 테마(4종), 표시 언어</td></tr>
+      <tr><td>알림 설정</td><td>단식 종료·단식 시작·물 마시기 알람 사용 여부와 시각</td></tr>
+      <tr><td>이용 상태</td><td>온보딩·코치마크 완료 여부, 별점 유도·전면광고 노출 횟수, 인앱 업데이트 안내 기록, 테스트 모드 후원·광고 제거 기록</td></tr>
+    </table>
+    <div class="note blue">앱은 <strong>Android 자동 백업</strong>(운영체제 설정)이 켜져 있으면 OS가 앱 데이터를 이용자 본인의 Google 백업에 포함할 수 있습니다. 이 백업은 이용자의 계정 아래에 있으며 개발자는 접근할 수 없습니다.</div>
+
+    <h2>4. 앱 권한 안내</h2>
+    <p>하루단식은 아래 권한만 사용합니다(설치된 APK v1.0.1 실측 기준). <strong>금지 권한은 0건</strong>입니다.</p>
+    <table>
+      <tr><th>권한</th><th>용도</th></tr>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>단식 종료·단식 시작·물 마시기 알림 표시 (이용자가 허용한 경우)</td></tr>
+      <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>정확한 시각에 단식 종료·시작 알림을 예약하기 위해 사용 (기기의 '알람 및 리마인더' 설정)</td></tr>
+      <tr><td><code>VIBRATE</code></td><td>버튼을 누를 때의 짧은 진동 촉감</td></tr>
+      <tr><td><code>INTERNET</code></td><td>Google AdMob 광고 요청과 인앱 업데이트 확인(<code>version.json</code>)에만 사용</td></tr>
+    </table>
+    <p>Google Mobile Ads SDK·알림 라이브러리가 앱에 병합하는 권한: <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, <code>com.google.android.c2dm.permission.RECEIVE</code>, <code>FOREGROUND_SERVICE</code>(유형 권한 없음), 런처 배지·설치 리퍼러 권한.</p>
+    <div class="note water"><strong>요청하지 않는 권한(0건):</strong> <code>com.android.vending.BILLING</code>, <code>CAMERA</code>, <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>RECORD_AUDIO</code>, <code>SYSTEM_ALERT_WINDOW</code>, 위치(<code>ACCESS_FINE_LOCATION</code>·<code>ACCESS_COARSE_LOCATION</code>), 연락처(<code>READ_CONTACTS</code>)</div>
+
+    <h2>5. 광고 (Google AdMob)</h2>
+    <ul>
+      <li>앱은 무료이며 <strong>Google AdMob</strong> 광고가 표시됩니다: 기록·탐색·더보기 탭 하단 배너(단식 홈 탭 제외), 단식 완료 후 전면광고(120초 쿨다운·하루 최대 5회), 앱 종료 확인 팝업 배너</li>
+      <li>모든 광고는 <strong>비맞춤형 광고</strong>(<code>requestNonPersonalizedAdsOnly: true</code>)로만 요청합니다. 이용자의 관심·행동을 추정해 광고를 고르는 맞춤형 광고는 사용하지 않습니다.</li>
+      <li>Google Mobile Ads SDK는 광고 게재·부정 노출 방지·측정을 위해 <strong>광고 ID(AD_ID)</strong>, 기기·네트워크 관련 정보(대략적인 국가·언어, 네트워크 상태, 앱 버전 등)를 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Google의 파트너 사이트 정보 사용</a> 안내를 참고하세요.</li>
+      <li>단식 기록, 메모, 체중, 물 마시기 기록 등 앱에 입력한 내용은 <strong>광고 SDK에 전달하지 않습니다</strong>.</li>
+    </ul>
+
+    <h2>6. 알림</h2>
+    <p>단식 종료·단식 시작·물 마시기 알림은 <strong>기기 안에서 예약되는 로컬 알림</strong>(<code>delivery: 'alarmClock'</code>)입니다. 개발자 서버나 푸시 서비스로 알림을 보내지 않으며, 알림 설정은 더보기 탭에서 언제든 끌 수 있습니다.</p>
+
+    <h2>7. 후원 · 광고 제거</h2>
+    <p>앱 안에는 후원과 광고 제거 기간권 화면이 <strong>테스트(시뮬레이션) 모드</strong>로만 들어 있고 실결제가 이뤄지지 않으며, <code>com.android.vending.BILLING</code> 권한을 요청하지 않습니다. 기기에 남는 것은 테스트 기록뿐이고 외부로 전송되지 않습니다.</p>
+
+    <h2>8. 공유 · 의견 보내기</h2>
+    <p>앱 공유, 스토어 별점, 1~3점 의견 메일은 이용자가 직접 버튼을 누를 때만 시스템 공유 창 또는 메일 앱이 열립니다. 이때 무엇을 보낼지는 이용자가 직접 확인하고 결정합니다.</p>
+
+    <h2>9. 데이터 보관과 삭제</h2>
+    <ul>
+      <li>기록은 기기 안에 남아 있으며, 앱을 삭제하면 함께 지워집니다.</li>
+      <li>앱 안에서도 <strong>더보기 → 기록 초기화</strong>로 모든 기록을 지울 수 있습니다.</li>
+      <li>계정이 없으므로 개발자에게 삭제를 요청할 데이터도 없습니다.</li>
+    </ul>
+
+    <h2>10. 일반 라이프스타일 · 건강 참고 도구 안내</h2>
+    <div class="note pink">하루단식은 <strong>단식 타이머와 습관 기록을 돕는 일반 라이프스타일·건강 참고 도구</strong>입니다. 의학적 진단·치료·처방을 목적으로 하지 않으며 의료기기가 아닙니다. 앱의 단계 안내는 공복 시간에 따른 일반적인 참고 정보이며, 사람마다 느끼는 시점은 다를 수 있습니다.</div>
+    <ul>
+      <li>임신 중이거나 수유 중인 분, 성장기 어린이·청소년, 질환이 있거나 관련 약을 복용 중인 분, 저체중이거나 섭식장애 이력이 있는 분은 <strong>단식을 시작하기 전에 반드시 의사 등 전문가와 상담</strong>하세요.</li>
+      <li>어지럼증·두통·메스꺼움·심한 피로 같은 증상이 생기면 단식을 즉시 멈추고 물과 식사를 챙기세요.</li>
+    </ul>
+
+    <h2>11. 제3자 서비스</h2>
+    <p>앱은 광고 게재를 위해 Google Mobile Ads SDK(Google LLC)를 사용합니다. Google의 개인정보 처리 방침은 <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">policies.google.com/privacy</a> 에서 확인할 수 있습니다. 그 밖의 제3자 분석·광고·결제 SDK는 사용하지 않습니다.</p>
+
+    <h2>12. 아동</h2>
+    <p>하루단식은 <strong>만 13세 이상</strong>을 대상으로 하며 아동을 대상으로 하지 않습니다. 만 13세 미만 아동의 개인정보를 알고 수집하는 경우는 없습니다.</p>
+
+    <h2>13. 방침 변경</h2>
+    <p>앱 기능이나 관련 법령이 바뀌면 이 방침을 개정할 수 있고, 개정 시 이 페이지에 시행일과 함께 게시합니다. 중요한 변경은 앱 업데이트 안내 또는 이 페이지를 통해 알립니다.</p>
+
+    <h2>14. 문의</h2>
+    <p>개인정보처리방침에 대한 문의는 <strong>Studio Bomi</strong> · <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a> 으로 보내 주세요.</p>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ══════════════════════════ English ══════════════════════════ -->
+  <section class="card en" id="en">
+    <h2>1. Scope</h2>
+    <p>This Privacy Policy applies to the Android app <strong>Daily Fasting</strong> (Korean name 하루단식), package <code>com.triplej.dailyfasting</code>, version <strong>v1.0.1 (versionCode 2)</strong>, provided by Studio Bomi (an individual developer). By installing or using the app, you agree to this policy.</p>
+
+    <h2>2. What we do not collect</h2>
+    <p>Daily Fasting has <strong>no account, no sign-up, no login and no developer server.</strong> We do not collect, store or send:</p>
+    <ul>
+      <li>Personal identifiers such as name, phone number, email address, postal address or date of birth</li>
+      <li>Location, contacts, photos, videos, files, camera or microphone input</li>
+      <li>What you enter in the app (fasting records, notes, weight) — it never leaves your device</li>
+    </ul>
+
+    <h2>3. Information stored only on your device</h2>
+    <p>All records and settings are stored only in the device's internal storage (AsyncStorage, key <code>daily-fasting:v1</code>) and are removed when you uninstall the app.</p>
+    <table>
+      <tr><th>Item</th><th>Details</th></tr>
+      <tr><td>Fasting sessions</td><td>Active and completed fasts: plan (12:12, 14:10, 16:8, 18:6, 20:4, 23:1 or custom), start and end time, status (completed / early finish)</td></tr>
+      <tr><td>Daily journal</td><td>Water log and goal, 5-level mood, one-line note (up to 80 characters), weight log (kg/lb)</td></tr>
+      <tr><td>Settings</td><td>Last plan and custom hours, daily water goal, weight unit, notebook theme (4), display language</td></tr>
+      <tr><td>Reminder settings</td><td>Whether fast end, fast start and water reminders are on, and their times</td></tr>
+      <tr><td>App state</td><td>Onboarding and coachmark completion, review prompt and interstitial counters, in-app update notice history, test-mode support / ad-free state</td></tr>
+    </table>
+    <div class="note blue">If <strong>Android Auto Backup</strong> is enabled in the operating system, the OS may include app data in your own Google backup. That backup belongs to your account and the developer cannot access it.</div>
+
+    <h2>4. Permissions</h2>
+    <p>Daily Fasting uses only the permissions below (measured on the installed v1.0.1 APK). <strong>Zero blocked permissions</strong> are requested.</p>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show fast end, fast start and water reminders (if you allow notifications)</td></tr>
+      <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Schedule reminders at the exact time (device "Alarms &amp; reminders" setting)</td></tr>
+      <tr><td><code>VIBRATE</code></td><td>Short tap feedback vibration</td></tr>
+      <tr><td><code>INTERNET</code></td><td>Only for Google AdMob ad requests and the in-app update check (<code>version.json</code>)</td></tr>
+    </table>
+    <p>Permissions merged by the Google Mobile Ads SDK and notification library: <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, <code>com.google.android.c2dm.permission.RECEIVE</code>, <code>FOREGROUND_SERVICE</code> (no typed permission), launcher badge and install referrer permissions.</p>
+    <div class="note water"><strong>Permissions not requested (0):</strong> <code>com.android.vending.BILLING</code>, <code>CAMERA</code>, <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>RECORD_AUDIO</code>, <code>SYSTEM_ALERT_WINDOW</code>, location (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>), contacts (<code>READ_CONTACTS</code>)</div>
+
+    <h2>5. Advertising (Google AdMob)</h2>
+    <ul>
+      <li>The app is free and shows <strong>Google AdMob</strong> ads: bottom banner on Journal, Explore and More (not the Fast home tab), a full-screen ad after finishing a fast (120-second cooldown, up to 5 per day), and an exit confirmation popup banner</li>
+      <li>All ads are requested as <strong>non-personalized ads</strong> (<code>requestNonPersonalizedAdsOnly: true</code>). We do not use personalized advertising based on your interests or behavior.</li>
+      <li>The Google Mobile Ads SDK may process the <strong>advertising ID (AD_ID)</strong> and device/network information (approximate country and language, network state, app version, etc.) for ad delivery, invalid traffic prevention and measurement. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites or apps that use our services</a>.</li>
+      <li>Your fasting records, notes, weight and water log are <strong>never shared with the ad SDK</strong>.</li>
+    </ul>
+
+    <h2>6. Notifications</h2>
+    <p>Fast end, fast start and water reminders are <strong>local notifications scheduled on your device</strong> (<code>delivery: 'alarmClock'</code>). No developer server or push service is used, and you can turn each reminder off in the More tab at any time.</p>
+
+    <h2>7. Support &amp; ad-free pass</h2>
+    <p>The support and ad-free screens inside the app exist only in <strong>test (simulation) mode</strong>; no real payment is processed and the app does not request the <code>com.android.vending.BILLING</code> permission. Only a local test record is kept on the device and it is not sent anywhere.</p>
+
+    <h2>8. Sharing &amp; feedback</h2>
+    <p>Share app, store rating and the 1–3 star feedback email open the system share sheet or your mail app only when you tap the button yourself. You decide what to send.</p>
+
+    <h2>9. Data retention and deletion</h2>
+    <ul>
+      <li>Records stay on your device and are removed when you uninstall the app.</li>
+      <li>You can also erase everything inside the app: <strong>More → Reset records</strong>.</li>
+      <li>There is no account, so there is no server-side data to request deletion of.</li>
+    </ul>
+
+    <h2>10. General lifestyle and health reference tool</h2>
+    <div class="note pink">Daily Fasting is a <strong>general lifestyle and health reference tool that helps you time a fast and keep a habit log</strong>. It is not intended for medical diagnosis, treatment or prescription, and it is not a medical device. The stage guide is general reference information about fasting hours; everyone feels things at different times.</div>
+    <ul>
+      <li>If you are pregnant or nursing, a growing child or teen, have a health condition or take related medication, or have a history of low body weight or an eating disorder, <strong>consult a doctor or other professional before starting a fast</strong>.</li>
+      <li>If you feel dizzy, get a headache, nausea or severe fatigue, stop the fast right away and have water and food.</li>
+    </ul>
+
+    <h2>11. Third-party services</h2>
+    <p>The app uses the Google Mobile Ads SDK (Google LLC) to serve ads. See Google's Privacy Policy at <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">policies.google.com/privacy</a>. No other third-party analytics, advertising or payment SDK is used.</p>
+
+    <h2>12. Children</h2>
+    <p>Daily Fasting is intended for <strong>ages 13 and over</strong> and is not directed to children. We do not knowingly collect personal information from children under 13.</p>
+
+    <h2>13. Changes to this policy</h2>
+    <p>If app features or applicable laws change, we may revise this policy and will post the revised version on this page with its effective date. Significant changes will be announced in the app update notice or on this page.</p>
+
+    <h2>14. Contact</h2>
+    <p>Questions about this Privacy Policy: <strong>Studio Bomi</strong> · <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a></p>
+  </section>
+
+  <footer class="foot">
+    <strong>하루단식 (Daily Fasting)</strong> · <code>com.triplej.dailyfasting</code> · v1.0.1 (versionCode 2) · Studio Bomi · <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a><br>
+    시행일 / Effective date: 2026-12-27 · 최종 수정 / Last updated: 2026-12-27
+  </footer>
+</div>
+</body>
+</html>
