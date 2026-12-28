@@ -1,0 +1,343 @@
+<!doctype html>
+<!-- 하루 뽀모도로(com.triplej.dailypomodoro) v1.0.1 (versionCode 2) 개인정보처리방침 초안 (2026-12-28 작성)
+     배포 시점에 repos/TripleHome/daily-pomodoro-privacy.html 로 복사 → sitemap.xml 추가 → index.html·en/index.html 링크
+     → 커밋·푸시 후 HTTP 200 확인 → Play Console 개인정보처리방침 URL 을
+       https://chungjaehong.github.io/TripleHome/daily-pomodoro-privacy.html 로 입력합니다. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>하루 뽀모도로 개인정보처리방침 · Daily Pomodoro Privacy Policy</title>
+<meta name="description" content="하루 뽀모도로(Daily Pomodoro, com.triplej.dailypomodoro) Android 앱 v1.0.1 (versionCode 2)의 개인정보처리방침 (한국어 / English). 계정·서버 없음, 타이머·집중 기록·백색소리 설정은 기기 안에만 저장, Google AdMob 비맞춤형 광고(만 13세 이상·MA), 금지 권한 0건.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://chungjaehong.github.io/TripleHome/daily-pomodoro-privacy.html">
+<meta name="theme-color" content="#FCF8F0">
+<style>
+  :root {
+    --bg: #FCF8F0;
+    --bg-2: #F3ECDC;
+    --card: #FFFFFF;
+    --tint: #FBF4E6;
+    --paper: #FFFDF8;
+    --ink: #1F2248;
+    --ink-strong: #171A3A;
+    --soft: #4A4F7A;
+    --faint: #6E7196;
+    --grid: #EFE8D8;
+    --line: #D9D2C0;
+    --coral: #FF6B5B;
+    --coral-deep: #D94334;
+    --coral-dark: #9E2B20;
+    --coral-pale: #FFE7E1;
+    --mint: #5EC99B;
+    --mint-deep: #2F8F6A;
+    --mint-pale: #E4F7EE;
+    --butter: #FFD84D;
+    --butter-deep: #8A6A0B;
+    --butter-pale: #FFF8DC;
+    --lavender: #A89BFF;
+    --lavender-pale: #DDD8FF;
+    --outline: #1F2248;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.78;
+    background-color: var(--bg);
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+      radial-gradient(760px 420px at 8% 0%, rgba(255, 196, 186, 0.50) 0%, rgba(255, 196, 186, 0) 62%),
+      radial-gradient(720px 420px at 96% 4%, rgba(255, 233, 163, 0.55) 0%, rgba(255, 233, 163, 0) 62%),
+      radial-gradient(760px 460px at 0% 100%, rgba(189, 235, 216, 0.48) 0%, rgba(189, 235, 216, 0) 62%),
+      radial-gradient(760px 460px at 100% 100%, rgba(221, 216, 255, 0.50) 0%, rgba(221, 216, 255, 0) 62%);
+    background-size: 24px 24px, 24px 24px, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
+    background-attachment: scroll;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 28px 18px 84px; }
+  header.hero {
+    background: var(--card);
+    border: 2.4px solid var(--outline);
+    border-radius: 24px;
+    padding: 24px 22px 22px;
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--coral-pale); border: 2px solid var(--outline); border-radius: 999px;
+    padding: 4px 14px; font-size: 12.5px; font-weight: 800; color: var(--coral-dark);
+  }
+  .badge .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--coral); display: inline-block; }
+  h1 { margin: 12px 0 6px; font-size: 28px; line-height: 1.3; color: var(--ink-strong); letter-spacing: -0.01em; }
+  .sub { margin: 0; color: var(--soft); font-weight: 700; font-size: 14px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip {
+    font-size: 12.5px; font-weight: 800; color: var(--ink-strong);
+    background: var(--tint); border: 1.5px solid var(--line); border-radius: 999px; padding: 5px 12px;
+  }
+  .chip.b { background: var(--mint-pale); }
+  .chip.y { background: var(--butter-pale); }
+  .chip.p { background: var(--lavender-pale); }
+  nav.jump { margin: 14px 0 0; font-size: 13px; }
+  nav.jump a { color: var(--coral-dark); font-weight: 800; text-decoration: none; margin-right: 12px; white-space: nowrap; }
+  nav.jump a:hover { text-decoration: underline; }
+
+  .summary {
+    margin: 18px 0 0; background: var(--coral-pale); border: 2.2px solid var(--outline);
+    border-radius: 20px; padding: 16px 18px;
+  }
+  .summary p { margin: 0 0 8px; font-weight: 800; color: var(--ink-strong); font-size: 15px; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  .summary li { margin: 3px 0; font-weight: 600; color: var(--ink); }
+
+  section.card {
+    background: var(--card); border: 2.2px solid var(--outline); border-radius: 20px;
+    padding: 20px 20px 14px; margin: 18px 0 0;
+  }
+  h2 {
+    margin: 0 0 10px; font-size: 19px; line-height: 1.35; color: var(--ink-strong);
+    display: inline-block; padding: 0 4px;
+    background: linear-gradient(transparent 58%, rgba(255, 216, 77, 0.68) 58%);
+  }
+  h3 { margin: 16px 0 4px; font-size: 15.5px; color: var(--ink-strong); }
+  p, li { font-size: 14.5px; color: var(--ink); font-weight: 500; }
+  p { margin: 8px 0; }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  strong { color: var(--ink-strong); font-weight: 800; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px;
+    background: var(--tint); border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; color: var(--ink-strong);
+  }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; font-size: 13.5px; }
+  th, td { border: 1.5px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--tint); font-weight: 800; color: var(--ink-strong); }
+  td code { white-space: nowrap; }
+  .ok { color: var(--mint-deep); font-weight: 800; }
+  .no { color: #A23B33; font-weight: 800; }
+  .note {
+    background: var(--butter-pale); border: 1.8px solid var(--outline); border-radius: 14px;
+    padding: 12px 14px; margin: 12px 0 6px; font-weight: 700; color: var(--ink-strong);
+  }
+  .note.blue { background: var(--mint-pale); }
+  .note.pink { background: var(--lavender-pale); }
+  .note.coral { background: var(--coral-pale); }
+  .divider { height: 0; border: 0; border-top: 1.5px dashed var(--line); margin: 22px 0 0; }
+  .en { margin-top: 8px; }
+  .en h2 { background: linear-gradient(transparent 58%, rgba(94, 201, 155, 0.45) 58%); }
+  footer.foot {
+    margin-top: 20px; background: var(--paper); border: 2px solid var(--outline); border-radius: 20px;
+    padding: 16px 18px; font-size: 13.5px; color: var(--soft); font-weight: 600;
+  }
+  footer.foot strong { color: var(--ink-strong); }
+  a { color: var(--coral-dark); font-weight: 800; }
+  @media (max-width: 520px) {
+    h1 { font-size: 23px; }
+    h2 { font-size: 17.5px; }
+    section.card { padding: 16px 14px 10px; }
+    table { font-size: 12.5px; }
+    th, td { padding: 6px 7px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="badge"><span class="dot"></span>하루 뽀모도로 · Daily Pomodoro · 개인정보처리방침 / Privacy Policy</span>
+    <h1>하루 뽀모도로 개인정보처리방침</h1>
+    <p class="sub">25분 집중·5분 휴식의 리듬을 모눈종이에 — 계정도 서버도 없이, 기록은 내 기기 안에만.</p>
+    <div class="meta">
+      <span class="chip">앱 하루 뽀모도로 (Daily Pomodoro)</span>
+      <span class="chip b">패키지 <code>com.triplej.dailypomodoro</code></span>
+      <span class="chip y">v1.0.1 (versionCode 2)</span>
+      <span class="chip p">시행일 2026-12-28 · 최종 수정 2026-12-28</span>
+    </div>
+    <nav class="jump" aria-label="목차">
+      <a href="#ko">한국어</a><a href="#en">English</a>
+    </nav>
+  </header>
+
+  <div class="summary">
+    <p>한눈에 요약</p>
+    <ul>
+      <li><strong>회원가입·로그인·계정이 없습니다.</strong> 이름·전화번호·이메일 같은 개인정보를 수집하지 않습니다.</li>
+      <li>타이머 상태, 집중 기록, 오늘의 할 일, 백색소리 설정은 <strong>기기 안에만 저장</strong>되고 개발자 서버로 전송되지 않습니다.</li>
+      <li>광고는 <strong>Google AdMob의 비맞춤형 광고</strong>만 표시하며, 만 13세 이상(MA)을 대상으로 합니다.</li>
+      <li>사진·카메라·마이크·저장소·위치·연락처 권한을 <strong>요청하지 않습니다</strong>.</li>
+      <li>후원과 광고 제거는 현재 <strong>테스트(시뮬레이션) 모드</strong>이며 실제 결제가 없습니다.</li>
+    </ul>
+  </div>
+
+  <!-- ══════════════════════════ 한국어 ══════════════════════════ -->
+  <section class="card" id="ko">
+    <h2>1. 적용 범위</h2>
+    <p>이 개인정보처리방침은 Studio Bomi(개인 개발자)가 제공하는 Android 앱 <strong>하루 뽀모도로(Daily Pomodoro)</strong>, 패키지 <code>com.triplej.dailypomodoro</code>, 버전 <strong>v1.0.1 (versionCode 2)</strong>에 적용됩니다. 앱을 설치하거나 사용하면 이 방침의 내용에 동의한 것으로 봅니다.</p>
+
+    <h2>2. 수집하지 않는 정보</h2>
+    <p>하루 뽀모도로는 <strong>계정·회원가입·로그인이 없고, 개발자의 서버도 없습니다.</strong> 다음 정보를 수집·저장·전송하지 않습니다.</p>
+    <ul>
+      <li>이름, 전화번호, 이메일 주소, 주소, 생년월일 등 개인을 식별할 수 있는 정보</li>
+      <li>위치 정보, 연락처, 사진·동영상·파일, 카메라·마이크 입력</li>
+      <li>타이머 기록, 오늘의 할 일, 메모 등 앱 안에 입력한 내용 (기기 밖으로 보내지 않습니다)</li>
+    </ul>
+
+    <h2>3. 기기에만 저장되는 정보</h2>
+    <p>앱의 모든 기록과 설정은 기기 내부 저장소(AsyncStorage, 기본 키 <code>daily-pomodoro:v1</code>)에만 저장되며, 앱을 삭제하면 함께 지워집니다.</p>
+    <table>
+      <tr><th>항목</th><th>내용</th></tr>
+      <tr><td>타이머 상태</td><td>현재 모드(집중·짧은 휴식·긴 휴식), 진행 상태(대기·진행·일시정지), 전체 길이, 남은 시간·종료 시각·경과 시간, 이번 사이클 완료 수, 현재 태그와 할 일 한 줄, 선택한 프리셋</td></tr>
+      <tr><td>집중 기록</td><td>완료한 뽀모도로의 날짜, 시작·종료 시각, 계획한 집중 시간, 실제 집중 시간, 태그(공부·업무·독서·운동·기타), 할 일 한 줄</td></tr>
+      <tr><td>오늘의 할 일</td><td>날짜별 할 일 한 줄(최대 60자), 태그, 완료 여부, 만든 시각 (하루 최대 30개)</td></tr>
+      <tr><td>설정</td><td>프리셋과 직접 설정한 집중·짧은 휴식·긴 휴식 시간, 긴 휴식 주기, 자동 다음 라운드, 진동, 종료 알림, 노트 테마(4종), 표시 언어</td></tr>
+      <tr><td>백색소리 설정</td><td>선택한 소리(없음·부드러운 빗소리·브라운 노이즈·포근한 모닥불), 볼륨, 타이머 시작 시 자동 재생 여부</td></tr>
+      <tr><td>이용 상태</td><td>온보딩·코치마크 완료 여부, 별점 유도·전면광고 노출 횟수, 인앱 업데이트 안내 기록, 테스트 모드 후원·광고 제거 기록</td></tr>
+    </table>
+    <p>그 밖에 전면광고의 하루 노출 횟수(<code>daily-pomodoro:interstitial-daily</code>), 저장 데이터가 손상됐을 때의 원본 보관본(<code>daily-pomodoro:v1:corrupt</code>)이 기기 안에 남을 수 있습니다.</p>
+    <div class="note blue">앱은 <strong>Android 자동 백업</strong>(운영체제 설정)이 켜져 있으면 OS가 앱 데이터를 이용자 본인의 Google 백업에 포함할 수 있습니다. 이 백업은 이용자의 계정 아래에 있으며 개발자는 접근할 수 없습니다.</div>
+
+    <h2>4. 앱 권한 안내</h2>
+    <p>하루 뽀모도로는 아래 권한만 사용합니다(설치된 APK v1.0.0 실측 매니페스트 기준, v1.0.1 동일 구성). <strong>금지 권한은 0건</strong>입니다.</p>
+    <table>
+      <tr><th>권한</th><th>용도</th></tr>
+      <tr><td><code>INTERNET</code></td><td>Google AdMob 광고 요청과 인앱 업데이트 확인(<code>version.json</code>)에만 사용</td></tr>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>타이머 종료 알림과 상주 카운트다운 알림 표시 (이용자가 허용한 경우)</td></tr>
+      <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>타이머가 끝나는 정확한 시각에 종료 알림을 예약하기 위해 사용 (기기의 '알람 및 리마인더' 설정)</td></tr>
+      <tr><td><code>VIBRATE</code></td><td>버튼을 누를 때와 뽀모도로 완료 시의 짧은 진동 촉감</td></tr>
+      <tr><td><code>MODIFY_AUDIO_SETTINGS</code></td><td>기기에 함께 담긴 백색소리(빗소리·브라운 노이즈·모닥불)를 재생하고 볼륨을 조절하기 위해 사용 — 마이크 녹음이나 주변 소리 수집에는 사용하지 않습니다</td></tr>
+    </table>
+    <p>Google Mobile Ads SDK·알림 라이브러리가 앱에 병합하는 권한: <code>ACCESS_NETWORK_STATE</code>, <code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, <code>com.google.android.c2dm.permission.RECEIVE</code>, <code>FOREGROUND_SERVICE</code>(유형 권한 없음), 런처 배지·설치 리퍼러 권한, <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>.</p>
+    <div class="note coral"><strong>요청하지 않는 권한(0건):</strong> <code>com.android.vending.BILLING</code>, <code>CAMERA</code>, <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>RECORD_AUDIO</code>, <code>SYSTEM_ALERT_WINDOW</code>, 위치(<code>ACCESS_FINE_LOCATION</code>·<code>ACCESS_COARSE_LOCATION</code>), 연락처(<code>READ_CONTACTS</code>)</div>
+
+    <h2>5. 광고 (Google AdMob)</h2>
+    <ul>
+      <li>앱은 무료이며 <strong>Google AdMob</strong> 광고가 표시됩니다: 기록·소리·더보기 탭 하단 배너(집중 홈 탭 제외), 뽀모도로 완료 후 전면광고(120초 쿨다운·하루 최대 5회), 앱 종료 확인 팝업 배너(LARGE_BANNER)</li>
+      <li>모든 광고는 <strong>비맞춤형 광고</strong>(<code>requestNonPersonalizedAdsOnly: true</code>)로만 요청합니다. 이용자의 관심·행동을 추정해 광고를 고르는 맞춤형 광고는 사용하지 않습니다.</li>
+      <li>Google Mobile Ads SDK는 광고 게재·부정 노출 방지·측정을 위해 <strong>광고 ID(AD_ID)</strong>, 기기·네트워크 관련 정보(대략적인 국가·언어, 네트워크 상태, 앱 버전 등)를 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">Google의 파트너 사이트 정보 사용</a> 안내를 참고하세요.</li>
+      <li>타이머 기록, 할 일, 메모, 백색소리 설정 등 앱에 입력한 내용은 <strong>광고 SDK에 전달하지 않습니다</strong>.</li>
+    </ul>
+
+    <h2>6. 알림</h2>
+    <p>타이머 종료 알림은 <strong>기기 안에서 예약되는 로컬 알림</strong>(<code>delivery: 'alarmClock'</code>)으로, 타이머가 끝나는 시각에 한 번 울리도록 예약됩니다. 진행 중에는 남은 시간을 보여 주는 <strong>상주(ongoing) 카운트다운 알림</strong>이 표시될 수 있습니다. 개발자 서버나 푸시 서비스로 알림을 보내지 않으며, 알림 설정은 더보기 탭에서 언제든 끌 수 있습니다.</p>
+
+    <h2>7. 후원 · 광고 제거</h2>
+    <p>앱 안에는 후원과 광고 제거 기간권 화면이 <strong>테스트(시뮬레이션) 모드</strong>로만 들어 있고 실제 결제가 이뤄지지 않으며, <code>com.android.vending.BILLING</code> 권한을 요청하지 않습니다. 기기에 남는 것은 테스트 기록뿐이고 외부로 전송되지 않습니다.</p>
+
+    <h2>8. 공유 · 의견 보내기</h2>
+    <p>앱 공유, 스토어 별점, 1~3점 의견 메일은 이용자가 직접 버튼을 누를 때만 시스템 공유 창 또는 메일 앱이 열립니다. 이때 무엇을 보낼지는 이용자가 직접 확인하고 결정합니다.</p>
+
+    <h2>9. 데이터 보관과 삭제</h2>
+    <ul>
+      <li>기록은 기기 안에 남아 있으며, 앱을 삭제하면 함께 지워집니다.</li>
+      <li>앱 안에서도 <strong>더보기 → 기록 초기화</strong>로 모든 뽀모도로 기록과 오늘의 할 일을 지울 수 있고, 기록 탭에서 개별 세션을 삭제할 수 있습니다.</li>
+      <li>계정이 없으므로 개발자에게 삭제를 요청할 데이터도 없습니다.</li>
+    </ul>
+
+    <h2>10. 백색소리 오디오</h2>
+    <p>부드러운 빗소리·브라운 노이즈·포근한 모닥불은 앱에 함께 담긴 자체 합성 WAV 파일이며, 인터넷 연결 없이 기기 안에서 재생됩니다. <code>MODIFY_AUDIO_SETTINGS</code> 권한은 이 재생과 볼륨 조절에만 쓰이고, <strong>마이크(<code>RECORD_AUDIO</code>)나 주변 소리를 녹음하지 않습니다.</strong></p>
+
+    <h2>11. 제3자 서비스</h2>
+    <p>앱은 광고 게재를 위해 Google Mobile Ads SDK(Google LLC)를 사용합니다. Google의 개인정보 처리 방침은 <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">policies.google.com/privacy</a> 에서 확인할 수 있습니다. 그 밖의 제3자 분석·광고·결제 SDK는 사용하지 않습니다.</p>
+
+    <h2>12. 아동</h2>
+    <p>하루 뽀모도로는 <strong>만 13세 이상</strong>을 대상으로 하며 아동을 대상으로 하지 않습니다. 만 13세 미만 아동의 개인정보를 알고 수집하는 경우는 없습니다.</p>
+
+    <h2>13. 방침 변경</h2>
+    <p>앱 기능이나 관련 법령이 바뀌면 이 방침을 개정할 수 있고, 개정 시 이 페이지에 시행일과 함께 게시합니다. 중요한 변경은 앱 업데이트 안내 또는 이 페이지를 통해 알립니다.</p>
+
+    <h2>14. 문의</h2>
+    <p>개인정보처리방침에 대한 문의는 <strong>Studio Bomi</strong> · <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a> 으로 보내 주세요.</p>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ══════════════════════════ English ══════════════════════════ -->
+  <section class="card en" id="en">
+    <h2>1. Scope</h2>
+    <p>This Privacy Policy applies to the Android app <strong>Daily Pomodoro</strong> (하루 뽀모도로), package <code>com.triplej.dailypomodoro</code>, version <strong>v1.0.1 (versionCode 2)</strong>, provided by Studio Bomi (an individual developer). By installing or using the app, you agree to this policy.</p>
+
+    <h2>2. Information We Do Not Collect</h2>
+    <p>Daily Pomodoro has <strong>no account, no sign-up, no login and no developer server.</strong> We do not collect, store or transmit:</p>
+    <ul>
+      <li>Personal identifiers such as your name, phone number, email address, postal address or date of birth</li>
+      <li>Location, contacts, photos, videos, files, camera or microphone input</li>
+      <li>What you enter in the app — timer records, today's tasks, notes and white-noise settings — stays on your device and is never sent to us</li>
+    </ul>
+
+    <h2>3. Information Stored Only on Your Device</h2>
+    <p>All records and settings are stored only in the device's internal storage (AsyncStorage, main key <code>daily-pomodoro:v1</code>) and are removed when you uninstall the app.</p>
+    <table>
+      <tr><th>Item</th><th>Details</th></tr>
+      <tr><td>Timer state</td><td>Current mode (focus, short break, long break), status (idle, running, paused), total length, time left, end time and elapsed time, completed focus count in this cycle, current tag and one-line task, selected preset</td></tr>
+      <tr><td>Focus records</td><td>Date, start and end time, planned focus time, actual focus time, tag (study, work, reading, exercise, other) and one-line task of each completed pomodoro</td></tr>
+      <tr><td>Today's tasks</td><td>One-line task text (up to 60 characters), tag, done status and creation time (up to 30 per day)</td></tr>
+      <tr><td>Settings</td><td>Preset and custom focus, short break and long break lengths, long-break cycle, auto-next round, vibration, end alarm, notebook theme (4 themes) and display language</td></tr>
+      <tr><td>White-noise settings</td><td>Selected sound (None, Gentle rain, Brown noise, Cozy fireplace), volume and auto-play when the timer starts</td></tr>
+      <tr><td>App state</td><td>Onboarding and coach-mark completion, rating-prompt and interstitial counters, in-app update notice history, test-mode donation and ad-removal records</td></tr>
+    </table>
+    <p>The daily interstitial counter (<code>daily-pomodoro:interstitial-daily</code>) and a backup of corrupted data (<code>daily-pomodoro:v1:corrupt</code>) may also be kept on the device.</p>
+    <div class="note blue">If <strong>Android Auto Backup</strong> (an OS setting) is enabled, Android may include app data in your own Google backup. That backup belongs to your Google account, and the developer cannot access it.</div>
+
+    <h2>4. App Permissions</h2>
+    <p>Daily Pomodoro uses only the permissions below (measured from the installed v1.0.0 APK manifest; v1.0.1 uses the same set). <strong>No prohibited permissions are requested.</strong></p>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td><code>INTERNET</code></td><td>Google AdMob ad requests and in-app update check (<code>version.json</code>) only</td></tr>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>Show timer-end notifications and the ongoing countdown notification (only if you allow notifications)</td></tr>
+      <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Schedule the timer-end alert at the exact time (device "Alarms &amp; reminders" setting)</td></tr>
+      <tr><td><code>VIBRATE</code></td><td>Brief haptic feedback on button taps and when a pomodoro finishes</td></tr>
+      <tr><td><code>MODIFY_AUDIO_SETTINGS</code></td><td>Play the bundled white-noise sounds (rain, brown noise, fireplace) and adjust their volume — never used to record audio or collect ambient sound</td></tr>
+    </table>
+    <p>Permissions merged by the Google Mobile Ads SDK and notification libraries: <code>ACCESS_NETWORK_STATE</code>, <code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, <code>com.google.android.c2dm.permission.RECEIVE</code>, <code>FOREGROUND_SERVICE</code> (no service-type permission), launcher badge and install-referrer permissions, and <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>.</p>
+    <div class="note coral"><strong>Permissions not requested (0):</strong> <code>com.android.vending.BILLING</code>, <code>CAMERA</code>, <code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, <code>RECORD_AUDIO</code>, <code>SYSTEM_ALERT_WINDOW</code>, location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>) and contacts (<code>READ_CONTACTS</code>).</div>
+
+    <h2>5. Advertising (Google AdMob)</h2>
+    <ul>
+      <li>The app is free and shows <strong>Google AdMob</strong> ads: a bottom banner on History, Sound and More (not the Focus home tab), a full-screen ad after completing a pomodoro (120-second cooldown, up to 5 per day), and a banner in the exit-confirmation dialog (LARGE_BANNER).</li>
+      <li>All ads are requested as <strong>non-personalized ads</strong> (<code>requestNonPersonalizedAdsOnly: true</code>). We do not use personalized advertising based on your interests or behavior.</li>
+      <li>The Google Mobile Ads SDK may process your <strong>advertising ID (AD_ID)</strong> and device/network information (approximate country and language, network state, app version, etc.) to serve ads, prevent invalid traffic and measure performance. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites or apps that use its services</a>.</li>
+      <li>Your timer records, tasks, notes and white-noise settings are <strong>never shared with the ad SDK</strong>.</li>
+    </ul>
+
+    <h2>6. Notifications</h2>
+    <p>Timer-end alerts are <strong>local notifications scheduled on your device</strong> (<code>delivery: 'alarmClock'</code>), set once for the time the timer ends. While a timer is running, an <strong>ongoing countdown notification</strong> showing the time left may be displayed. No developer server or push service is used to send notifications. You can turn alerts off in the More tab at any time.</p>
+
+    <h2>7. Donations &amp; Ad Removal</h2>
+    <p>Donation and ad-removal screens exist only in <strong>test (simulation) mode</strong>; no real payment is taken and the app does not request the <code>com.android.vending.BILLING</code> permission. Only test records remain on the device and nothing is sent externally.</p>
+
+    <h2>8. Sharing &amp; Feedback</h2>
+    <p>Sharing the app, rating it on the store, or emailing feedback for a 1–3 star rating opens the system share sheet or your email app only when you tap the button. You decide what to send.</p>
+
+    <h2>9. Data Retention &amp; Deletion</h2>
+    <ul>
+      <li>Records remain on your device and are deleted when you uninstall the app.</li>
+      <li>You can delete all pomodoro records and today's tasks in the app via <strong>More → Reset records</strong>, and delete individual sessions in the History tab.</li>
+      <li>Because there is no account, there is no data for the developer to delete on your behalf.</li>
+    </ul>
+
+    <h2>10. White-Noise Audio</h2>
+    <p>Gentle rain, brown noise and cozy fireplace are self-synthesized WAV files bundled with the app and play on the device without an internet connection. The <code>MODIFY_AUDIO_SETTINGS</code> permission is used only for this playback and volume control; the app does <strong>not record with the microphone (<code>RECORD_AUDIO</code>)</strong> or collect ambient sound.</p>
+
+    <h2>11. Third-Party Services</h2>
+    <p>The app uses the Google Mobile Ads SDK (Google LLC) to serve ads. See Google's privacy policy at <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">policies.google.com/privacy</a>. No other third-party analytics, advertising or payment SDK is used.</p>
+
+    <h2>12. Children</h2>
+    <p>Daily Pomodoro is intended for <strong>ages 13 and over</strong> and is not directed to children. We do not knowingly collect personal information from children under 13.</p>
+
+    <h2>13. Changes to This Policy</h2>
+    <p>We may update this policy when app features or applicable laws change. Updates are posted on this page with an effective date. Material changes are announced through the in-app update notice or this page.</p>
+
+    <h2>14. Contact</h2>
+    <p>If you have questions about this Privacy Policy, contact <strong>Studio Bomi</strong> · <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a>.</p>
+  </section>
+
+  <footer class="foot">
+    <strong>하루 뽀모도로 (Daily Pomodoro)</strong> · <code>com.triplej.dailypomodoro</code> · v1.0.1 (versionCode 2) · 시행일/Effective date 2026-12-28<br>
+    Studio Bomi · <a href="mailto:esizjh@gmail.com">esizjh@gmail.com</a>
+  </footer>
+
+</div>
+</body>
+</html>
